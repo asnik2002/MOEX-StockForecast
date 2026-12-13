@@ -657,6 +657,83 @@
       "bytes": 3955,
       "gitBlobSha1": "b041952f68a01ecdad70219f25c05fbf984b1c04",
       "sha256": "dc598081f61aef3d39614f0cb4671e2973b7fab90f30fa086ff04fd8134e04eb"
+    },
+    {
+      "archivePath": "tests/test-reference-stage65-4.cjs",
+      "repositoryPath": "original/040/tests/test-reference-stage65-4.cjs",
+      "bytes": 1295,
+      "gitBlobSha1": "9b99de092e07049695003f1f6fae67c9fab17dab",
+      "sha256": "2a2cf024539b275fabb506d037c2c5e5556001370f0f95e81a386e2d418bf145"
+    },
+    {
+      "archivePath": "tests/test-reference-stage65-3.cjs",
+      "repositoryPath": "original/040/tests/test-reference-stage65-3.cjs",
+      "bytes": 1295,
+      "gitBlobSha1": "62486ce9c4a7850e185a333184f4e6f21cb18885",
+      "sha256": "83d6e545d169f9b4bb46da42e7daea017d21796ca477c7f2bdd967c4efb173d4"
+    },
+    {
+      "archivePath": "qa_legacy/tests/csp_hash_check.py",
+      "repositoryPath": "original/040/qa_legacy/tests/csp_hash_check.py",
+      "bytes": 1235,
+      "gitBlobSha1": "f56fc3ca719a16b03cd1486905d3b2c274251a52",
+      "sha256": "ced3e1b1130f10b872a33ef0c01788e0558ffe9b224c81f1467085b4cf6afbd2"
+    },
+    {
+      "archivePath": "tools/create_certification_report_040.py",
+      "repositoryPath": "original/040/tools/create_certification_report_040.py",
+      "bytes": 1445,
+      "gitBlobSha1": "e5452e085bab6d4488f8f2e555f5de6745f68f57",
+      "sha256": "cf4a2ff526cd4b54fc4e082b94291e3bdc2c7be74eb6c638e192e79940d563a1"
+    },
+    {
+      "archivePath": "tools/package_040.py",
+      "repositoryPath": "original/040/tools/package_040.py",
+      "bytes": 1596,
+      "gitBlobSha1": "a98e71bfbc1f7dcf24fa190e9214a689b0d09cd0",
+      "sha256": "2ea28252260da27c3c29cc7a09238c56957440c487e45e39c5bdfb7a2cd77638"
+    },
+    {
+      "archivePath": "tools/benchmark_040.cjs",
+      "repositoryPath": "original/040/tools/benchmark_040.cjs",
+      "bytes": 1453,
+      "gitBlobSha1": "7d8e69d64e7d5082744e1fd8c2fea20e2e6dbc19",
+      "sha256": "b65fddd986be7193cf352472c97dd22cffabd9e8be83df607ff0756f7fed0150"
+    },
+    {
+      "archivePath": "tools/audit-indicators.cjs",
+      "repositoryPath": "original/040/tools/audit-indicators.cjs",
+      "bytes": 2153,
+      "gitBlobSha1": "624752af1dc6ad9be2f6703a61f39473bac29548",
+      "sha256": "fd112d986e46ecdc4e1c4a834cffd6598d58d2508adab96db95450f020576ad1"
+    },
+    {
+      "archivePath": "tests/test-figures.cjs",
+      "repositoryPath": "original/040/tests/test-figures.cjs",
+      "bytes": 1104,
+      "gitBlobSha1": "15a568855acfbeadc58d8f4e510e2dbc3cfc4f6e",
+      "sha256": "46ca27a5a27e7e2c151197cd356582115ef7160b81ad2e606c29e75f357aabb7"
+    },
+    {
+      "archivePath": "qa_legacy/tests/download_lifecycle.cjs",
+      "repositoryPath": "original/040/qa_legacy/tests/download_lifecycle.cjs",
+      "bytes": 846,
+      "gitBlobSha1": "63d40ef1940ee8e335d6aa9e831d7b786a9d7df6",
+      "sha256": "3a0a219e7b884c5307535afd4745202e3660955959190367fc7fd47bc2df4d0f"
+    },
+    {
+      "archivePath": "qa_legacy/tests/scanner_paging.cjs",
+      "repositoryPath": "original/040/qa_legacy/tests/scanner_paging.cjs",
+      "bytes": 1468,
+      "gitBlobSha1": "291511d7ea3ca83375846fce09c28ab3290ea0fc",
+      "sha256": "ce1acb23e7cfa6be27a840fd13cc44123b8b2cc422560e74fec2d71b7b947b62"
+    },
+    {
+      "archivePath": "qa_legacy/tests/market_paging.cjs",
+      "repositoryPath": "original/040/qa_legacy/tests/market_paging.cjs",
+      "bytes": 1176,
+      "gitBlobSha1": "3da27f8e2d57f63a3b1ac16c22b57ac052e63ef8",
+      "sha256": "e9731ba4e76fd5d0384e00633b1e25e7acd0a7863d658ef5b0a86274e5ad56aa"
     }
   ],
   "fullTreeLocallyRecovered": true,
@@ -712,6 +789,16 @@
     "stage65_4": "EXACT_LOCAL_REGENERATION_NOT_TRANSFERRED",
     "numpy": "2.3.5",
     "scipy": "1.17.0",
-    "regeneratedSha256": "1734e7c0bc7ffb95c31af6e4b5c2b1e982f5808fe61c30e5f8ae6e69f33a7d4a"
+    "regeneratedSha256": "1734e7c0bc7ffb95c31af6e4b5c2b1e982f5808fe61c30e5f8ae6e69f33a7d4a",
+    "localQA": {
+      "originalReferenceCases": 450,
+      "comparedCells": 79680,
+      "stage65_2Checks": 143,
+      "stage65_2Series": 105,
+      "stage65_2Cells": 19200,
+      "certificationTest": "PASS",
+      "candidateCSP": "37/37 PASS",
+      "candidateBrowser": "BLOCKED_ERR_BLOCKED_BY_ADMINISTRATOR"
+    }
   }
 }
