@@ -1,0 +1,52 @@
+import {chromium} from 'playwright';import {pathToFileURL,fileURLToPath} from 'node:url';import assert from 'node:assert/strict';
+const browser=await chromium.launch({headless:true}),checks=[];
+try{
+ const ctx=await browser.newContext({serviceWorkers:'block'});await ctx.route(/^https?:\/\//,r=>r.abort());
+ const url=pathToFileURL(fileURLToPath(new URL('../dist/MOEX_StockForecast_040_4.html',import.meta.url))).href;
+ const open=async()=>{const p=await ctx.newPage();await p.goto(url,{waitUntil:'load',timeout:45000});await p.waitForFunction(()=>typeof __appStoreStorageMode!=='undefined'&&__appStoreStorageMode==='IndexedDB');return p};
+ const a=await open(),b=await open();
+ const state=()=>a.evaluate(()=>idbReadAppStore());
+ await a.evaluate(()=>commitStoreMutation(base=>({...base,watchlists:{...base.watchlists,QA:['SBER']}})));
+ await b.evaluate(()=>sf4SyncNow());
+ const seen=await b.evaluate(()=>sf4EntityView(store,'watchlist','QA'));
+ await a.evaluate(()=>commitStoreMutation(base=>({...base,watchlists:{...base.watchlists,QA:[]}})));
+ const rejected=await b.evaluate(async seen=>{try{await commitStoreMutation(base=>{sf4AssertEntity(base,seen,'watchlist','QA',['SBER']);return {...base,watchlists:{...base.watchlists,QA:['SBER']}}});return false}catch(e){return e.code==='STALE_STORE'}},seen);
+ assert.equal(rejected,true);assert.deepEqual((await state()).watchlists.QA,[]);
+ await b.evaluate(()=>setPage('settings'));await b.locator('#sf4-conflict-center').waitFor();
+ const content=await b.locator('#sf4-conflict-center pre').innerText();assert.ok(content.includes('watchlist')&&content.includes('observedRevision')&&content.includes('currentRevision'));
+ checks.push('watchlist-revision-conflict-visible-review');
+ const call=(p,path,method,body={})=>p.evaluate(({path,method,body})=>api(path,{method,body}),{path,method,body});
+ const preset={name:'QA',filter:{logic:'AND',conditions:[{field:'ticker',operator:'contains',value:'SBER'}]},sort:[],columns:[],options:{}};
+ await call(a,'/api/screener/presets/qa','PUT',preset);await b.evaluate(()=>sf4SyncNow());
+ const expected=await b.evaluate(()=>sf4EntityView(store,'preset','qa'));
+ await call(a,'/api/screener/presets/qa','PUT',{...preset,name:'Updated'});
+ await assert.rejects(call(b,'/api/screener/presets/qa','DELETE',{expectedRevision:expected}),/Конфликт сохранения/);
+ assert.equal((await state()).screenerPresets.find(x=>x.id==='qa').name,'Updated');checks.push('stale-preset-delete-refused');
+ const alert=await call(a,'/api/alert','POST',{ticker:'SBER',condition:'above',price:150});
+ await b.evaluate(()=>sf4SyncNow());const obs=await b.evaluate(id=>sf4EntityView(store,'alert',id),alert.alert.id);
+ await a.evaluate(id=>commitStoreMutation(base=>({...base,alerts:base.alerts.map(x=>x.id===id?{...x,active:false}:x)})),alert.alert.id);
+ const err=await b.evaluate(async({id,obs})=>{try{await commitStoreMutation(base=>{sf4AssertEntity(base,obs,'alert',id);return {...base,alerts:base.alerts.filter(x=>x.id!==id)}});return null}catch(e){return e.code}},{id:alert.alert.id,obs});
+ assert.equal(err,'STALE_STORE');checks.push('stale-alert-refused');
+ // Existing strict portfolio schema retained; revision metadata stored separately.
+ const profile={assets:'[]',options:'{}',ledger:'[]'};
+ await a.evaluate(profile=>commitStoreMutation(base=>({...base,settings:{...base.settings,sf4PortfolioProfiles:{QA:profile}}})),profile);
+ await b.evaluate(()=>sf4SyncNow());const prior=await b.evaluate(()=>sf4EntityView(store,'portfolio-profile','QA'));
+ await a.evaluate(()=>commitStoreMutation(base=>({...base,settings:{...base.settings,sf4PortfolioProfiles:{QA:{...base.settings.sf4PortfolioProfiles.QA,ledger:'[{"id":"qa"}]'}}}})));
+ const conflict=await b.evaluate(async prior=>{try{await commitStoreMutation(base=>{sf4AssertEntity(base,prior,'portfolio-profile','QA');return base});return null}catch(e){return e.code}},prior);
+ assert.equal(conflict,'STALE_STORE');checks.push('portfolio-profile-revision-conflict');
+ const key='moexTradingAcademy:v1',raw=JSON.stringify({version:2,completed:[],moduleScores:{},examAttempts:0});
+ const original=await a.evaluate(k=>localStorage.getItem(k),key);
+ await a.evaluate(({key,original,raw})=>sf4AuxCAS(key,original,raw),{key,original,raw});
+ await assert.rejects(b.evaluate(({key,original,raw})=>sf4AuxCAS(key,original,raw),{key,original,raw}),/Конфликт сохранения/);
+ assert.equal(await a.evaluate(k=>localStorage.getItem(k),key),raw);checks.push('academy-auxiliary-cas');
+ // Bounded sustained concurrent writes and abrupt close of a waiting lock holder.
+ const pages=[a,b,await open(),await open(),await open()];
+ const start=(await state()).forecastRegistry.length;
+ for(let round=0;round<8;round++)await Promise.all(pages.map((p,i)=>p.evaluate(({round,i})=>api('/api/forecast/save',{method:'POST',body:{record:{ticker:'SBER',asOf:'2025-01-02',lastPrice:100,observations:100,forecasts:[{horizon:1,price:100+round+i,models:[{id:'naive',price:100+round+i}]}]}}}),{round,i})));
+ assert.equal((await state()).forecastRegistry.length,start+40);checks.push('5-tabs-40-committed-writes');
+ const doomed=await open();await doomed.evaluate(()=>{window.qaLocked=false;void navigator.locks.request('moex-stockforecast-store-writer-v1',async()=>{window.qaLocked=true;await new Promise(()=>{})})});
+ await doomed.waitForFunction(()=>window.qaLocked===true);
+ const queued=a.evaluate(()=>setTheme('ocean'));await doomed.close();await queued;
+ assert.equal((await state()).settings.theme,'ocean');assert.equal((await state()).forecastRegistry.length,start+40);checks.push('closed-lock-holder-releases-queue');
+ console.log(JSON.stringify({status:'PASS',checks,scope:'native Chromium bounded synthetic concurrent writes; no process kill or prolonged soak'}));
+}finally{await browser.close()}

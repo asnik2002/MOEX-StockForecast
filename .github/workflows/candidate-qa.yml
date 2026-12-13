@@ -41,6 +41,12 @@ jobs:
           APP_FILE: dist/MOEX_StockForecast_040_3.html
           EXPECTED_SCRIPT_COUNT: '35'
           EXPECTED_ID_COUNT: '18'
+      - run: node tools/build-040-4.mjs
+      - run: node tests/static-intake-check.mjs
+        env:
+          APP_FILE: dist/MOEX_StockForecast_040_4.html
+          EXPECTED_SCRIPT_COUNT: '35'
+          EXPECTED_ID_COUNT: '18'
   offline-browser-smoke:
     strategy:
       fail-fast: false
@@ -68,3 +74,5 @@ jobs:
       - run: node tools/verify-generated.mjs 040.3
       - run: node tests/coordination-040-3.mjs
       - run: node tests/provider-race-040-3.mjs
+      - run: node tools/build-040-4.mjs
+      - run: node tests/entity-race-040-4.mjs
