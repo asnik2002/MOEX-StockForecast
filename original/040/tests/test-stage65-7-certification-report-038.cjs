@@ -1,0 +1,4 @@
+const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');
+const p=JSON.parse(fs.readFileSync(path.join(__dirname,'../reports/STAGE65_7_MATH_CERTIFICATION_038.json'),'utf8'));
+const f=JSON.parse(fs.readFileSync(path.join(__dirname,'reference-stage65-3.json'),'utf8'));
+test('STAGE65.7 038 independent NumPy/SciPy reference report is explicit and bounded',()=>{assert.equal(p.stage,'STAGE65.7');assert.equal(p.version,'038');assert.equal(p.status,'PASS_SYNTHETIC_REFERENCE_ONLY');assert.equal(p.datasets,3);assert.equal(p.indicatorIds,102);assert.equal(p.catalogIndicatorCount,300);assert.equal(p.seriesCases,306);assert.equal(p.cellsCompared,56640);assert.equal(p.passed,306);assert.equal(p.failed,0);assert.equal(new Set(f.fixtures[0].cases.map(x=>x.id)).size,102);assert.ok(p.coverage.includes('102 of 300'));assert.equal(p.limitations.length,4)});

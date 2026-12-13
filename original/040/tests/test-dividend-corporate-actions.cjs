@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');const D=require('../src/dividend-engine');
+const r=(date,value)=>({registryclosedate:date,value,currencyid:'RUB'}), a=(date,ratio)=>({date,ratio,knownDate:date,source:'fixture'});
+const rows=[r('2026-01-01',100),r('2026-06-01',20),r('2026-10-01',10)];
+assert.equal(D.history(rows,'2026-12-01',[a('2026-03-01',5),a('2026-09-01',2)]).ttm,30);
+assert.equal(D.history(rows,'2026-07-01',[a('2026-03-01',5),a('2026-09-01',2)]).ttm,40);
+assert.equal(D.history([r('2026-01-01',10)],'2026-12-01',[a('2026-03-01',.1)]).ttm,100);
+assert.equal(D.history([r('2026-03-01',10)],'2026-12-01',[a('2026-03-01',2)]).ttm,10);
+assert.throws(()=>D.history(rows,'2026-12-01',[a('2026-03-01',0)]));
+assert.throws(()=>D.history(rows,'2026-12-01',[a('2026-03-01',2),a('2026-03-01',3)]));
+const sessions=[{tradeDate:'2026-12-04',settlementDate:'2026-12-07'},{tradeDate:'2026-12-07',settlementDate:'2026-12-08'}];
+assert.equal(D.lastEligibleTrade('2026-12-07',sessions),'2026-12-04');
+assert.equal(D.lastEligibleTrade('2026-12-06',sessions),null);
+assert.throws(()=>D.lastEligibleTrade('2026-12-07',[...sessions,sessions[0]]));
+console.log('9 corporate action and settlement assertions passed');
