@@ -1,0 +1,36 @@
+{
+  "candidate": "MOEX_StockForecast_038_DAILY_RECONCILIATION_XIRR_CALENDAR_CANDIDATE",
+  "release": false,
+  "status": "CANDIDATE_NON_RELEASE",
+  "automatedGates": {
+    "deterministicBuild": "PASS",
+    "inlineScriptSyntax": "PASS",
+    "cspHashes": "PASS",
+    "nodeTests": "PASS_263_OF_263",
+    "legacyRegression": "PASS_398_OF_398",
+    "nodeBranchCoverage": "PASS_TARGETED_MODULE_THRESHOLDS",
+    "browserAcceptance": "PASS_14_OF_14_OFFLINE_SHIMMED_SCENARIOS",
+    "navigation": "PASS_29_OF_29",
+    "indicatorReferences": "PASS_306_OF_306_SERIES_CASES; 102_OF_300_INDICATORS",
+    "performance": "PASS_SYNTHETIC_BOUNDED_WORKLOAD",
+    "archiveIntegrity": "PASS_AFTER_EXTRACTION_AND_REVERIFY"
+  },
+  "releaseBlockers": [
+    "Live MOEX ISS, CBR and issuer API responses are not verified.",
+    "Issuer document references and corporate-action authority are not independently authenticated.",
+    "Backtesting accounting flags and ledger completeness remain user-declared.",
+    "Native IndexedDB and native cross-tab Web Locks are not verified; browser tests use shims.",
+    "Server-side optimistic concurrency is not implemented in this standalone HTML project.",
+    "198 of 300 indicators remain outside independent NumPy/SciPy references.",
+    "Full browser UI branch coverage is not measured.",
+    "XIRR root search is bounded to log(1+r) [-10,10]."
+  ],
+  "decision": "Do not publish as RELEASE. Continue from this candidate only after closing external data authenticity, native persistence/concurrency and remaining certification gaps.",
+  "archive": {
+    "fileCount": 382,
+    "sourceManifestEntries": 376,
+    "sourceManifestMatches": 376,
+    "versionGateAfterExtraction": "PASS",
+    "legacyRegressionAfterExtraction": "PASS_398_OF_398"
+  }
+}
