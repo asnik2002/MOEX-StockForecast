@@ -1,0 +1,28 @@
+{
+  "stage": "MOEX StockForecast 4.0 Professional 037",
+  "continueFrom": "MOEX_StockForecast_036_NET_RETURN_FX_ATTRIBUTION_CANDIDATE",
+  "parentMaster": "MOEX_StockForecast_036_NET_RETURN_FX_ATTRIBUTION_CANDIDATE",
+  "priority": [
+    "Import actual saved Backtesting Pro runs and map explicit baseCurrency/flowConvention/accounting metadata",
+    "Reconcile ledger-based valuations against saved Backtesting equity curves without duplicate fees/dividends/taxes",
+    "Extend TWR/XIRR tests to multiple external flows, multi-currency flows and withdrawals",
+    "Split local P&L into security-price, dividend, fee, tax and realized components when exact event records are available",
+    "Add real historical FX adapters with publication timestamp, retrieval timestamp and provider provenance",
+    "Add real issuer corporate-action adapters with announcement/knownAt/exDate/recordDate/paymentDate and correction history",
+    "Validate instrument settlement calendar completeness and exact instrument coverage against official sources",
+    "Verify native multi-tab Web Locks in supported Chrome/Edge secure contexts and implement server-side optimistic concurrency",
+    "Add crash/reload migration, snapshot restore and rollback acceptance",
+    "Expand independent NumPy/SciPy indicator references from 59 to 100, then 150, then 300",
+    "Measure browser UI branch coverage and expand parameter-boundary/property-based tests",
+    "Run live MOEX/FX/issuer API acceptance after DNS, CORS and authentication constraints are removed"
+  ],
+  "blockers": [
+    "Live MOEX ISS and FX API acceptance not verified in current environment",
+    "Imported issuer/FX/calendar source authenticity is not independently authenticated",
+    "Native cross-tab Web Locks and server-side concurrent write protection not verified",
+    "Only 59 of 300 indicators have independent NumPy/SciPy references",
+    "Backtesting accounting flags are user-declared, not source-authenticated"
+  ],
+  "release": false,
+  "parentHtmlSha256": "2a8cbc9d520c8d4461b2896ec3803e0e0c20397aa9667b0bc9d67c29a15126d1"
+}

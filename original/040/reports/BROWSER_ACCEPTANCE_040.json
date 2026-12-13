@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "panels": 12,
+  "lotEntitledQuantity": 18,
+  "brokerStatus": "matched",
+  "pdfSignatureStructure": "byte-range-structure-valid",
+  "pkiValidation": "not-performed",
+  "corporateActionRevision": "A2",
+  "calendarRevision": 2,
+  "cbrZipEntries": 1,
+  "cbrRows": 1,
+  "legacyEntitlement": 18,
+  "pageErrors": [],
+  "consoleErrors": [],
+  "scope": "Isolated Chromium component harness for 040 entitlement/audit UI. Does not verify full application navigation, native IndexedDB/Web Locks, Windows 11 behavior or live external APIs."
+}

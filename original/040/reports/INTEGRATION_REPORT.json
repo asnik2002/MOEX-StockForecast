@@ -1,0 +1,6 @@
+{
+  "passed": 8,
+  "failed": 0,
+  "failures": [],
+  "scope": "VM integration of legacy snapshot opt-in, chained validators, fetch guard and bound voice click; no browser acceptance."
+}

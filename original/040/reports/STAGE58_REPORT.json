@@ -1,0 +1,6 @@
+{
+  "passed": 59,
+  "failed": 0,
+  "failures": [],
+  "scope": "Hand-calculated reference fixtures, new model limiting cases, mock provider cancellation, partial failures, provenance and Moscow-day cutoff; no live API."
+}

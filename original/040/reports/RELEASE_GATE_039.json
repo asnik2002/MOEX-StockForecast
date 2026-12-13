@@ -1,0 +1,27 @@
+{
+  "candidate": "MOEX_StockForecast_039_ENTITLEMENT_RECONSTRUCTION_ISSUER_EVIDENCE_CANDIDATE",
+  "parent": "MOEX_StockForecast_038_DAILY_RECONCILIATION_XIRR_CALENDAR_CANDIDATE",
+  "release": false,
+  "gateStatus": "PASS_WITH_LIMITATIONS",
+  "mandatoryGates": {
+    "nodeTests": true,
+    "legacyRegression": true,
+    "sourceCoverage": true,
+    "buildDeterminism": true,
+    "inlineScriptSyntax": true,
+    "cspHashes": true,
+    "uniqueNavigation": true,
+    "sourceManifest": "PASS",
+    "versionGate": "PASS",
+    "archiveIntegrity": "PASS_AFTER_EXTRACTION_AND_REVERIFY",
+    "liveAPI": "NOT_VERIFIED",
+    "nativeStorage": "NOT_VERIFIED"
+  },
+  "releaseBlockers": [
+    "Live API acceptance unavailable",
+    "Native browser storage and multi-tab concurrency not verified",
+    "Issuer evidence is not independently authenticated",
+    "180/300 indicators lack independent numerical reference coverage"
+  ],
+  "decision": "Candidate gates pass with limitations; do not publish as RELEASE."
+}

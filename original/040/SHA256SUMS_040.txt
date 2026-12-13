@@ -1,0 +1,2 @@
+f19e328b899d3c0d73e3ab81c6aff18ccc65a1c2256d01f7c1e0c5ba08927bda  MOEX_StockForecast.html
+c4d7b989c973530f00a62bd7b671aafc07c5db212cb0a48d0eec75fba2ade2f8  SOURCE_MANIFEST_040.sha256

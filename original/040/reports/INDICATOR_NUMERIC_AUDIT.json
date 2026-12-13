@@ -1,0 +1,394 @@
+{
+  "records": 300,
+  "fixtures": 2,
+  "barsPerFixture": 360,
+  "precisionSignificantDigits": 10,
+  "groups": {
+    "default": [
+      [
+        {
+          "id": "SMA",
+          "output": "value",
+          "parameters": {},
+          "formula": "sum(x,n)/n"
+        },
+        {
+          "id": "BBANDS",
+          "output": "middle",
+          "parameters": {},
+          "formula": "SMA(x,n) ± k*populationStd(x,n)"
+        },
+        {
+          "id": "ENVELOPES",
+          "output": "middle",
+          "parameters": {},
+          "formula": "SMA(x,n)*(1±percent/100)"
+        },
+        {
+          "id": "ACCELBANDS",
+          "output": "middle",
+          "parameters": {},
+          "formula": "SMA(H*(1+k*(H-L)/(H+L))); SMA(L*(1-k*(H-L)/(H+L)))"
+        }
+      ],
+      [
+        {
+          "id": "EMA",
+          "output": "value",
+          "parameters": {},
+          "formula": "EMA[t]=EMA[t-1]+2/(n+1)*(x[t]-EMA[t-1])"
+        },
+        {
+          "id": "KELTNER",
+          "output": "middle",
+          "parameters": {},
+          "formula": "EMA(x,n) ± k*ATR(atrPeriod)"
+        }
+      ],
+      [
+        {
+          "id": "MEDIAN",
+          "output": "value",
+          "parameters": {},
+          "formula": "median(x,n)"
+        },
+        {
+          "id": "MADCHANNEL",
+          "output": "middle",
+          "parameters": {},
+          "formula": "median ± k*median(abs(x-median))"
+        }
+      ],
+      [
+        {
+          "id": "LSMA",
+          "output": "value",
+          "parameters": {},
+          "formula": "OLS fitted value at last observation"
+        },
+        {
+          "id": "REGCHANNEL",
+          "output": "middle",
+          "parameters": {},
+          "formula": "OLS fitted endpoint ± k*population RMS residual"
+        }
+      ],
+      [
+        {
+          "id": "PIVOT",
+          "output": "pivot",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R1=2P-prevL; S1=2P-prevH; R2=P+range; S2=P-range"
+        },
+        {
+          "id": "FIBPIVOT",
+          "output": "pivot",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R/S=P±ratio*(prevH-prevL)"
+        }
+      ],
+      [
+        {
+          "id": "PIVOT",
+          "output": "r2",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R1=2P-prevL; S1=2P-prevH; R2=P+range; S2=P-range"
+        },
+        {
+          "id": "FIBPIVOT",
+          "output": "r3",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R/S=P±ratio*(prevH-prevL)"
+        }
+      ],
+      [
+        {
+          "id": "PIVOT",
+          "output": "s2",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R1=2P-prevL; S1=2P-prevH; R2=P+range; S2=P-range"
+        },
+        {
+          "id": "FIBPIVOT",
+          "output": "s3",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R/S=P±ratio*(prevH-prevL)"
+        }
+      ],
+      [
+        {
+          "id": "VOLCONCENTRATION",
+          "output": "value",
+          "parameters": {},
+          "formula": "sum((V/sum(V))²)"
+        },
+        {
+          "id": "VOLUME_HERFINDAHL",
+          "output": "value",
+          "parameters": {},
+          "formula": "sum((v/sum(v))^2,n)"
+        }
+      ],
+      [
+        {
+          "id": "TIMEUNDERWATER",
+          "output": "value",
+          "parameters": {},
+          "formula": "number of bars since most recent running maximum"
+        },
+        {
+          "id": "DRAWDOWN_DURATION",
+          "output": "value",
+          "parameters": {},
+          "formula": "Consecutive observations below running peak; zero at a new/equal peak"
+        }
+      ]
+    ],
+    "period14": [
+      [
+        {
+          "id": "SMA",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "sum(x,n)/n"
+        },
+        {
+          "id": "BBANDS",
+          "output": "middle",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "SMA(x,n) ± k*populationStd(x,n)"
+        },
+        {
+          "id": "ENVELOPES",
+          "output": "middle",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "SMA(x,n)*(1±percent/100)"
+        },
+        {
+          "id": "STARC",
+          "output": "middle",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "SMA(x,n) ± k*ATR"
+        },
+        {
+          "id": "ACCELBANDS",
+          "output": "middle",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "SMA(H*(1+k*(H-L)/(H+L))); SMA(L*(1-k*(H-L)/(H+L)))"
+        }
+      ],
+      [
+        {
+          "id": "EMA",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "EMA[t]=EMA[t-1]+2/(n+1)*(x[t]-EMA[t-1])"
+        },
+        {
+          "id": "KELTNER",
+          "output": "middle",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "EMA(x,n) ± k*ATR(atrPeriod)"
+        }
+      ],
+      [
+        {
+          "id": "TMA",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "SMA(SMA(x,ceil(n/2)),floor(n/2)+1)"
+        },
+        {
+          "id": "SWMA",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "weights=min(i+1,n-i); weighted mean"
+        }
+      ],
+      [
+        {
+          "id": "MEDIAN",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "median(x,n)"
+        },
+        {
+          "id": "MADCHANNEL",
+          "output": "middle",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "median ± k*median(abs(x-median))"
+        }
+      ],
+      [
+        {
+          "id": "LSMA",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "OLS fitted value at last observation"
+        },
+        {
+          "id": "REGCHANNEL",
+          "output": "middle",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "OLS fitted endpoint ± k*population RMS residual"
+        }
+      ],
+      [
+        {
+          "id": "PIVOT",
+          "output": "pivot",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R1=2P-prevL; S1=2P-prevH; R2=P+range; S2=P-range"
+        },
+        {
+          "id": "FIBPIVOT",
+          "output": "pivot",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R/S=P±ratio*(prevH-prevL)"
+        }
+      ],
+      [
+        {
+          "id": "PIVOT",
+          "output": "r2",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R1=2P-prevL; S1=2P-prevH; R2=P+range; S2=P-range"
+        },
+        {
+          "id": "FIBPIVOT",
+          "output": "r3",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R/S=P±ratio*(prevH-prevL)"
+        }
+      ],
+      [
+        {
+          "id": "PIVOT",
+          "output": "s2",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R1=2P-prevL; S1=2P-prevH; R2=P+range; S2=P-range"
+        },
+        {
+          "id": "FIBPIVOT",
+          "output": "s3",
+          "parameters": {},
+          "formula": "P=(prevH+prevL+prevC)/3; R/S=P±ratio*(prevH-prevL)"
+        }
+      ],
+      [
+        {
+          "id": "TAILRISK",
+          "output": "var",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "loss=-100*(x/prevX-1); VaR=empirical inverse CDF; ES=mean of worst ceil((1-confidence)*n) losses"
+        },
+        {
+          "id": "TAILRISK",
+          "output": "es",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "loss=-100*(x/prevX-1); VaR=empirical inverse CDF; ES=mean of worst ceil((1-confidence)*n) losses"
+        }
+      ],
+      [
+        {
+          "id": "SHADOWRATIO",
+          "output": "upper",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "100*mean((H-max(O,C))/(H-L)); 100*mean((min(O,C)-L)/(H-L)); zero range=0"
+        },
+        {
+          "id": "CANDLE_UPPER_SHADOW",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "100*SMA((H-max(O,C))/(H-L),n); zero range=0"
+        }
+      ],
+      [
+        {
+          "id": "SHADOWRATIO",
+          "output": "lower",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "100*mean((H-max(O,C))/(H-L)); 100*mean((min(O,C)-L)/(H-L)); zero range=0"
+        },
+        {
+          "id": "CANDLE_LOWER_SHADOW",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "100*SMA((min(O,C)-L)/(H-L),n); zero range=0"
+        }
+      ],
+      [
+        {
+          "id": "VOLCONCENTRATION",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "sum((V/sum(V))²)"
+        },
+        {
+          "id": "VOLUME_HERFINDAHL",
+          "output": "value",
+          "parameters": {
+            "period": 14
+          },
+          "formula": "sum((v/sum(v))^2,n)"
+        }
+      ],
+      [
+        {
+          "id": "TIMEUNDERWATER",
+          "output": "value",
+          "parameters": {},
+          "formula": "number of bars since most recent running maximum"
+        },
+        {
+          "id": "DRAWDOWN_DURATION",
+          "output": "value",
+          "parameters": {},
+          "formula": "Consecutive observations below running peak; zero at a new/equal peak"
+        }
+      ]
+    ]
+  },
+  "errors": [],
+  "scope": "Candidate exact numeric coincidences across two independent seeded OHLCV series, default and harmonized period 14. Multi-output components intentionally can coincide with standalone metrics. No proof of duplicates or independent mathematical correctness; manual review required."
+}

@@ -2382,5 +2382,34 @@
         "gitBlobSha1": "079483afbae4ed8fb6de91407ca844da6e02ffcd"
       }
     ]
+  },
+  "originalArchiveCoverage": {
+    "archiveFiles": 427,
+    "verifiedPaths": 412,
+    "excluded": [
+      "MOEX_034_QA.log",
+      "MOEX_035_QA.log",
+      "MOEX_036_QA.log",
+      "MOEX_037_QA.log",
+      "qa_legacy/vendor/acorn.js",
+      "reports/BRANCH_COVERAGE_GATE_036.log",
+      "reports/INDICATOR_AUDIT_036.log",
+      "reports/NODE_COVERAGE_035.log",
+      "reports/NODE_COVERAGE_036.log",
+      "reports/NODE_COVERAGE_037.log",
+      "reports/NODE_COVERAGE_038.log",
+      "reports/NODE_COVERAGE_039.log",
+      "reports/NODE_TESTS_035.log",
+      "reports/NODE_TESTS_036.log",
+      "reports/ui-browser-036/fixture.html"
+    ],
+    "html": "app/MOEX_StockForecast_040.html",
+    "historicalReportsOnly": true,
+    "localArchiveTests": {
+      "node": "24.24.0",
+      "pass": 311,
+      "failed": 0
+    },
+    "release": false
   }
 }

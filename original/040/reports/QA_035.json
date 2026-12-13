@@ -1,0 +1,112 @@
+{
+  "candidate": "MOEX_StockForecast_035_POINT_IN_TIME_FX_BACKTEST_RISK_CANDIDATE",
+  "parent": "MOEX_StockForecast_034_FX_RISK_HISTORICAL_VAR_CANDIDATE",
+  "status": "PASS_WITH_LIMITATIONS",
+  "release": false,
+  "parentArchiveSha256": "1ee3fe382ea3f8e88178550bc91f609071bc81fcfe64deb49f8379238fb48646",
+  "parentHtmlSha256": "cf0d1a2db4b3481e5820a63005c9bafb6f0baf23c1e2508317c824cda02d3e8c",
+  "htmlSha256": "d387217d37b253b99a6d318a81a0a0d591b93a77097e7db5bb6b880310764e57",
+  "nodeTestSuites": 78,
+  "nodeTestSuitesPassed": 78,
+  "nodeTestSuitesFailed": 0,
+  "nodeTestCases": 183,
+  "newTestFiles": [
+    "test-historical-fx-backtest-035.cjs",
+    "test-corporate-action-timeline-035.cjs",
+    "test-instrument-settlement-035.cjs",
+    "test-ui-risk-data-035.cjs"
+  ],
+  "newAssertions": 15,
+  "legacySuites": 27,
+  "legacySuitesPassed": 27,
+  "legacyChecksPassed": 397,
+  "legacyChecksFailed": 0,
+  "inlineScripts": 28,
+  "cspHashes": 30,
+  "originalNavigationPages": 19,
+  "navigationPages": 29,
+  "deterministicBuild": true,
+  "browserFeatureChecks": 3,
+  "browserFeatureStatus": "PASS",
+  "browserPageErrors": 0,
+  "browserConsoleErrors": 0,
+  "expectedBlockedExternal": 1,
+  "regression034BrowserChecks": 6,
+  "regression034BrowserStatus": "PASS",
+  "allNavigationPagesPassed": 29,
+  "allNavigationPageCount": 29,
+  "allNavigationPageErrors": 0,
+  "runtimeFunctionCoveragePct": 24.21,
+  "branchCoverage": "PARTIAL_NODE_V8; 16 source modules observed; full browser/UI branch coverage not claimed",
+  "indicatorReference": {
+    "indicatorIds": 49,
+    "catalogIndicatorCount": 300,
+    "seriesCases": 147,
+    "cellsCompared": 29280,
+    "passed": 147,
+    "failed": 0,
+    "scope": "Inherited independent synthetic NumPy/SciPy reference from 034; no new indicators certified in 035."
+  },
+  "liveAPI": "NOT_VERIFIED_NETWORK_NOT_RUN",
+  "liveDataVerified": false,
+  "zipIntegrity": "PASS_AFTER_FINAL_PACKAGING",
+  "crossSessionWriterLock": "NOT_VERIFIED",
+  "limitations": [
+    "FX source authenticity is not independently verified.",
+    "Corporate-action announcement and knownAt fields are user-supplied unless a source provides them.",
+    "Instrument settlement resolver requires exact imported rows; no generic T+1/T+N inference.",
+    "Live MOEX/FX APIs were not validated in this cycle; prior 034 attempt had DNS resolution failure.",
+    "Independent indicator reference remains 49/300.",
+    "Branch coverage is not measured.",
+    "Cross-session MASTER writer lock is not verified."
+  ],
+  "nodeV8Coverage": {
+    "sourceModulesMeasured": 16,
+    "aggregate": {
+      "linePct": 99.96,
+      "branchPct": 91.45,
+      "functionPct": 98.78
+    },
+    "targetModules": [
+      {
+        "module": "dividend-engine.js",
+        "linePct": 100.0,
+        "branchPct": 82.78,
+        "functionPct": 99.52,
+        "gate": true,
+        "thresholds": {
+          "linePct": 99,
+          "branchPct": 60,
+          "functionPct": 90
+        }
+      },
+      {
+        "module": "iss-provider.js",
+        "linePct": 100.0,
+        "branchPct": 66.53,
+        "functionPct": 93.88,
+        "gate": true,
+        "thresholds": {
+          "linePct": 99,
+          "branchPct": 60,
+          "functionPct": 90
+        }
+      },
+      {
+        "module": "multicurrency-engine.js",
+        "linePct": 100.0,
+        "branchPct": 83.69,
+        "functionPct": 97.06,
+        "gate": true,
+        "thresholds": {
+          "linePct": 99,
+          "branchPct": 60,
+          "functionPct": 90
+        }
+      }
+    ],
+    "gate": "PASS",
+    "scope": "Node V8 coverage for source modules loaded by the Node test suites. Browser-only UI code and unexecuted paths are not represented; this is not full application branch coverage."
+  },
+  "coverageGate": "PASS"
+}

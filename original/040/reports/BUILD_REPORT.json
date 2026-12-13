@@ -1,0 +1,235 @@
+{
+  "sha256": "f19e328b899d3c0d73e3ab81c6aff18ccc65a1c2256d01f7c1e0c5ba08927bda",
+  "base_sha256": "aaaebe9a4c2d729c21a2e61679a6164e82a6213e51a9933d4e282ba2c60ba298",
+  "script_checks": [
+    {
+      "script": 1,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 2,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 3,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 4,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 5,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 6,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 7,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 8,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 9,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 10,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 11,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 12,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 13,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 14,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 15,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 16,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 17,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 18,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 19,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 20,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 21,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 22,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 23,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 24,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 25,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 26,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 27,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 28,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 29,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 30,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 31,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 32,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 33,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 34,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    },
+    {
+      "script": 35,
+      "syntax_ok": true,
+      "csp_hash_present": true,
+      "error": ""
+    }
+  ],
+  "all_original_nav_present": true,
+  "original_nav_count": 19,
+  "script_external_src": false,
+  "file_bytes": 1896602,
+  "new_pages": [
+    "datapolicy",
+    "dividendLab",
+    "entitlementLab",
+    "evidence",
+    "financiallab",
+    "indicatorlab",
+    "portfolioLab",
+    "prolab",
+    "researchlab",
+    "signalsLab",
+    "universalsettings"
+  ],
+  "nav_count": 30,
+  "deterministic": true
+}

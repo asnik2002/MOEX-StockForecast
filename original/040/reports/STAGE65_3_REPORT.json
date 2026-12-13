@@ -1,0 +1,6 @@
+{
+  "passed": 37,
+  "failed": 0,
+  "failures": [],
+  "scope": "Nested DSL groups, explicit CSV FX and corporate action ingestion, exact date coverage, FX conversion, mocked provider and cancellation, embedded hooks; no live feeds or browser validation."
+}

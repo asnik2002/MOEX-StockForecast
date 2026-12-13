@@ -1,0 +1,6 @@
+{
+  "passed": 55,
+  "failed": 0,
+  "failures": [],
+  "scope": "VM validation and execution of all editable template rules. Not browser DOM acceptance."
+}

@@ -1,0 +1,11 @@
+{
+  "benchmark": "lot-level entitlement replay",
+  "node": "v22.16.0",
+  "operations": 20000,
+  "initialLots": 1,
+  "tradeDateCount": 1,
+  "elapsedMs": 120.442,
+  "entitledQuantity": 10000,
+  "appliedOperations": 20000,
+  "scope": "Synthetic in-container benchmark; not a Windows 11 performance guarantee."
+}

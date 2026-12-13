@@ -1,0 +1,6 @@
+{
+  "passed": 56,
+  "failed": 0,
+  "failures": [],
+  "scope": "Independent hand-calculated multicurrency balances, split cost, foreign cash flow, risk, negative inputs, cutoff invariance, compiled hooks; no live FX or broker certification."
+}

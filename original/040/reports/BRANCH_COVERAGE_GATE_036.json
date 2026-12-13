@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "runner": "Node.js --experimental-test-coverage",
+  "nodeSuites": 84,
+  "sourceModulesMeasured": 16,
+  "targetModules": [
+    {
+      "module": "dividend-engine.js",
+      "linePct": 100.0,
+      "branchPct": 83.71,
+      "functionPct": 99.59,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    },
+    {
+      "module": "iss-provider.js",
+      "linePct": 100.0,
+      "branchPct": 68.92,
+      "functionPct": 95.31,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    },
+    {
+      "module": "multicurrency-engine.js",
+      "linePct": 100.0,
+      "branchPct": 84.25,
+      "functionPct": 96.15,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    }
+  ],
+  "allSourceFilesAggregate": {
+    "linePct": 99.89,
+    "branchPct": 89.51,
+    "functionPct": 99.4
+  },
+  "scope": "Node V8 coverage for source modules loaded by the Node test suites. Browser-only UI code and unexecuted paths are not represented; this is not full application branch coverage."
+}

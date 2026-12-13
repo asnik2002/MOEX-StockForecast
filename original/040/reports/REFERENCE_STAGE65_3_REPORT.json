@@ -1,0 +1,14 @@
+{
+  "passed": 306,
+  "failed": 0,
+  "failures": [],
+  "reference": {
+    "datasets": 3,
+    "indicatorIds": 102,
+    "seriesCases": 306,
+    "cellsCompared": 56640,
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scope": "Independent NumPy/SciPy synthetic full-series fixtures, not external certification or live market accuracy."
+}

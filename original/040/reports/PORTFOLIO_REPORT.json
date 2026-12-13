@@ -1,0 +1,6 @@
+{
+  "passed": 34,
+  "failed": 0,
+  "failures": [],
+  "scope": "Synthetic next-open multi-asset, fixed-budget sizing, ledger reconciliation and CSV; no real execution or broker-specific import."
+}

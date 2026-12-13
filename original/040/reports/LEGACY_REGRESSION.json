@@ -1,0 +1,191 @@
+[
+  {
+    "suite": "STAGE29_2_11_news_regression.cjs",
+    "exitCode": 0,
+    "passed": 72,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "STAGE29_2_11_previous_regression.cjs",
+    "exitCode": 0,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "academy_regression.cjs",
+    "exitCode": 0,
+    "passed": 21,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "compare_cache_edges.cjs",
+    "exitCode": 0,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "coverage_edges.cjs",
+    "exitCode": 0,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "deep_negative.cjs",
+    "exitCode": 0,
+    "passed": 37,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "download_lifecycle.cjs",
+    "exitCode": 0,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "financial_math.cjs",
+    "exitCode": 0,
+    "passed": 45,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "forecast_batch.cjs",
+    "exitCode": 0,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "graph_provider_edges.cjs",
+    "exitCode": 0,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "graph_regression.cjs",
+    "exitCode": 0,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "historical_lifecycle.cjs",
+    "exitCode": 0,
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "idb_lifecycle.cjs",
+    "exitCode": 0,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "market_paging.cjs",
+    "exitCode": 0,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "optimizer_regression.cjs",
+    "exitCode": 0,
+    "passed": 35,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "optimizer_worker.cjs",
+    "exitCode": 0,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "portfolio_lifecycle.cjs",
+    "exitCode": 0,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "provider_integration.cjs",
+    "exitCode": 0,
+    "passed": 48,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "provider_world_edges.cjs",
+    "exitCode": 0,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "quality_regression.cjs",
+    "exitCode": 0,
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "release_edges.cjs",
+    "exitCode": 0,
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "scanner_paging.cjs",
+    "exitCode": 0,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "storage_regression.cjs",
+    "exitCode": 0,
+    "passed": 32,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "targeted_api.cjs",
+    "exitCode": 0,
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "tax_rules_effective_dates.cjs",
+    "exitCode": 0,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "ui_labels.cjs",
+    "exitCode": 0,
+    "passed": 3,
+    "failed": 0,
+    "skipped": 0
+  },
+  {
+    "suite": "world_optimizer_holdout.cjs",
+    "exitCode": 0,
+    "passed": 2,
+    "failed": 0,
+    "skipped": 0
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "stage": "MOEX StockForecast 4.0 Professional 038",
+  "continueFrom": "MOEX_StockForecast_037_BACKTEST_LEDGER_RECONCILIATION_CANDIDATE",
+  "priority": [
+    "DIV-05.18 portfolio-level daily reconciliation with corporate actions and explicit cash-flow policy",
+    "DIV-05.19 robust XIRR diagnostics for multiple roots, no root and numerical conditioning; never guess a root",
+    "DIV-05.20 trade, settlement and FX date bridge with explicit holiday calendars and provenance",
+    "DATA-08.9 timestamped issuer primary-document adapters where official history is available",
+    "DATA-08.10 corporate-action correction/cancellation state machine with document references",
+    "DATA-10.6 official calendar coverage and historical revision audit",
+    "STAGE65.7 expand independent NumPy/SciPy references from 80 to 120",
+    "QA-038 native Chrome/Edge multi-tab Web Locks and IndexedDB acceptance on a supported workstation",
+    "QA-038 server optimistic concurrency if a backend is added",
+    "QA-038 browser interaction/branch coverage and 20k-event/1k-mark performance benchmark",
+    "Live CBR/MOEX/issuer API acceptance when DNS/CORS/network access is available"
+  ],
+  "blockers": [
+    "Live external provider responses not verified",
+    "CBR daily XML does not provide historical publication timestamps; knownAt is retrieval time",
+    "Backtesting accounting and ledger coverage flags are user-declared",
+    "Native IndexedDB and cross-tab Web Locks not verified in this environment",
+    "No server-side optimistic concurrency",
+    "Only 80 of 300 indicators have independent NumPy/SciPy references",
+    "Full browser UI branch coverage not measured"
+  ],
+  "release": false
+}

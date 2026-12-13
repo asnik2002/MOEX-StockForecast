@@ -1,0 +1,9 @@
+{
+  "masterWriter": "main-integrator",
+  "otherContributors": "isolated patches only",
+  "sharedLock": "not established; do not publish approved MASTER until exclusive cross-session writer lock is verified",
+  "currentCandidate": "MOEX_StockForecast_035_POINT_IN_TIME_FX_BACKTEST_RISK_CANDIDATE",
+  "parentMaster": "MOEX_StockForecast_034_FX_RISK_HISTORICAL_VAR_CANDIDATE",
+  "parentHtmlSha256": "cf0d1a2db4b3481e5820a63005c9bafb6f0baf23c1e2508317c824cda02d3e8c",
+  "candidateScope": "src/multicurrency-engine.js, src/multicurrency-ui.js, src/dividend-engine.js, src/dividend-ui.js, src/iss-provider.js, tests/*035*, tests/browser_stage035.py, tools/build.py; shared cross-session writer lock remains unverified"
+}

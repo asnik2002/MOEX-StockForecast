@@ -1,0 +1,14 @@
+{
+  "passed": 143,
+  "failed": 0,
+  "failures": [],
+  "reference": {
+    "datasets": 3,
+    "indicatorIds": 34,
+    "seriesCases": 105,
+    "cellsCompared": 19200,
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "scope": "Fixed entry lots, budget/volume partial fills, all-or-none, Boolean builder, independent NumPy/SciPy full-series synthetic reference fixtures; not browser or live-market certification."
+}

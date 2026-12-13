@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checks": [
+    "official_moex_iss_dividend_adapter_and_snapshot_insert",
+    "corporate_action_snapshot_update_history",
+    "official_moex_stock_calendar_pagination_and_coverage",
+    "official_calendar_snapshot_change_tracking",
+    "official_moex_settlement_code_adapter",
+    "multicurrency_historical_var_es_drawdown_and_fx_stress_ui"
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "expectedBlockedExternalConsoleErrors": [
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "mockedExternal": [
+    "https://iss.moex.com/iss/securities/SBER/dividends.json?iss.meta=off&start=0&limit=500",
+    "https://iss.moex.com/iss/securities/SBER/dividends.json?iss.meta=off&start=0&limit=500",
+    "https://iss.moex.com/iss/calendars/stock.json?from=2026-01-01&till=2026-01-03&show_all_days=1&iss.only=off_days&iss.meta=off&limit=1000&start=0",
+    "https://iss.moex.com/iss/calendars/stock.json?from=2026-01-01&till=2026-01-03&show_all_days=1&iss.only=off_days&iss.meta=off&limit=1000&start=0",
+    "https://iss.moex.com/iss/calendars/stock/session/settlecodes.json?iss.meta=off"
+  ]
+}

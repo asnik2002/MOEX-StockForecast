@@ -1,0 +1,118 @@
+{
+  "candidate": "MOEX_StockForecast_037_BACKTEST_LEDGER_RECONCILIATION_CANDIDATE",
+  "parent": "MOEX_StockForecast_036_NET_RETURN_FX_ATTRIBUTION_CANDIDATE",
+  "status": "PASS_WITH_LIMITATIONS",
+  "release": false,
+  "parentArchiveSha256": "2096b331324b72b9a453a9c2caf6697d7e27caac37a91db80a77540890d85eb3",
+  "parentHtmlSha256": "2a8cbc9d520c8d4461b2896ec3803e0e0c20397aa9667b0bc9d67c29a15126d1",
+  "htmlSha256": "29bdf857fe3f3634c2a3ea551e2d6c1b01e6eb59889c7c3baae952e1cfb88afe",
+  "nodeTestFiles": 93,
+  "nodeTestCases": 235,
+  "nodeTestCasesPassed": 235,
+  "nodeTestCasesFailed": 0,
+  "newTestFiles": [
+    "test-backtest-ledger-reconciliation-037.cjs",
+    "test-cbr-fx-adapter-037.cjs",
+    "test-import-fuzz-037.cjs",
+    "test-multiflow-xirr-037.cjs",
+    "test-performance-attribution-037.cjs",
+    "test-property-ledger-reconciliation-037.cjs",
+    "test-saved-backtest-import-037.cjs",
+    "test-stage65-7-certification-report-037.cjs",
+    "test-ui-integration-037.cjs"
+  ],
+  "newTestCases": 27,
+  "legacySuites": 27,
+  "legacySuitesPassed": 27,
+  "legacyChecksPassed": 398,
+  "legacyChecksFailed": 0,
+  "inlineScripts": 28,
+  "inlineScriptsPassed": 28,
+  "cspHashes": 30,
+  "originalNavigationPages": 19,
+  "navigationPages": 29,
+  "deterministicBuild": true,
+  "browserFeatureChecks": 10,
+  "browserFeaturePassed": 10,
+  "browserPageErrors": 0,
+  "browserConsoleErrors": 0,
+  "allNavigationPagesPassed": 29,
+  "allNavigationPageCount": 29,
+  "nodeBranchCoverage": [
+    {
+      "module": "dividend-engine.js",
+      "linePct": 100.0,
+      "branchPct": 83.77,
+      "functionPct": 99.59,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    },
+    {
+      "module": "iss-provider.js",
+      "linePct": 100.0,
+      "branchPct": 68.92,
+      "functionPct": 95.31,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    },
+    {
+      "module": "multicurrency-engine.js",
+      "linePct": 100.0,
+      "branchPct": 84.06,
+      "functionPct": 95.5,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    }
+  ],
+  "nodeCoverageAggregate": {
+    "linePct": 99.89,
+    "branchPct": 89.38,
+    "functionPct": 99.36
+  },
+  "browserBranchCoverage": "NOT_MEASURED; browser acceptance is functional/offline only; browser navigation uses set_content because file:// and local HTTP are blocked",
+  "indicatorReference": {
+    "indicatorIds": 80,
+    "catalogIndicatorCount": 300,
+    "datasets": 3,
+    "seriesCases": 240,
+    "cellsCompared": 46080,
+    "passed": 240,
+    "failed": 0
+  },
+  "crossTabWriterLock": "WEB_LOCKS_API_SHIM_TESTED; NATIVE_MULTI_TAB_NOT_VERIFIED; native IndexedDB not verified",
+  "liveAPI": "NOT_VERIFIED; CBR adapter tested with mocked HTTP responses and local XML file import; MOEX ISS/issuer live requests not run",
+  "zipIntegrity": "PASS_AFTER_EXTRACTION",
+  "limitations": [
+    "Live CBR, MOEX ISS and issuer APIs were not verified.",
+    "CBR XML_daily.asp does not provide historical publication timestamp; knownAt is retrieval/import time and must not be backdated.",
+    "Backtesting accounting flags and ledgerCoverage are user-declared, not source-authenticated.",
+    "Native IndexedDB and native cross-tab Web Locks were not verified because browser file/http navigation is blocked in the environment.",
+    "Server-side optimistic concurrency is not implemented in this standalone HTML project.",
+    "Only 80 of 300 indicators have independent NumPy/SciPy references.",
+    "Full browser UI branch coverage is not measured."
+  ],
+  "archiveFileCount": 316,
+  "sourceManifestEntries": 306,
+  "checksumEntries": 11,
+  "postExtractionVerification": {
+    "versionGate": "PASS",
+    "nodeTestSuites": 93,
+    "nodeTestCasesPassed": 235,
+    "legacySuites": 27,
+    "legacyChecksPassed": 398,
+    "browserScenarios": 10,
+    "navigationPages": 29
+  }
+}

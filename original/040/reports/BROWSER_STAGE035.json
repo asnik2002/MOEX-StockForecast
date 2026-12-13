@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "checks": [
+    "point_in_time_fx_and_backtest_risk_api_in_chromium",
+    "portfolio_lab_historical_fx_and_backtest_risk_json_profile",
+    "corporate_action_timeline_and_instrument_settlement_ui"
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "expectedBlockedExternal": [
+    "Failed to load resource: net::ERR_FAILED"
+  ]
+}

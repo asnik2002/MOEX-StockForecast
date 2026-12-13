@@ -1,0 +1,27 @@
+{
+  "stage": "MOEX StockForecast 4.0 Professional 039",
+  "continueFrom": "MOEX_StockForecast_038_DAILY_RECONCILIATION_XIRR_CALENDAR_CANDIDATE",
+  "priority": [
+    "DIV-05.21 corporate-action-aware position entitlement reconstruction from dated fills and split history",
+    "DIV-05.22 discrepancy classification and deterministic remediation proposals without automatic apply",
+    "DIV-05.23 XIRR convention and search precision controls with explicit ACT/365 semantics",
+    "DATA-08.11 issuer document ingestion with safe URL allowlist, content hash, retrieval timestamp and source revision",
+    "DATA-10.7 historical calendar snapshot completeness and settlement-code coverage report",
+    "FX-038.1 CBR historical XML batch import with retrieval-time knownAt and deduplication",
+    "STAGE65.7 expand independent NumPy/SciPy references from 102 to 120 indicators",
+    "QA-039 native Chrome/Edge multi-tab IndexedDB/Web Locks acceptance on the user's workstation",
+    "QA-039 browser UI branch coverage and longer soak tests",
+    "Live CBR/MOEX ISS/issuer API acceptance when DNS/CORS/network access is available"
+  ],
+  "blockers": [
+    "Live external provider responses not verified",
+    "Corporate-action documents and issuer authority not authenticated",
+    "Backtesting accounting flags and ledger coverage remain user-declared",
+    "Native IndexedDB and cross-tab Web Locks not verified in this environment",
+    "No server-side optimistic concurrency",
+    "198 of 300 indicators remain outside independent references",
+    "Full browser UI branch coverage not measured",
+    "XIRR search is bounded; roots outside the configured log-rate interval are not reported as mathematical non-existence"
+  ],
+  "release": false
+}

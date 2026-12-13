@@ -1,0 +1,151 @@
+{
+  "candidate": "MOEX_StockForecast_038_DAILY_RECONCILIATION_XIRR_CALENDAR_CANDIDATE",
+  "parent": "MOEX_StockForecast_037_BACKTEST_LEDGER_RECONCILIATION_CANDIDATE",
+  "status": "PASS_WITH_LIMITATIONS",
+  "release": false,
+  "parentArchiveSha256": "17991691cd18901e9218a4a57a8ee6f679ca0bbd55839661384726fcf5ce8b2d",
+  "parentHtmlSha256": "29bdf857fe3f3634c2a3ea551e2d6c1b01e6eb59889c7c3baae952e1cfb88afe",
+  "htmlSha256": "22614a3db5965b51da94ebd7762012cbecba041c3adb15a4919e15d12bdf6b58",
+  "nodeTestFiles": 100,
+  "nodeTestCases": 263,
+  "nodeTestCasesPassed": 263,
+  "nodeTestCasesFailed": 0,
+  "newTestFiles": [
+    "test-calendar-coverage-fx-bridge-038.cjs",
+    "test-corporate-action-lifecycle-038.cjs",
+    "test-daily-reconciliation-038.cjs",
+    "test-ledger-performance-038.cjs",
+    "test-stage65-7-certification-report-038.cjs",
+    "test-ui-integration-038.cjs",
+    "test-xirr-diagnostics-038.cjs"
+  ],
+  "newTestCases": 28,
+  "legacySuites": 27,
+  "legacySuitesPassed": 27,
+  "legacyChecksPassed": 398,
+  "legacyChecksFailed": 0,
+  "inlineScripts": 28,
+  "inlineScriptsPassed": 28,
+  "cspHashes": 30,
+  "originalNavigationPages": 19,
+  "navigationPages": 29,
+  "deterministicBuild": true,
+  "browserFeatureChecks": 14,
+  "browserFeaturePassed": 14,
+  "browserPageErrors": 0,
+  "browserConsoleErrors": 0,
+  "allNavigationPagesPassed": 29,
+  "allNavigationPageCount": 29,
+  "nodeBranchCoverage": [
+    {
+      "module": "dividend-engine.js",
+      "linePct": 100.0,
+      "branchPct": 83.76,
+      "functionPct": 99.22,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    },
+    {
+      "module": "iss-provider.js",
+      "linePct": 100.0,
+      "branchPct": 71.05,
+      "functionPct": 92.11,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    },
+    {
+      "module": "multicurrency-engine.js",
+      "linePct": 100.0,
+      "branchPct": 82.59,
+      "functionPct": 94.41,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 90
+      }
+    }
+  ],
+  "nodeCoverageAggregate": {
+    "linePct": 99.89,
+    "branchPct": 89.5,
+    "functionPct": 99.07
+  },
+  "browserBranchCoverage": "NOT_MEASURED; Chromium acceptance is offline/shimmed functional acceptance, not native multi-tab or branch coverage.",
+  "indicatorReference": {
+    "indicatorIds": 102,
+    "catalogIndicatorCount": 300,
+    "datasets": 3,
+    "seriesCases": 306,
+    "cellsCompared": 56640,
+    "passed": 306,
+    "failed": 0
+  },
+  "performance": {
+    "stage": "QA-038",
+    "runtime": "v22.16.0",
+    "tests": [
+      {
+        "name": "20k ledger-event reconciliation",
+        "events": 20000,
+        "marks": 1,
+        "elapsedMs": 77,
+        "status": "PASS"
+      },
+      {
+        "name": "2k events x 1k daily marks",
+        "events": 2000,
+        "marks": 1000,
+        "eventDatePairs": 2000000,
+        "elapsedMs": 2613,
+        "status": "PASS"
+      },
+      {
+        "name": "workload above 2m pairs fails closed",
+        "events": 2001,
+        "marks": 1000,
+        "status": "PASS"
+      }
+    ],
+    "limits": {
+      "maxEvents": 20000,
+      "maxMarks": 1000,
+      "maxEventDatePairs": 2000000
+    },
+    "scope": "Synthetic in-process performance acceptance only; not a live-market or browser benchmark."
+  },
+  "nativeCrossTabWriterLock": "SHIMMED_ONLY; native multi-tab Web Locks and IndexedDB not verified.",
+  "liveAPI": "NOT_VERIFIED; MOEX ISS, CBR and issuer live requests were not accepted in this environment.",
+  "zipIntegrity": "PASS_AFTER_EXTRACTION_AND_REVERIFY",
+  "limitations": [
+    "Live CBR, MOEX ISS and issuer APIs were not verified.",
+    "Issuer corporate-action documents and their authority are not independently authenticated; document references are user supplied.",
+    "Backtesting accounting flags and ledger coverage are user-declared, not broker-authenticated.",
+    "Native IndexedDB and native cross-tab Web Locks were not verified; browser acceptance uses in-page shims.",
+    "No server-side optimistic concurrency is implemented in the standalone HTML project.",
+    "198 of 300 indicators remain outside independent NumPy/SciPy reference coverage.",
+    "Full browser UI branch coverage is not measured.",
+    "XIRR search is bounded to the configured log-rate interval; no root in range is not proof of no root outside it.",
+    "Performance measurements are synthetic container benchmarks, not workstation guarantees."
+  ],
+  "archiveFileCount": 382,
+  "sourceManifestEntries": 376,
+  "postExtractionVerification": {
+    "versionGate": "PASS",
+    "nodeTestSuites": 100,
+    "nodeTestCasesPassed": 263,
+    "legacySuites": 27,
+    "legacyChecksPassed": 398,
+    "browserFeatureScenarios": 14,
+    "navigationPages": 29,
+    "sourceManifest": "376/376 entries matched"
+  }
+}

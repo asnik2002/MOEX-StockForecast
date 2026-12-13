@@ -1,0 +1,6 @@
+{
+  "passed": 18,
+  "failed": 0,
+  "failures": [],
+  "scope": "Workspace navigation profile validation, ordering, inheritance, preservation of all pages, compiled hooks. Browser interaction not validated."
+}
