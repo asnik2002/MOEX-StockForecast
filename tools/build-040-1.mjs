@@ -45,7 +45,7 @@ html=html.replace(scripts,(whole,attrs,body)=>{
  b=once(b,' };const task=__storeMutationChain.then(operation,operation);__storeMutationChain=task.then(()=>undefined,()=>undefined);return task\n}\n// Bounded LRU',' });const task=__storeMutationChain.then(operation,operation);__storeMutationChain=task.then(()=>undefined,()=>undefined);return task\n}\n// Bounded LRU');
  // Avoid stale-tab overwrites in these high-frequency direct settings writers.
  for(const [key,value] of [['language','value'],['theme','theme']]){
-  const a='const candidate={...store,settings:{...store.settings,'+key+':'+value+'}};await writeStoreSnapshot(candidate);store=candidate;';
+  const a='const candidate={...store,settings:{...store.settings,'+(key===value?key:key+':'+value)+'}};await writeStoreSnapshot(candidate);store=candidate;';
   const replacement='if(__SERVER_MODE){'+a+'}else await commitStoreMutation(base=>({...base,settings:{...base.settings,'+key+':'+value+'}}));';
   b=once(b,a,replacement);
  }
