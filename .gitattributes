@@ -14,3 +14,6 @@ docs/MOEX_040_ARCHIVE_VERIFY.json -text
 docs/reference/MOEX_StockForecast_037_ARCHIVE_SHA256.txt -text
 docs/reference/RELEASE_GATE_038.json -text
 docs/reference/QA_036.json -text
+
+docs/reference/QA_040.json -text
+docs/reference/PERFORMANCE_038.json -text

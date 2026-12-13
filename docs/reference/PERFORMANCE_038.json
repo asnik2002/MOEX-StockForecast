@@ -1,0 +1,33 @@
+{
+  "stage": "QA-038",
+  "runtime": "v22.16.0",
+  "tests": [
+    {
+      "name": "20k ledger-event reconciliation",
+      "events": 20000,
+      "marks": 1,
+      "elapsedMs": 77,
+      "status": "PASS"
+    },
+    {
+      "name": "2k events x 1k daily marks",
+      "events": 2000,
+      "marks": 1000,
+      "eventDatePairs": 2000000,
+      "elapsedMs": 2613,
+      "status": "PASS"
+    },
+    {
+      "name": "workload above 2m pairs fails closed",
+      "events": 2001,
+      "marks": 1000,
+      "status": "PASS"
+    }
+  ],
+  "limits": {
+    "maxEvents": 20000,
+    "maxMarks": 1000,
+    "maxEventDatePairs": 2000000
+  },
+  "scope": "Synthetic in-process performance acceptance only; not a live-market or browser benchmark."
+}

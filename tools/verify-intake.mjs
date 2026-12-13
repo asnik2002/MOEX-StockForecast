@@ -12,7 +12,9 @@ const expected = {
   'docs/MOEX_040_ARCHIVE_VERIFY.json': '1825a502b82c4d1db552b19e2ae0a5c9a193041dfcce8e7d9d3ab102bac394c8',
   'docs/reference/MOEX_StockForecast_037_ARCHIVE_SHA256.txt': '8b04c43ad4369818985cfb7246c0fb01300db72bdd2fa3a84b0b03f08c925cde',
   'docs/reference/RELEASE_GATE_038.json': '360f70088125a6656235dcc1b815771f751038094bacb40ddfe20a80226bb2d5',
-  'docs/reference/QA_036.json': 'f2af205d5f5502b8dc10880c8f40317e6c62ac026bfe407c0b3bd83aa316a935'
+  'docs/reference/QA_036.json': 'f2af205d5f5502b8dc10880c8f40317e6c62ac026bfe407c0b3bd83aa316a935',
+  'docs/reference/QA_040.json': '374dfbf8c7711777c1a11237305b68e09b722d86ca99a1be52ff0bafe62ccbc3',
+  'docs/reference/PERFORMANCE_038.json': '5bf4baf41572a49aada08e37567caf6da6126e9ea0c50da1351f23c7d8d26be9'
 };
 for (const [path,sha] of Object.entries(expected)) {
   const bytes=readFileSync(new URL('../'+path,import.meta.url));
