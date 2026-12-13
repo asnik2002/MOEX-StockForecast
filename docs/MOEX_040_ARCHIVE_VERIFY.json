@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "archive": "MOEX_040.zip",
+  "archiveSha256": "bf74d5bb83eb1f4b5fad871c3d8f02aafae2345cf1d91f3b00e96ff685af0c8a",
+  "entries": 427,
+  "nodeTests": "PASS",
+  "legacySuites": 27,
+  "legacyChecksPassed": 398,
+  "coverage": "PASS_AFTER_SEPARATE_EXTRACTION",
+  "csp": "PASS",
+  "browserComponent": "PASS_AFTER_SEPARATE_EXTRACTION",
+  "manifest": "PASS_AFTER_BROWSER_AND_COVERAGE_RERUN",
+  "version": "PASS",
+  "results": [
+    {
+      "command": "python tools/verify_version.py",
+      "exitCode": 0,
+      "tail": "Version gate PASS: f19e328b899d3c0d73e3ab81c6aff18ccc65a1c2256d01f7c1e0c5ba08927bda\n"
+    },
+    {
+      "command": "python qa_legacy/tests/csp_hash_check.py",
+      "exitCode": 0,
+      "tail": "PASS: script-src matches all 37 inline script hashes; no unsafe-inline in script-src\n"
+    },
+    {
+      "command": "python tools/run_node_tests_040.py",
+      "exitCode": 0,
+      "tail": "{\n  \"status\": \"PASS\",\n  \"node\": \"v22.16.0\",\n  \"testFiles\": 118,\n  \"tests\": 311,\n  \"suites\": 0,\n  \"passed\": 311,\n  \"failed\": 0\n}\n"
+    },
+    {
+      "command": "node tools/audit-indicators.cjs",
+      "exitCode": 0,
+      "tail": "mula\": \"100*SMA((min(O,C)-L)/(H-L),n); zero range=0\"\n        }\n      ],\n      [\n        {\n          \"id\": \"VOLCONCENTRATION\",\n          \"output\": \"value\",\n          \"parameters\": {\n            \"period\": 14\n          },\n          \"formula\": \"sum((V/sum(V))²)\"\n        },\n        {\n          \"id\": \"VOLUME_HERFINDAHL\",\n          \"output\": \"value\",\n          \"parameters\": {\n            \"period\": 14\n          },\n          \"formula\": \"sum((v/sum(v))^2,n)\"\n        }\n      ],\n      [\n        {\n          \"id\": \"TIMEUNDERWATER\",\n          \"output\": \"value\",\n          \"parameters\": {},\n          \"formula\": \"number of bars since most recent running maximum\"\n        },\n        {\n          \"id\": \"DRAWDOWN_DURATION\",\n          \"output\": \"value\",\n          \"parameters\": {},\n          \"formula\": \"Consecutive observations below running peak; zero at a new/equal peak\"\n        }\n      ]\n    ]\n  },\n  \"errors\": [],\n  \"scope\": \"Candidate exact numeric coincidences across two independent seeded OHLCV series, default and harmonized period 14. Multi-output components intentionally can coincide with standalone metrics. No proof of duplicates or independent mathematical correctness; manual review required.\"\n}\n"
+    }
+  ],
+  "coverageReport": {
+    "targetModules": 9,
+    "sourceModulesMeasured": 22,
+    "allTargetsPassed": true,
+    "aggregate": {
+      "linePct": 100,
+      "branchPct": 86,
+      "functionPct": 98,
+      "precision": "nearest whole percentage point"
+    }
+  },
+  "browserReport": {
+    "status": "PASS",
+    "panels": 12,
+    "pageErrors": [],
+    "consoleErrors": [],
+    "scope": "Isolated Chromium component harness for 040 entitlement/audit UI. Does not verify full application navigation, native IndexedDB/Web Locks, Windows 11 behavior or live external APIs."
+  }
+}
