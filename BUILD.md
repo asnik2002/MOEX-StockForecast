@@ -9,3 +9,6 @@ Run `node tools/build-040-2.mjs` then `node tools/verify-generated.mjs`. Output 
 
 ## Non-release 040.3
 Run `node tools/build-040-3.mjs` then `node tools/verify-generated.mjs 040.3`. Output `dist/MOEX_StockForecast_040_3.html`. 040.2 verification remains available with `node tools/verify-generated.mjs 040.2`. All historical builders remain unchanged. Close older editing tabs before starting 040.3. Release remains BLOCKED.
+
+## Non-release 040.4 (CI blocked)
+Run `node tools/build-040-4.mjs` then `node tools/verify-generated.mjs 040.4`. Generated `dist/MOEX_StockForecast_040_4.html` is not checked into Git. Expected SHA is independently replayed, pending actual runner verification. Earlier builders and verification commands are preserved. Do not deploy as MASTER.

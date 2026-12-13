@@ -20,7 +20,7 @@ jobs:
           APP_FILE: app/MOEX_StockForecast_040.html
           EXPECTED_SCRIPT_COUNT: '35'
           EXPECTED_ID_COUNT: '18'
-      - run: node --test tests/release-gate.test.mjs tests/runtime-math.test.mjs tests/finance-extra.test.mjs tests/forecast-reference.test.mjs tests/ensemble-reference.test.mjs
+      - run: node --test tests/release-gate.test.mjs tests/runtime-math.test.mjs tests/finance-extra.test.mjs tests/forecast-reference.test.mjs tests/ensemble-reference.test.mjs tests/advanced-reference.test.mjs
       - run: node tools/build-040-1.mjs
       - run: node tests/static-intake-check.mjs
         env:
@@ -42,6 +42,7 @@ jobs:
           EXPECTED_SCRIPT_COUNT: '35'
           EXPECTED_ID_COUNT: '18'
       - run: node tools/build-040-4.mjs
+      - run: node tools/verify-generated.mjs 040.4
       - run: node tests/static-intake-check.mjs
         env:
           APP_FILE: dist/MOEX_StockForecast_040_4.html
@@ -75,4 +76,5 @@ jobs:
       - run: node tests/coordination-040-3.mjs
       - run: node tests/provider-race-040-3.mjs
       - run: node tools/build-040-4.mjs
+      - run: node tools/verify-generated.mjs 040.4
       - run: node tests/entity-race-040-4.mjs

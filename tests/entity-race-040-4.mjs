@@ -31,7 +31,7 @@ try{
  const profile={assets:'[]',options:'{}',ledger:'[]'};
  await a.evaluate(profile=>commitStoreMutation(base=>({...base,settings:{...base.settings,sf4PortfolioProfiles:{QA:profile}}})),profile);
  await b.evaluate(()=>sf4SyncNow());const prior=await b.evaluate(()=>sf4EntityView(store,'portfolio-profile','QA'));
- await a.evaluate(()=>commitStoreMutation(base=>({...base,settings:{...base.settings,sf4PortfolioProfiles:{QA:{...base.settings.sf4PortfolioProfiles.QA,ledger:'[{"id":"qa"}]'}}}})));
+ await a.evaluate(()=>commitStoreMutation(base=>({...base,settings:{...base.settings,sf4PortfolioProfiles:{QA:{...base.settings.sf4PortfolioProfiles.QA,options:'{"baseCurrency":"RUB"}'}}}})));
  const conflict=await b.evaluate(async prior=>{try{await commitStoreMutation(base=>{sf4AssertEntity(base,prior,'portfolio-profile','QA');return base});return null}catch(e){return e.code}},prior);
  assert.equal(conflict,'STALE_STORE');checks.push('portfolio-profile-revision-conflict');
  const key='moexTradingAcademy:v1',raw=JSON.stringify({version:2,completed:[],moduleScores:{},examAttempts:0});

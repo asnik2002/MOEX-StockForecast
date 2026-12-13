@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "040.3",
+  "candidate": "040.4",
   "release": false,
   "status": "BLOCKED",
   "checks": {
@@ -15,6 +15,6 @@
     "licenseReviewComplete": false,
     "manualApproval": false
   },
-  "note": "Original archive and independent acceptance remain missing; 040.3 is NON-RELEASE. Historical QA is not current acceptance.",
+  "note": "040.4 is NON-RELEASE. CI infrastructure failed before job steps (logs unavailable); independent transformation replay and local original-engine math fixtures are not Windows/Ubuntu acceptance. Original archive and independent acceptance remain missing.",
   "sourceBaseline": "040"
 }
