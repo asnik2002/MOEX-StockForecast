@@ -27,8 +27,19 @@ def main():
             (d/'tests').mkdir()
             for name in tests:
                 shutil.copy2(archive/'tests'/name, d/'tests'/name)
+            shutil.copy2(archive/'tests'/'reference-stage65-2.json', d/'tests'/'reference-stage65-2.json')
+            shutil.copy2(archive/'tests'/'test-stage65-2.cjs', d/'tests'/'test-stage65-2.cjs')
+            tests.append('test-stage65-2.cjs')
+            legacy = ['download_lifecycle.cjs','market_paging.cjs','scanner_paging.cjs','csp_hash_check.py']
+            (d/'qa_legacy'/'tests').mkdir(parents=True)
+            for name in legacy:
+                shutil.copy2(archive/'qa_legacy'/'tests'/name, d/'qa_legacy'/'tests'/name)
+            # Canonical bytes in temporary directory, never modify tracked original.
+            out.write_bytes(canonical)
             (d/'reports').mkdir()
             shutil.copy2(archive/'reports'/'BRANCH_COVERAGE_GATE_040.json', d/'reports'/'BRANCH_COVERAGE_GATE_040.json')
             subprocess.run(['node','--test',*[str(d/'tests'/name) for name in tests]], cwd=d, check=True)
-            print(json.dumps({'status':'PASS','scope':'9 recovered 040 test files only; not full original suite','certification_fixture_pending':'tests/reference-stage65-4.json'}))
+            subprocess.run(['node','--test',*[str(d/'qa_legacy'/'tests'/n) for n in legacy if n.endswith('.cjs')]], cwd=d, check=True)
+            subprocess.run([sys.executable, str(d/'qa_legacy'/'tests'/'csp_hash_check.py'), str(out)], cwd=d, check=True)
+            print(json.dumps({'status':'PASS','scope':'10 complete original Node test files, 3 legacy Node files, original CSP; not full original suite','certification_fixture_pending':'tests/reference-stage65-4.json'}))
 if __name__ == '__main__': main()

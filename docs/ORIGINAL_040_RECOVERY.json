@@ -734,6 +734,13 @@
       "bytes": 1176,
       "gitBlobSha1": "3da27f8e2d57f63a3b1ac16c22b57ac052e63ef8",
       "sha256": "e9731ba4e76fd5d0384e00633b1e25e7acd0a7863d658ef5b0a86274e5ad56aa"
+    },
+    {
+      "archivePath": "tests/test-stage65-2.cjs",
+      "repositoryPath": "original/040/tests/test-stage65-2.cjs",
+      "bytes": 6040,
+      "gitBlobSha1": "99c1b8077fa59f28d0995855b67164243ceeeb3c",
+      "sha256": "5a097d7062ec115e185a44efffc3879958a65ea80438ff34099b2758b6ab6810"
     }
   ],
   "fullTreeLocallyRecovered": true,
@@ -798,7 +805,10 @@
       "stage65_2Cells": 19200,
       "certificationTest": "PASS",
       "candidateCSP": "37/37 PASS",
-      "candidateBrowser": "BLOCKED_ERR_BLOCKED_BY_ADMINISTRATOR"
-    }
+      "candidateBrowser": "BLOCKED_ERR_BLOCKED_BY_ADMINISTRATOR",
+      "originalLegacySubset": "4/4 PASS",
+      "candidateLegacySubset": "4/4 PASS"
+    },
+    "stage65_2TestTransferred": true
   }
 }
