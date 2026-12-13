@@ -1,0 +1,10 @@
+# Candidate 040.3 — NON-RELEASE
+Parent 040.2 SHA-256 pinned. Original 040 and builders 040.1/040.2 unchanged; generated output is not tracked.
+
+Profile operations use a content token plus persistent revision/revisionId, validate allowed primitive settings, and reject stale updates. UI panel supports creation, replacement and applying a selected profile; provider connection configuration is excluded. Legacy full snapshot edits of profiles are refused. Other entities retain 040.2 whole-state or domain-specific safeguards, not a universal per-entity revision system.
+
+BroadcastChannel sends only change-kind notifications, invalidates in-memory history/range/market caches, and requests explicit refresh rather than silently overwriting dirty forms. No credentials or portfolio payloads sent. No-lock mode reads pending/durable state without promoting pending copy and refuses coordinated writes; startup IDB may create schema. A subsequent lock-capable start performs existing migration. External provider and metered-news requests require locks. No-lock behavior is conservative, not a substitute locking protocol. Dashboard/academy/world-graph legacy LocalStorage writers are still separate, not certified read-only or transactional.
+
+News read/favorite delta and proxy preference are serialized with backup writer; unrelated auxiliary keys remain uncoordinated. History and MOEX range fetches reserve durable bounded per-key tokens (256 entries; evicted tickets fail closed), discard outdated responses before cache write, and reset tickets before restore. Range reads use disk rather than stale memory. Does not cover every world/news/market request path, and a newer request failure can discard an older successful response; this is intentional conservative ordering. Provider network acceptance still missing.
+
+New tests: profile revision + notification, auxiliary news deltas, out-of-order cache response, 2/5/10-tab synthetic forecast save, missing-lock pending recovery, ensemble weights/causality/residual range and rolling dispersion. These are new tests, not recovered originals. No release authorization.
