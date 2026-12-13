@@ -8,6 +8,6 @@ test('source intake cannot authorize a release',()=>{
   const s=JSON.parse(r.stdout);
   assert.equal(s.status,'BLOCKED');
   assert.equal(s.release,false);
-  assert.ok(s.blockers.includes('originalArchiveAvailable'));
+  assert.ok(s.blockers.includes('originalSourcesComplete'));
   assert.ok(s.blockers.includes('manualApproval'));
 });

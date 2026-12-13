@@ -19,3 +19,6 @@ docs/reference/QA_040.json -text
 docs/reference/PERFORMANCE_038.json -text
 
 docs/reference/evidence-ensemble-default.json -text
+
+# Preserve recovered archive originals verbatim.
+original/040/** -text
