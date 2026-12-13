@@ -24,7 +24,9 @@
       "SOURCE_MANIFEST_040.sha256",
       "reports/QA_040.json",
       "reports/RELEASE_GATE_040.json"
-    ]
+    ],
+    "repositoryPath": "original/040/SOURCE_MANIFEST_040.sha256",
+    "gitBlobSha1": "89397475c6cc87915cc508b75dae9a45c9fc2402"
   },
   "parent": {
     "archive": "MOEX_039.zip",
@@ -389,6 +391,13 @@
       "bytes": 21828,
       "gitBlobSha1": "8ea81eb01ef61441100003e25ccc62ffb0ea1577",
       "sha256": "ccda936c9459e1c73eed56c36da4ec357691150a7ad759c0fbbb4851e32081a3"
+    },
+    {
+      "archivePath": "SOURCE_MANIFEST_040.sha256",
+      "repositoryPath": "original/040/SOURCE_MANIFEST_040.sha256",
+      "bytes": 41118,
+      "gitBlobSha1": "89397475c6cc87915cc508b75dae9a45c9fc2402",
+      "sha256": "c4d7b989c973530f00a62bd7b671aafc07c5db212cb0a48d0eec75fba2ade2f8"
     }
   ],
   "fullTreeLocallyRecovered": true,
@@ -411,5 +420,15 @@
     "baseHtmlTransferred": true,
     "method": "Verified archive SHA-256/CRC and all 421 manifest entries locally; each original JS module equals an exact byte span in original HTML, Git Blob API returned expected archive-derived SHA-1 for each module; raw source preserved."
   },
-  "sourceBuildInputsTransferred": true
+  "sourceBuildInputsTransferred": true,
+  "localSourceRebuildCurrent": {
+    "inputs": 38,
+    "sourceFiles": 37,
+    "buildTool": "tools/build.py",
+    "bytes": 1896602,
+    "sha256": "f19e328b899d3c0d73e3ab81c6aff18ccc65a1c2256d01f7c1e0c5ba08927bda",
+    "cspHashes": 37,
+    "result": "PASS",
+    "scope": "Local isolated rebuild using archive bytes identical to Git blob IDs of transferred build inputs; GitHub CI still blocked"
+  }
 }

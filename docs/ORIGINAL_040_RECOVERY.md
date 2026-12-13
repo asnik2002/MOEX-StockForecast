@@ -6,3 +6,6 @@ All 36 original `src/*.js` modules are now represented, 850214 bytes. The remain
 
 ## Exact original build inputs
 The historical `src/stage35_4_base.html` (1032911 bytes) and `tools/build.py` (21828 bytes) were recovered using lossless byte transfer and verified against archive-derived Git blob identities. All 37 source files and the original build tool are now tracked. `python tools/rebuild-original-040.py` rebuilds in a temporary directory, verifies source bytes first, then compares canonical output to the tracked original HTML. Windows newline normalization is explicit, original build.py is unchanged. No generated duplicate HTML is committed. Browser/CI acceptance and full archive import remain incomplete.
+
+## Full historical manifest restored
+`original/040/SOURCE_MANIFEST_040.sha256`: 41118 bytes, 421 entries, SHA-256 c4d7b989c973530f00a62bd7b671aafc07c5db212cb0a48d0eec75fba2ade2f8 and Git blob 89397475c6cc87915cc508b75dae9a45c9fc2402. Verifier cross-checks every tracked original against this immutable manifest, including the separately tracked original HTML. Missing entries are counted, not waived. Local isolated rebuild using only the 38 archive-identical transferred inputs (37 src files + build.py) produced exact 040, 1896602 bytes, CSP 37/37. Native GitHub runner still unverified. No duplicate generated output.
