@@ -1,0 +1,10 @@
+const a=require('node:assert/strict'),fs=require('node:fs');
+const engine=fs.readFileSync('src/dividend-engine.js','utf8');
+const ui=fs.readFileSync('src/dividend-ui.js','utf8');
+a.match(engine,/function evaluateTotalReturnWalkForward\(/);
+a.match(engine,/knownDividendEventsAtOrigin/);
+a.match(engine,/knownSplitEventsAtOrigin/);
+a.match(engine,/evaluateTotalReturnWalkForward\(eligible,validDividends,validSplits,settings,ids\)/);
+a.match(ui,/Историческая проверка: для каждой даты прогноза используются только корпоративные события/);
+a.match(ui,/Historical evaluation: each forecast origin uses only corporate actions/);
+console.log('6 look-ahead UI integration assertions passed');

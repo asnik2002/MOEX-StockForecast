@@ -21,3 +21,6 @@ All 19 registry files are now present. The 13 remaining registry files were reco
 
 ## Stage65.2 test and Legacy subset
 Exact original test-stage65-2.cjs is now tracked along with its reference fixture. Rebuild QA wrapper includes 10 complete original Node test files, 3 Legacy Node files and original CSP checker. Fresh isolated Node VM Legacy tests 4/4 PASS on original 040 and exact 040.4.1 candidate. No browser acceptance claim. Evidence in LOCAL_QA_040_4_1_2026-12-13.json.
+
+## Supplementary verified QA intake
+15 additional originals from the verified 208-file supplemental package: 5 Node test files, 1 model fixture, 2 historical reports, 4 historical tools, 3 Legacy QA files. All Git blob SHA-1 identities match the archive-derived index. Historical reports and incomplete Legacy coverage dependencies are not current acceptance. Full reference fixtures remain pending. No release changes.
