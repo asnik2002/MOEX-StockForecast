@@ -1,0 +1,90 @@
+{
+  "base": "RUB",
+  "asOf": "2025-01-03",
+  "rows": [
+    {
+      "id": "1",
+      "date": "2025-01-01",
+      "type": "DEPOSIT",
+      "currency": "RUB",
+      "amount": 100000
+    },
+    {
+      "id": "2",
+      "date": "2025-01-01",
+      "type": "FX",
+      "currency": "RUB",
+      "amount": 50000,
+      "toCurrency": "USD",
+      "toAmount": 500
+    },
+    {
+      "id": "3",
+      "date": "2025-01-01",
+      "type": "BUY",
+      "currency": "USD",
+      "ticker": "EXAMPLE",
+      "quantity": 5,
+      "price": 80
+    },
+    {
+      "id": "4",
+      "date": "2025-01-02",
+      "type": "SPLIT",
+      "currency": "USD",
+      "ticker": "EXAMPLE",
+      "ratio": 2
+    },
+    {
+      "id": "5",
+      "date": "2025-01-03",
+      "type": "DIVIDEND_PER_SHARE",
+      "currency": "USD",
+      "ticker": "EXAMPLE",
+      "perShare": 1,
+      "entitledQuantity": 10
+    }
+  ],
+  "marks": [
+    {
+      "date": "2025-01-01",
+      "prices": {
+        "USD:EXAMPLE": 80
+      },
+      "fx": {
+        "USD": 100
+      }
+    },
+    {
+      "date": "2025-01-02",
+      "prices": {
+        "USD:EXAMPLE": 41
+      },
+      "fx": {
+        "USD": 101
+      }
+    },
+    {
+      "date": "2025-01-03",
+      "prices": {
+        "USD:EXAMPLE": 42
+      },
+      "fx": {
+        "USD": 102
+      }
+    }
+  ],
+  "risk": {
+    "confidence": 0.95,
+    "annualPeriods": 252,
+    "annualRiskFree": 0
+  },
+  "shocks": {
+    "prices": {
+      "USD:EXAMPLE": -0.2
+    },
+    "fx": {
+      "USD": 0.1
+    }
+  }
+}

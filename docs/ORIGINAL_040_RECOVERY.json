@@ -552,6 +552,111 @@
       "gitBlobSha1": "46086f7eab18445d0c9d910a81a16affaca5a8d7",
       "sha256": "b2f5dda1e9c0463d4f432ce0222057deebaa82143b4318688ed2d81e3ffa80cd",
       "bytes": 4743
+    },
+    {
+      "archivePath": "registry/evidence-models.json",
+      "repositoryPath": "original/040/registry/evidence-models.json",
+      "bytes": 5429,
+      "gitBlobSha1": "8ec04778163a064612d7f85b595d92f34a3899e1",
+      "sha256": "249cafd3985cf83cd73b75206c0ee0e6ce784d503c8b094c0604790977c5b300"
+    },
+    {
+      "archivePath": "registry/execution-fixed-lots-example.json",
+      "repositoryPath": "original/040/registry/execution-fixed-lots-example.json",
+      "bytes": 1722,
+      "gitBlobSha1": "5532bdb1699cef318c359e8e0dc41c3bbd43f0db",
+      "sha256": "1e470e3682822301914fb391d9c541dce618aa15428c844dce2a16af465f28f3"
+    },
+    {
+      "archivePath": "registry/execution-profile-example.json",
+      "repositoryPath": "original/040/registry/execution-profile-example.json",
+      "bytes": 1669,
+      "gitBlobSha1": "2363a290838110dc49feba692f63fb2e8c08797e",
+      "sha256": "4ddf66ccdc626f4ccfd9cb4b333d23776330d4f6a52099eab186e2850e886fd3"
+    },
+    {
+      "archivePath": "registry/financial-import-template.csv",
+      "repositoryPath": "original/040/registry/financial-import-template.csv",
+      "bytes": 1031,
+      "gitBlobSha1": "5a9b9a30dc4125037d30522ffd0b6f9fb49282cb",
+      "sha256": "462a12fcce4d17ed04e1039d55df73d31e1f396f0da03964ff09f74e09b795df"
+    },
+    {
+      "archivePath": "registry/financial-metrics-stage58.json",
+      "repositoryPath": "original/040/registry/financial-metrics-stage58.json",
+      "bytes": 2790,
+      "gitBlobSha1": "a854f24cf96ae39b421b7024d0c94c210a62daac",
+      "sha256": "07cdd779bc081482fb6c242be5f8e032ab4ffd575ab87cbafd6fc4854c173245"
+    },
+    {
+      "archivePath": "registry/financial-metrics.json",
+      "repositoryPath": "original/040/registry/financial-metrics.json",
+      "bytes": 4851,
+      "gitBlobSha1": "92b407811b1b0e9436eee75994e61281347409a7",
+      "sha256": "a304b1bfe3aefa0b3ad93d3fb2a715d7409a39c54918f3c9cf1a1e681dc42183"
+    },
+    {
+      "archivePath": "registry/indicators.json",
+      "repositoryPath": "original/040/registry/indicators.json",
+      "bytes": 217350,
+      "gitBlobSha1": "a8d674ef66115c1e655b9c9d441854b563a47b5b",
+      "sha256": "dd4d4ffb9fcc0512362b999be60c5b514adb2d070eb7ade93c5678ddda5e874f"
+    },
+    {
+      "archivePath": "registry/multicurrency-profile-example.json",
+      "repositoryPath": "original/040/registry/multicurrency-profile-example.json",
+      "bytes": 1497,
+      "gitBlobSha1": "edebb8159169344518ccf64419734dcacb001fe8",
+      "sha256": "1f68c9009383c05a621b8c09a9a5c3595f58740d7f3028b84d6b9f1dbc306869"
+    },
+    {
+      "archivePath": "registry/patterns.json",
+      "repositoryPath": "original/040/registry/patterns.json",
+      "bytes": 25660,
+      "gitBlobSha1": "62cd395f4967f04fe1400e9f694272e7d98bfa64",
+      "sha256": "a79ef43956de56404c5acb6a496b2951faf9504c36b5be42b08080bf2a7381b0"
+    },
+    {
+      "archivePath": "registry/portfolio-stress-scenarios-template.json",
+      "repositoryPath": "original/040/registry/portfolio-stress-scenarios-template.json",
+      "bytes": 758,
+      "gitBlobSha1": "8ab712da37fe170f59067d93a0db333bc648f415",
+      "sha256": "1c6aeb59d12c2b0fe2531ece6ca4dfbad2b7f1b509b93febb5ebc18d4b7cb542"
+    },
+    {
+      "archivePath": "registry/strategy-templates.json",
+      "repositoryPath": "original/040/registry/strategy-templates.json",
+      "bytes": 7962,
+      "gitBlobSha1": "1992880d3cfbf92537782815efaa1d128fae431a",
+      "sha256": "29dbb097346adffab4baf5b36b86552f56f29c05892ac050a52796cb11c7467e"
+    },
+    {
+      "archivePath": "registry/workspace-menu-example.json",
+      "repositoryPath": "original/040/registry/workspace-menu-example.json",
+      "bytes": 216,
+      "gitBlobSha1": "4d786f3496432240e57b2f5851f6f7d516fcb493",
+      "sha256": "8cd08e4e4d90d78a975b2b6a5d84c34a9ba88af333f3c129f4d63426b6ac0a4a"
+    },
+    {
+      "archivePath": "registry/workspace-profile-example.json",
+      "repositoryPath": "original/040/registry/workspace-profile-example.json",
+      "bytes": 1422,
+      "gitBlobSha1": "1e42676737aa81a52f805d15290ad70ed97b8f20",
+      "sha256": "272a258a9f684ee6c7b9e045f447293fa12d98584f0bd3f8dcb4a46eb0e5056c"
+    },
+    {
+      "archivePath": "tests/reference-stage65-2.json",
+      "repositoryPath": "original/040/tests/reference-stage65-2.json",
+      "bytes": 405157,
+      "gitBlobSha1": "e34d92874cfc972a27779231316f995e965343b8",
+      "sha256": "62c801b9ad9f85b6e045d5b4942ecf4ea5d4b26559abd1b1437024a2b5e92867"
+    },
+    {
+      "archivePath": "tools/reference_stage65_2.py",
+      "repositoryPath": "original/040/tools/reference_stage65_2.py",
+      "bytes": 3955,
+      "gitBlobSha1": "b041952f68a01ecdad70219f25c05fbf984b1c04",
+      "sha256": "dc598081f61aef3d39614f0cb4671e2973b7fab90f30fa086ff04fd8134e04eb"
     }
   ],
   "fullTreeLocallyRecovered": true,
@@ -595,5 +700,18 @@
       "tests/test-stage65-7-certification-report-040.cjs: tests/reference-stage65-4.json missing"
     ],
     "browser": "NOT_RUN"
+  },
+  "registryTransfer": {
+    "status": "COMPLETE",
+    "files": 19
+  },
+  "referenceRecovery": {
+    "stage65_2": "EXACT_TRANSFERRED",
+    "stage65_3": "PENDING",
+    "stage65_4_039": "PENDING",
+    "stage65_4": "EXACT_LOCAL_REGENERATION_NOT_TRANSFERRED",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "regeneratedSha256": "1734e7c0bc7ffb95c31af6e4b5c2b1e982f5808fe61c30e5f8ae6e69f33a7d4a"
   }
 }
