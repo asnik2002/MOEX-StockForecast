@@ -20,7 +20,13 @@ jobs:
           APP_FILE: app/MOEX_StockForecast_040.html
           EXPECTED_SCRIPT_COUNT: '35'
           EXPECTED_ID_COUNT: '18'
-      - run: node --test tests/release-gate.test.mjs tests/runtime-math.test.mjs
+      - run: node --test tests/release-gate.test.mjs tests/runtime-math.test.mjs tests/finance-extra.test.mjs
+      - run: node tools/build-040-1.mjs
+      - run: node tests/static-intake-check.mjs
+        env:
+          APP_FILE: dist/MOEX_StockForecast_040_1.html
+          EXPECTED_SCRIPT_COUNT: '35'
+          EXPECTED_ID_COUNT: '18'
   offline-browser-smoke:
     strategy:
       fail-fast: false
@@ -38,3 +44,5 @@ jobs:
       - run: node tests/browser-smoke.mjs
       - run: node tests/browser-integration.mjs
       - run: node tests/native-storage.mjs
+      - run: node tools/build-040-1.mjs
+      - run: node tests/storage-race.mjs
