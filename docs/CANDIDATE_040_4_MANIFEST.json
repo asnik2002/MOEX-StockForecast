@@ -29,5 +29,5 @@
       "bytes": 1914177
     }
   ],
-  "scope": "040.1–040.3 previously confirmed by Windows/Ubuntu CI. 040.4 bytes independently replayed from exact tracked builder replacement operations with matching prior SHA-256 values; native build/browser CI not yet executed. Not release authorization."
+  "scope": "040.1–040.3 previously confirmed by Windows/Ubuntu CI; 040.4 exact tracked native builder executed on local Node 22.16.0 and static checks passed; browser and GitHub runner acceptance remain unverified."
 }

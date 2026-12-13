@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "040.4",
+  "candidate": "040.4.1",
   "release": false,
   "status": "BLOCKED",
   "checks": {
@@ -15,6 +15,6 @@
     "licenseReviewComplete": false,
     "manualApproval": false
   },
-  "note": "040.4 is NON-RELEASE. CI infrastructure failed before job steps (logs unavailable); independent transformation replay and local original-engine math fixtures are not Windows/Ubuntu acceptance. Original archive and independent acceptance remain missing.",
+  "note": "040.4 and 040.4.1 exact native Node build and static checks passed locally. Native browser and GitHub runner acceptance remain BLOCKED. Original archive and independent acceptance remain missing.",
   "sourceBaseline": "040"
 }
