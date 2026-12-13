@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "candidate": "040",
+  "release": false,
+  "status": "BLOCKED",
+  "checks": {
+    "originalArchiveAvailable": false,
+    "archiveManifestReconciled": false,
+    "originalSourcesComplete": false,
+    "originalNodeTestsRerun": false,
+    "originalLegacyTestsRerun": false,
+    "fullBrowserAcceptance": false,
+    "liveProviderAcceptance": false,
+    "nativeWindowsStorageAcceptance": false,
+    "licenseReviewComplete": false,
+    "manualApproval": false
+  },
+  "note": "Historical archive PASS is not current GitHub acceptance. No MASTER or release authorized."
+}

@@ -1,0 +1,20 @@
+# Local secrets, user data, and generated artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.key
+*.sqlite*
+*.db
+*.zip
+*.log
+node_modules/
+__pycache__/
+.playwright/
+playwright-report/
+test-results/
+coverage/
+dist/
+local-data/

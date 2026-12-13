@@ -1,0 +1,6 @@
+# Preserve byte-identical imported artifacts across Windows/Linux checkouts.
+app/MOEX_StockForecast_040.html -text
+docs/reference/MOEX_MASTER_PLAN_4_0_REV2.md -text
+docs/reference/REQUIREMENTS_MATRIX.json -text
+*.mjs text eol=lf
+*.py text eol=lf
