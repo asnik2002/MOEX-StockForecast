@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "040",
+  "candidate": "040.2",
   "release": false,
   "status": "BLOCKED",
   "checks": {
@@ -15,5 +15,6 @@
     "licenseReviewComplete": false,
     "manualApproval": false
   },
-  "note": "Historical archive PASS is not current GitHub acceptance. No MASTER or release authorized."
+  "note": "Original archive and full independent acceptance remain missing; 040.2 is NON-RELEASE. Historical tests are not current acceptance.",
+  "sourceBaseline": "040"
 }

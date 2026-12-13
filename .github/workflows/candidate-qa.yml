@@ -28,6 +28,7 @@ jobs:
           EXPECTED_SCRIPT_COUNT: '35'
           EXPECTED_ID_COUNT: '18'
       - run: node tools/build-040-2.mjs
+      - run: node tools/verify-generated.mjs
       - run: node tests/static-intake-check.mjs
         env:
           APP_FILE: dist/MOEX_StockForecast_040_2.html
@@ -53,4 +54,6 @@ jobs:
       - run: node tools/build-040-1.mjs
       - run: node tests/storage-race.mjs
       - run: node tools/build-040-2.mjs
+      - run: node tools/verify-generated.mjs
       - run: node tests/concurrent-domain.mjs
+      - run: node tests/domain-file-replay.mjs
