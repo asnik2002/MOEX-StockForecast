@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "candidate": "040.2",
+  "candidate": "040.3",
   "release": false,
   "status": "BLOCKED",
   "checks": {
@@ -15,6 +15,6 @@
     "licenseReviewComplete": false,
     "manualApproval": false
   },
-  "note": "Original archive and full independent acceptance remain missing; 040.2 is NON-RELEASE. Historical tests are not current acceptance.",
+  "note": "Original archive and independent acceptance remain missing; 040.3 is NON-RELEASE. Historical QA is not current acceptance.",
   "sourceBaseline": "040"
 }

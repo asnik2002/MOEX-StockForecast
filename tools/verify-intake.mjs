@@ -14,7 +14,8 @@ const expected = {
   'docs/reference/RELEASE_GATE_038.json': '360f70088125a6656235dcc1b815771f751038094bacb40ddfe20a80226bb2d5',
   'docs/reference/QA_036.json': 'f2af205d5f5502b8dc10880c8f40317e6c62ac026bfe407c0b3bd83aa316a935',
   'docs/reference/QA_040.json': '374dfbf8c7711777c1a11237305b68e09b722d86ca99a1be52ff0bafe62ccbc3',
-  'docs/reference/PERFORMANCE_038.json': '5bf4baf41572a49aada08e37567caf6da6126e9ea0c50da1351f23c7d8d26be9'
+  'docs/reference/PERFORMANCE_038.json': '5bf4baf41572a49aada08e37567caf6da6126e9ea0c50da1351f23c7d8d26be9',
+  'docs/reference/evidence-ensemble-default.json': '05813618f3a0f7e8ae0023f0634419cf619e5d366e72f29d66825f210b55f639'
 };
 for (const [path,sha] of Object.entries(expected)) {
   const bytes=readFileSync(new URL('../'+path,import.meta.url));
