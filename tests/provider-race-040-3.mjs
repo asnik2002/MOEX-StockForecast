@@ -19,7 +19,7 @@ try{
  const cached=await b.evaluate(async()=>{const key='history-v2:file:SBER:'+String(store.settings.board||'TQBR')+':MOEX:'+String(store.settings.dataSourceMode||'auto')+':D1:1';return (await historyCacheGet(key))[0].close});
  assert.equal(cached,120);checks.push('actual-history-path-out-of-order');
  const key='history:qa-pre-restore';const ticket=await a.evaluate(key=>sf4ReserveCache(key),key);
- await b.evaluate(async()=>{await sf4SyncNow();const candidate=prepareBackupCandidate({backup_format:'moex-stock-forecast-indexeddb-v4',data:safeClone(store)});await commitBackupCandidate(candidate)});
+ await b.evaluate(async()=>{await sf4SyncNow();const candidate=prepareBackupCandidate({backup_format:'moex-stock-forecast-indexeddb-v4',data:safeClone(store),auxiliary:{}});await commitBackupCandidate(candidate)});
  const rejected=await a.evaluate(async({key,ticket})=>{try{await sf4CommitCache(key,ticket,()=>true);return null}catch(e){return e.code}},{key,ticket});
  assert.equal(rejected,'STALE_PROVIDER');checks.push('restore-invalidates-inflight-cache-ticket');
  // Exercise the visible profile panel, not only the underlying functions.
