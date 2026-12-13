@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "sourceArchiveSha256": "bf74d5bb83eb1f4b5fad871c3d8f02aafae2345cf1d91f3b00e96ff685af0c8a",
+  "manifestEntries": 421,
+  "manifestMismatches": 0,
+  "scope": "Fresh isolated original archive QA, not 040.4.1 browser or full GitHub checkout acceptance",
+  "node": {
+    "version": "v22.16.0",
+    "files": 118,
+    "tests": 311,
+    "pass": 311,
+    "fail": 0
+  },
+  "coverage": {
+    "files": 117,
+    "modules": 22,
+    "thresholdModulesPassed": 9,
+    "linePct": 100,
+    "branchPct": 86,
+    "functionPct": 98
+  },
+  "package": {
+    "sha256": "aabd926be9381e9b409118a0a4d9c2ec33081cd45f809fd3940d31791fcd908d",
+    "files": 208,
+    "bytes": 7464434,
+    "archiveMatches": 208,
+    "newRemoteFiles": 15,
+    "remainingRemoteFiles": 193
+  },
+  "localImporterTest": {
+    "scope": "Isolated synthetic Git repository with real package and 15 exact existing package members; baseline ancestry substituted for local fixture only",
+    "dryRun": "PASS",
+    "writtenFiles": 193,
+    "byteExact": "PASS",
+    "idempotence": "PASS",
+    "mainRefusal": "PASS"
+  },
+  "release": false
+}
