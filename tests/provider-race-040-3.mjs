@@ -7,6 +7,7 @@ try{
  const open=async()=>{const p=await ctx.newPage();await p.goto(url,{waitUntil:'load',timeout:45000});await p.waitForFunction(()=>typeof __appStoreStorageMode!=='undefined'&&__appStoreStorageMode==='IndexedDB');return p};
  const a=await open(),b=await open();
  await a.evaluate(()=>commitStoreMutation(base=>({...base,settings:{...base.settings,dataSourceProfile:'offline',primaryDataSource:'file',dataSourceFallback:false,dataProviders:{...base.settings.dataProviders,file:{...base.settings.dataProviders.file,enabled:true}}}})));
+ await a.evaluate(()=>importProviderFile(new File([JSON.stringify({ticker:'SBER',items:[{date:'2025-01-02',open:100,high:101,low:99,close:100,volume:10}]})],'SBER.json',{type:'application/json'})));
  await b.evaluate(()=>sf4SyncNow());
  assert.deepEqual(await a.evaluate(()=>providerOrder()),['file']);assert.deepEqual(await b.evaluate(()=>providerOrder()),['file']);
  await a.evaluate(()=>{window.qaFetchEntered=false;fetchProviderBars=async()=>{window.qaFetchEntered=true;return new Promise(resolve=>window.qaFetchRelease=()=>resolve([{date:'2025-01-02',open:100,high:101,low:99,close:100,volume:10}]))}});
@@ -28,7 +29,9 @@ try{
  await b.waitForFunction(async()=> (await idbReadAppStore()).settingsProfiles.some(x=>x.name==='QA visible profile'&&x.revision===1));
  const profile=await b.evaluate(async()=> (await idbReadAppStore()).settingsProfiles.find(x=>x.name==='QA visible profile'));assert.ok(profile.id);assert.equal(Object.hasOwn(profile.settings,'dataProviders'),false);
  await b.locator('#sf4-profile-panel select').selectOption(profile.id);
+ await b.evaluate(theme=>setTheme(theme==='ocean'?'light':'ocean'),profile.settings.theme);
  await b.locator('#sf4-profile-panel').getByRole('button',{name:'Применить профиль',exact:true}).click();
+ await b.waitForFunction(async theme=>(await idbReadAppStore()).settings.theme===theme,profile.settings.theme);
  checks.push('visible-profile-create-and-apply');
  console.log(JSON.stringify({status:'PASS',checks,scope:'actual getHistory with delayed test-only synthetic provider, restore invalidation, visible profile panel'}));
 }finally{await browser.close()}
