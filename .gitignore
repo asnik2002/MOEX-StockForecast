@@ -18,3 +18,6 @@ test-results/
 coverage/
 dist/
 local-data/
+
+# Historical generated entrypoint (rebuild in temporary directory)
+/original/040/MOEX_StockForecast.html

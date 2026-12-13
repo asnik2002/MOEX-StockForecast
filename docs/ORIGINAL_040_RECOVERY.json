@@ -375,6 +375,20 @@
       "sha256": "6f52130ba19312c464e771f4a64a3a5659f9c7ad19de5fbde90138487e5cd718",
       "bytes": 8241,
       "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/stage35_4_base.html",
+      "repositoryPath": "original/040/src/stage35_4_base.html",
+      "bytes": 1032911,
+      "gitBlobSha1": "39d6200230744f4e9b4ef88159328991fdb521b4",
+      "sha256": "aaaebe9a4c2d729c21a2e61679a6164e82a6213e51a9933d4e282ba2c60ba298"
+    },
+    {
+      "archivePath": "tools/build.py",
+      "repositoryPath": "original/040/tools/build.py",
+      "bytes": 21828,
+      "gitBlobSha1": "8ea81eb01ef61441100003e25ccc62ffb0ea1577",
+      "sha256": "ccda936c9459e1c73eed56c36da4ec357691150a7ad759c0fbbb4851e32081a3"
     }
   ],
   "fullTreeLocallyRecovered": true,
@@ -394,7 +408,8 @@
     "javascriptFiles": 36,
     "verifiedJavascriptFiles": 36,
     "bytes": 850214,
-    "baseHtmlTransferred": false,
+    "baseHtmlTransferred": true,
     "method": "Verified archive SHA-256/CRC and all 421 manifest entries locally; each original JS module equals an exact byte span in original HTML, Git Blob API returned expected archive-derived SHA-1 for each module; raw source preserved."
-  }
+  },
+  "sourceBuildInputsTransferred": true
 }
