@@ -1,0 +1,3 @@
+const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');
+const p=JSON.parse(fs.readFileSync(path.join(__dirname,'../reports/BRANCH_COVERAGE_GATE_040.json'),'utf8'));
+test('QA-040 Node V8 coverage gate includes nine critical source modules',()=>{assert.equal(p.status,'PASS');assert.equal(p.runner,'Node.js --experimental-test-coverage');const ids=p.targetModules.map(x=>x.module);for(const id of ['entitlement-ledger-engine.js','revision-chain-engine.js','cbr-archive-engine.js','issuer-document-engine.js','position-entitlement-engine.js','multicurrency-engine.js'])assert.ok(ids.includes(id));assert.equal(ids.length,9);assert.ok(p.targetModules.every(x=>x.gate))});

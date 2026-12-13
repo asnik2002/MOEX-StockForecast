@@ -1,0 +1,33 @@
+{
+  "enabled": false,
+  "minCoverage": 0.5,
+  "rules": [
+    {
+      "name": "RSI",
+      "formula": "RSI(14)",
+      "threshold": 50,
+      "weight": 1,
+      "deadband": 0,
+      "invert": false,
+      "variables": {}
+    },
+    {
+      "name": "MACD",
+      "formula": "MACD.histogram(12,26,9)",
+      "threshold": 0,
+      "weight": 1,
+      "deadband": 0,
+      "invert": false,
+      "variables": {}
+    },
+    {
+      "name": "Price / SMA",
+      "formula": "CLOSE/SMA(20)-1",
+      "threshold": 0,
+      "weight": 1,
+      "deadband": 0,
+      "invert": false,
+      "variables": {}
+    }
+  ]
+}

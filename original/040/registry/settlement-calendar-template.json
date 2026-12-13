@@ -1,0 +1,12 @@
+{
+  "schema": "moex-stockforecast.settlement-calendar",
+  "schemaVersion": 1,
+  "calendar": {
+    "from": "YYYY-MM-DD",
+    "through": "YYYY-MM-DD",
+    "complete": false,
+    "source": "Enter the declared source",
+    "sessions": []
+  },
+  "disclaimer": "Template only. complete=true is a user-supplied claim and must not be treated as official verification."
+}

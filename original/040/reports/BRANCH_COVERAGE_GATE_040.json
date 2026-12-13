@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "runner": "Node.js --experimental-test-coverage",
+  "coverageTestFiles": 117,
+  "sourceModulesMeasured": 22,
+  "targetModules": [
+    {
+      "module": "dividend-engine.js",
+      "linePct": 100,
+      "branchPct": 84,
+      "functionPct": 99,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    },
+    {
+      "module": "iss-provider.js",
+      "linePct": 100,
+      "branchPct": 70,
+      "functionPct": 91,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    },
+    {
+      "module": "multicurrency-engine.js",
+      "linePct": 100,
+      "branchPct": 82,
+      "functionPct": 95,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    },
+    {
+      "module": "financial-engine.js",
+      "linePct": 100,
+      "branchPct": 92,
+      "functionPct": 100,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    },
+    {
+      "module": "position-entitlement-engine.js",
+      "linePct": 100,
+      "branchPct": 78,
+      "functionPct": 95,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    },
+    {
+      "module": "issuer-document-engine.js",
+      "linePct": 100,
+      "branchPct": 77,
+      "functionPct": 95,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    },
+    {
+      "module": "entitlement-ledger-engine.js",
+      "linePct": 100,
+      "branchPct": 74,
+      "functionPct": 87,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 80
+      }
+    },
+    {
+      "module": "revision-chain-engine.js",
+      "linePct": 97,
+      "branchPct": 76,
+      "functionPct": 96,
+      "gate": true,
+      "thresholds": {
+        "linePct": 95,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    },
+    {
+      "module": "cbr-archive-engine.js",
+      "linePct": 100,
+      "branchPct": 70,
+      "functionPct": 100,
+      "gate": true,
+      "thresholds": {
+        "linePct": 99,
+        "branchPct": 60,
+        "functionPct": 85
+      }
+    }
+  ],
+  "allLoadedSourceFilesAggregate": {
+    "linePct": 100,
+    "branchPct": 86,
+    "functionPct": 98,
+    "precision": "nearest whole percentage point"
+  },
+  "scope": "Node V8 coverage for source modules loaded by Node test suites. It does not measure the full browser UI, native IndexedDB/Web Locks, Windows 11, or live external APIs."
+}

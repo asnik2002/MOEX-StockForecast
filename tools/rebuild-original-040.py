@@ -22,4 +22,13 @@ def main():
         if digest != expected or canonical != original.read_bytes():
             raise RuntimeError('Original rebuild differs from tracked original 040')
         print(json.dumps({'status':'PASS','bytes':len(canonical),'sha256':digest,'platform':sys.platform,'native_output_sha256':sha(out),'newline_normalization':os.name=='nt' and raw!=canonical,'scope':'original 040 source rebuild only'}))
+        if '--qa' in sys.argv:
+            tests = ["test-cbr-archive-040.cjs","test-coverage-gate-040.cjs","test-entitlement-ledger-040.cjs","test-entitlement-ledger-performance-040.cjs","test-entitlement-ledger-properties-040.cjs","test-pdf-signature-inspection-040.cjs","test-revision-chain-040.cjs","test-sha256-fallback-040.cjs","test-ui-integration-040.cjs"]
+            (d/'tests').mkdir()
+            for name in tests:
+                shutil.copy2(archive/'tests'/name, d/'tests'/name)
+            (d/'reports').mkdir()
+            shutil.copy2(archive/'reports'/'BRANCH_COVERAGE_GATE_040.json', d/'reports'/'BRANCH_COVERAGE_GATE_040.json')
+            subprocess.run(['node','--test',*[str(d/'tests'/name) for name in tests]], cwd=d, check=True)
+            print(json.dumps({'status':'PASS','scope':'9 recovered 040 test files only; not full original suite','certification_fixture_pending':'tests/reference-stage65-4.json'}))
 if __name__ == '__main__': main()

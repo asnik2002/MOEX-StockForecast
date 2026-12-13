@@ -19,7 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: python tools/rebuild-original-040.py
+      - run: python tools/rebuild-original-040.py --qa
       - run: node tests/static-intake-check.mjs
         env:
           APP_FILE: app/MOEX_StockForecast_040.html
