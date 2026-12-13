@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: '22'
       - run: node tools/verify-intake.mjs
+      - run: node tools/verify-original-040.mjs
       - run: node tests/static-intake-check.mjs
         env:
           APP_FILE: app/MOEX_StockForecast_040.html

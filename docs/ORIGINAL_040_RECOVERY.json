@@ -95,6 +95,286 @@
       "repositoryPath": "original/040/reports/RELEASE_GATE_040.json",
       "gitBlobSha1": "9d8f9911b55ce8339f734406e88005eee3e99b79",
       "sha256": "e7fb702a4d873e994ab65659e532d78f81674e8ff8cbf47c68b3205fa848223a"
+    },
+    {
+      "archivePath": "src/cbr-archive-engine.js",
+      "repositoryPath": "original/040/src/cbr-archive-engine.js",
+      "gitBlobSha1": "84340bea6eb180dc9edc16b9015a9ae8eb6985c8",
+      "sha256": "fcaa666364da1f62da1c5539ea8bba2314a0c05ab30c8281ed93aaa3c93e352b",
+      "bytes": 6758,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/data-intake.js",
+      "repositoryPath": "original/040/src/data-intake.js",
+      "gitBlobSha1": "6aa481d51fd4ee398829789f9a3695f0ca6b5317",
+      "sha256": "945ed8cf7ec32a7821924a7ae93dd3ed1a6ea13aeb09243dc256431396a984c6",
+      "bytes": 6526,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/data-policy-ui.js",
+      "repositoryPath": "original/040/src/data-policy-ui.js",
+      "gitBlobSha1": "61b60659fd0665bff4b58cb4af79ec8f113b5588",
+      "sha256": "874a3f85afe8e7dac096425d087a2686acb58bba8d5770edd4fe10e580a7dc19",
+      "bytes": 14553,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/data-policy.js",
+      "repositoryPath": "original/040/src/data-policy.js",
+      "gitBlobSha1": "d1b6d50be3921ae991f8d0367c7fb2cae3faca75",
+      "sha256": "24c4924e84a4a600cf1cb356bd4577526049ddc492328e0fdeacba6f779408b3",
+      "bytes": 13102,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/dividend-engine.js",
+      "repositoryPath": "original/040/src/dividend-engine.js",
+      "gitBlobSha1": "f7ec7339f1fd9333bc0a6f951ef37dbb3717fc30",
+      "sha256": "ed79c44a9b11baea60c8342c70f2b5520707a0b45f26fc4a0a900bcc72cf799c",
+      "bytes": 106370,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/dividend-ui.js",
+      "repositoryPath": "original/040/src/dividend-ui.js",
+      "gitBlobSha1": "fe2714ffa09dbac6498271376c8bf56dad63e41f",
+      "sha256": "fe06737b9196aef38da52707090db5c38e8e4b098ce5712243e30697c7b9f4b2",
+      "bytes": 89559,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/entitlement-ledger-engine.js",
+      "repositoryPath": "original/040/src/entitlement-ledger-engine.js",
+      "gitBlobSha1": "39763de3ed20d7546325c09dffc4866dbb3ee0d7",
+      "sha256": "b65fa9a09d0de17a0d237d1e39e86f4d0d62c8fd34d1471c4ab8b81cc73b6be5",
+      "bytes": 16508,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/entitlement-ui.js",
+      "repositoryPath": "original/040/src/entitlement-ui.js",
+      "gitBlobSha1": "274606bc35afdba41cfffce6cc39de4925aa3a99",
+      "sha256": "5b0fc3b3ed0964682667b443793f90dcc151309c2afdd7aac457e6c5fa312073",
+      "bytes": 26176,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/evidence-engine.js",
+      "repositoryPath": "original/040/src/evidence-engine.js",
+      "gitBlobSha1": "24c51da9d82deb264d385543802dcb8d755c2052",
+      "sha256": "569f33482381e061b70daccb0586ce768e0715428131158ec5c327e98e9d67af",
+      "bytes": 26364,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/evidence-ui.js",
+      "repositoryPath": "original/040/src/evidence-ui.js",
+      "gitBlobSha1": "7fd1096d8147c55d19b8ea93733d5a438d61069f",
+      "sha256": "e2479967b737cac60d58fe292d186e6d73a12b17007a4dea7b79dca0b1086312",
+      "bytes": 13462,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/execution-engine.js",
+      "repositoryPath": "original/040/src/execution-engine.js",
+      "gitBlobSha1": "6fc08cc769e5b0fb32581c634325f932cfd431e0",
+      "sha256": "9af565058c72f899444c95d42d17b510c190a183a3354f8aa3dbc24c1197f63b",
+      "bytes": 11252,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/execution-ui.js",
+      "repositoryPath": "original/040/src/execution-ui.js",
+      "gitBlobSha1": "cb508dcfde9c757f3d348abbf64bd2b5e595816f",
+      "sha256": "b8466689d50e461d2fc14679ee2ed639ae42009e7859c4af83caf677bb824826",
+      "bytes": 23869,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/financial-engine.js",
+      "repositoryPath": "original/040/src/financial-engine.js",
+      "gitBlobSha1": "9eeb5d61d2aa5ca9684de57fa90b5fd12813ac65",
+      "sha256": "2302db2824abf10b1f08ebfdd5bc4dee0e917843cbf51997c1d73d34c052aec9",
+      "bytes": 21903,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/financial-ui.js",
+      "repositoryPath": "original/040/src/financial-ui.js",
+      "gitBlobSha1": "129f29206b08a8b59419f6fdfe6771cdc082c6e8",
+      "sha256": "75556aa176f8d6b882ae1bdab52710d155e5edcd5fb295b6ccd075ffff92a967",
+      "bytes": 6491,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/formula-engine.js",
+      "repositoryPath": "original/040/src/formula-engine.js",
+      "gitBlobSha1": "c2efb409699a1ad7667f4f5a65923bb75eeec216",
+      "sha256": "70c9f1012403fe4397c85250ac0e5c4d9ed86386304047522e77384f390c6352",
+      "bytes": 11027,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/indicator-engine.js",
+      "repositoryPath": "original/040/src/indicator-engine.js",
+      "gitBlobSha1": "15cdac6355feafd761d0c27c58175ed2074fbd94",
+      "sha256": "57e4d60cb2a8ac8f925dbe1e3292827d6661962de0469bc5c22384d85f0033c2",
+      "bytes": 102905,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/indicator-ui.js",
+      "repositoryPath": "original/040/src/indicator-ui.js",
+      "gitBlobSha1": "83ffaa3a5e745fe257988c2cd520461e209b1a9b",
+      "sha256": "f44dd32ff3166c82168b9e3610924f7a8a104c68ca03889db4c247932c3f8c5c",
+      "bytes": 22951,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/iss-provider.js",
+      "repositoryPath": "original/040/src/iss-provider.js",
+      "gitBlobSha1": "5dbe023e426d57c5f623843dd9e8102c28088f97",
+      "sha256": "10bbcb731fe42780b79fd22b71fa05b79222759fb099a0e6129c4b503840d73c",
+      "bytes": 42444,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/issuer-document-engine.js",
+      "repositoryPath": "original/040/src/issuer-document-engine.js",
+      "gitBlobSha1": "601957d98495a2898b9504a250b20a57bd3be5eb",
+      "sha256": "b63e0e83cd75275eb0ae578e0f6ed2c163857a1731285a342bfa25d982526da8",
+      "bytes": 10233,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/layout-engine.js",
+      "repositoryPath": "original/040/src/layout-engine.js",
+      "gitBlobSha1": "05c0e9d1f1a200a1f98914bbe2773d856f7fe425",
+      "sha256": "11cc5b83557763ecc1a016b119e1072746e58092db20e2075c3f26e2ba99a9e1",
+      "bytes": 2030,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/layout-ui.js",
+      "repositoryPath": "original/040/src/layout-ui.js",
+      "gitBlobSha1": "6731d123aed4db24b9efe81521ded62ffae73dcd",
+      "sha256": "031d285ecaa20be96bcaa24943a9799d8c944de39ef8571324b71bbe86a07602",
+      "bytes": 5401,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/multicurrency-engine.js",
+      "repositoryPath": "original/040/src/multicurrency-engine.js",
+      "gitBlobSha1": "e69c45af03c9491c3c97775ab52e4899d00a372f",
+      "sha256": "7ebce3ab61d6b3e646d8fd2ec28ddbab0ad266371a8e2dbb8f8934ee276633fc",
+      "bytes": 69137,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/multicurrency-ui.js",
+      "repositoryPath": "original/040/src/multicurrency-ui.js",
+      "gitBlobSha1": "88ae2e4a62f20c237b068fba89ee00bcd88fa99d",
+      "sha256": "6e1fd662e9e336da9455773ffe8a8a60f221026f29b03ef70c099a46fb2c9615",
+      "bytes": 30199,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/news-policy-ui.js",
+      "repositoryPath": "original/040/src/news-policy-ui.js",
+      "gitBlobSha1": "9c86d20996393e3b2c1c472a56971428ee2b9bb4",
+      "sha256": "b28a7494a38d21d7ad592d339afe88bb35f944b31d1a6d7c26b78d5af7dc0401",
+      "bytes": 2567,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/news-policy.js",
+      "repositoryPath": "original/040/src/news-policy.js",
+      "gitBlobSha1": "47b93b3ffdde1788b998fa1f4b89e8cfb037e249",
+      "sha256": "01fd2ed43d123e2de6d3b3a2a0a75b2ef44bde8bd2dd79cc87b40bf87811c86f",
+      "bytes": 3600,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/pattern-engine.js",
+      "repositoryPath": "original/040/src/pattern-engine.js",
+      "gitBlobSha1": "19ba1f82f684b0e12f0ba2a51e54ba8496c28deb",
+      "sha256": "ff5007f7e02922c200762ca9ca1b3cf0a77079f37825d66a404da65cfc62ce49",
+      "bytes": 26295,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/portfolio-engine.js",
+      "repositoryPath": "original/040/src/portfolio-engine.js",
+      "gitBlobSha1": "1f55d1135213a84773de46a086f747f1f70ca7bf",
+      "sha256": "cbcc4b1137d54553390624e7a46203d320f1fe2147aa8e1941ad9412d26482a8",
+      "bytes": 10145,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/portfolio-ui.js",
+      "repositoryPath": "original/040/src/portfolio-ui.js",
+      "gitBlobSha1": "db898f19c693808722887a40f68d3ecc6342c915",
+      "sha256": "7a53629953e52617e4b774fd6ee2fe77599b3e4bf0074e6d1a45df73623f2a50",
+      "bytes": 26810,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/position-entitlement-engine.js",
+      "repositoryPath": "original/040/src/position-entitlement-engine.js",
+      "gitBlobSha1": "dff467a870c30db39e065554672e904cf663d9a6",
+      "sha256": "7630be87dddba5de09ef995d8c7410f7631a38f74387c443656b7f6d8d215852",
+      "bytes": 10804,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/pro-engine.js",
+      "repositoryPath": "original/040/src/pro-engine.js",
+      "gitBlobSha1": "b2dd93ca7251616d0664e2b66efc6fdb82c8f061",
+      "sha256": "bc92fa015fad912ab1806bc58fc8a0fbd05c5bcc499ae6744b7ffe288250e072",
+      "bytes": 20866,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/pro-ui.js",
+      "repositoryPath": "original/040/src/pro-ui.js",
+      "gitBlobSha1": "9dd50c33a527b05598926679007d8fb17321e4a8",
+      "sha256": "228a9817dccdb1b6d7dd7aab24fadb3481ee3fac551be7bf2cddc0511e21b28e",
+      "bytes": 21506,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/research-ui.js",
+      "repositoryPath": "original/040/src/research-ui.js",
+      "gitBlobSha1": "663e05be22c10e0810e2ea88ce6fef4d4453542c",
+      "sha256": "e9663bcb2fcc23547300336b75ca18cd1598fa4dc55389c9d357246a3cc47836",
+      "bytes": 24737,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/revision-chain-engine.js",
+      "repositoryPath": "original/040/src/revision-chain-engine.js",
+      "gitBlobSha1": "f53d55493e0c0b0b5fcfc6c8094730912d2f66cc",
+      "sha256": "95a8bbba76c842657ad04c420eb6a68164c6046b8f564e7d09642414064b420b",
+      "bytes": 7884,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/signal-engine.js",
+      "repositoryPath": "original/040/src/signal-engine.js",
+      "gitBlobSha1": "3a98af8b0caae913b732ef541cb660b61cabd9d5",
+      "sha256": "394980b4f0da89730d03755a1770b111309a40eb2aaf3e2b1593cc2896f9b51e",
+      "bytes": 5313,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
+    },
+    {
+      "archivePath": "src/signal-ui.js",
+      "repositoryPath": "original/040/src/signal-ui.js",
+      "gitBlobSha1": "716e3bc3cdd8e35e4faaca2d92bed9da7a454e5f",
+      "sha256": "6f52130ba19312c464e771f4a64a3a5659f9c7ad19de5fbde90138487e5cd718",
+      "bytes": 8241,
+      "source": "byte-identical script in original HTML; independently compared with original ZIP"
     }
   ],
   "fullTreeLocallyRecovered": true,
@@ -109,5 +389,12 @@
     "expected_parent_sha256": null,
     "merged": false
   },
-  "release": false
+  "release": false,
+  "sourceModuleTransfer": {
+    "javascriptFiles": 36,
+    "verifiedJavascriptFiles": 36,
+    "bytes": 850214,
+    "baseHtmlTransferred": false,
+    "method": "Verified archive SHA-256/CRC and all 421 manifest entries locally; each original JS module equals an exact byte span in original HTML, Git Blob API returned expected archive-derived SHA-1 for each module; raw source preserved."
+  }
 }
