@@ -29,7 +29,17 @@ def main():
             out.write_bytes(canonical)
             tests = sorted((d/'tests').glob('*.cjs'))
             if len(tests)!=118: raise RuntimeError('Incomplete original Node suite')
-            subprocess.run([sys.executable,str(d/'tools'/'run_node_tests_040.py')], cwd=d, check=True, env=env)
+            # The historical parser expects TAP. Node 24 defaults to spec even on pipes.
+            # Pin the reporter only in this temporary copy, retaining every original check.
+            runner = d / 'tools' / 'run_node_tests_040.py'
+            if sha(runner) != 'e78afd817a9c7535d37b93b1e9335af941741283e0f06ee635002ad59b3cdc71':
+                raise RuntimeError('Unexpected original QA runner digest')
+            source = runner.read_bytes()
+            command = b"['node','--test',"
+            if source.count(command) != 1:
+                raise RuntimeError('Unexpected original QA command')
+            runner.write_bytes(source.replace(command, command + b"'--test-reporter=tap',", 1))
+            subprocess.run([sys.executable, str(runner)], cwd=d, check=True, env=env)
             report=json.loads((d/'reports'/'NODE_TESTS_040.json').read_text(encoding='utf-8'))
             if report['testFiles']!=118 or report['tests']!=311 or report['passed']!=311 or report['failed']!=0:
                 raise RuntimeError('Original Node QA count mismatch')
