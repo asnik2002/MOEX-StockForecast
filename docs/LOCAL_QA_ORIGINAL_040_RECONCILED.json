@@ -1,0 +1,18 @@
+{
+  "sourceHead": "6743e9527114a8a082defc17881dc88002c2c0c1",
+  "archiveSha256": "bf74d5bb83eb1f4b5fad871c3d8f02aafae2345cf1d91f3b00e96ff685af0c8a",
+  "archiveMatrixDigest": "801c1e07222ef4edb304b9d74c44b2106dd56cee87e32ff3ce7faa43e599298d",
+  "gitTreeDigest": "9482c5e56f940149a6f31ef841b9dccb08bcce024a667adec4cb10a58e5d20fe",
+  "source": "Local verified original ZIP; Git tree paths, blob identities and sizes match all 412 retained archive files; no clean-clone claim",
+  "node": "v22.16.0",
+  "python": "3.13.5",
+  "nodeFiles": 118,
+  "nodePassed": 311,
+  "nodeFailed": 0,
+  "legacySuites": 27,
+  "legacyPassed": 398,
+  "legacyFailed": 0,
+  "legacySource": "Local original archive including non-imported archived Acorn; no new vendor redistribution",
+  "browser": "NOT_RUN",
+  "release": false
+}

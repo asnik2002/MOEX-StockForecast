@@ -66,37 +66,43 @@
       "archivePath": "tools/verify_manifest_040.py",
       "repositoryPath": "original/040/tools/verify_manifest_040.py",
       "gitBlobSha1": "9a0396516abdb8bb7682a440a2a49f46be9fb8fa",
-      "sha256": "ca0bd616f6d6be3807fdebf9ba4ac42bb3ff0f7d7748c15402570ea6aa1a9d8e"
+      "sha256": "ca0bd616f6d6be3807fdebf9ba4ac42bb3ff0f7d7748c15402570ea6aa1a9d8e",
+      "bytes": 710
     },
     {
       "archivePath": "tools/run_node_tests_040.py",
       "repositoryPath": "original/040/tools/run_node_tests_040.py",
       "gitBlobSha1": "87a2779534817cca86b2ee2fe1db15d2989545fb",
-      "sha256": "e78afd817a9c7535d37b93b1e9335af941741283e0f06ee635002ad59b3cdc71"
+      "sha256": "e78afd817a9c7535d37b93b1e9335af941741283e0f06ee635002ad59b3cdc71",
+      "bytes": 1010
     },
     {
       "archivePath": "src/sha256-fallback.js",
       "repositoryPath": "original/040/src/sha256-fallback.js",
       "gitBlobSha1": "1bd05b6c0e2d752cd979385dff49889a3aa6a184",
-      "sha256": "ade628295db5a8d835ff39bad8cf0512abafb532cc06fa51258bd704e0f15d5b"
+      "sha256": "ade628295db5a8d835ff39bad8cf0512abafb532cc06fa51258bd704e0f15d5b",
+      "bytes": 2226
     },
     {
       "archivePath": "tests/test-sha256-fallback-040.cjs",
       "repositoryPath": "original/040/tests/test-sha256-fallback-040.cjs",
       "gitBlobSha1": "ffa2dcd41fb823223a0cc864430154ef5b5375ee",
-      "sha256": "c7242cb3532242be6770991e332fe2bc23099a77a0fdf09cbd2fece67291ed74"
+      "sha256": "c7242cb3532242be6770991e332fe2bc23099a77a0fdf09cbd2fece67291ed74",
+      "bytes": 793
     },
     {
       "archivePath": "qa_legacy/vendor/ACORN_LICENSE",
       "repositoryPath": "original/040/qa_legacy/vendor/ACORN_LICENSE",
       "gitBlobSha1": "9d71cc63a35e7d878787e5159b5b163739486220",
-      "sha256": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7"
+      "sha256": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+      "bytes": 1099
     },
     {
       "archivePath": "reports/RELEASE_GATE_040.json",
       "repositoryPath": "original/040/reports/RELEASE_GATE_040.json",
       "gitBlobSha1": "9d8f9911b55ce8339f734406e88005eee3e99b79",
-      "sha256": "e7fb702a4d873e994ab65659e532d78f81674e8ff8cbf47c68b3205fa848223a"
+      "sha256": "e7fb702a4d873e994ab65659e532d78f81674e8ff8cbf47c68b3205fa848223a",
+      "bytes": 1407
     },
     {
       "archivePath": "src/cbr-archive-engine.js",
@@ -3017,9 +3023,9 @@
   },
   "referenceRecovery": {
     "stage65_2": "EXACT_TRANSFERRED",
-    "stage65_3": "PENDING",
-    "stage65_4_039": "PENDING",
-    "stage65_4": "EXACT_LOCAL_REGENERATION_NOT_TRANSFERRED",
+    "stage65_3": "EXACT_TRANSFERRED",
+    "stage65_4_039": "EXACT_TRANSFERRED",
+    "stage65_4": "EXACT_TRANSFERRED",
     "numpy": "2.3.5",
     "scipy": "1.17.0",
     "regeneratedSha256": "1734e7c0bc7ffb95c31af6e4b5c2b1e982f5808fe61c30e5f8ae6e69f33a7d4a",
@@ -4532,5 +4538,13 @@
       "failed": 0
     },
     "release": false
+  },
+  "provenanceMatrix": {
+    "path": "docs/ORIGINAL_040_MATRIX.json",
+    "archiveTupleSha256": "801c1e07222ef4edb304b9d74c44b2106dd56cee87e32ff3ce7faa43e599298d",
+    "trackedTupleSha256": "9482c5e56f940149a6f31ef841b9dccb08bcce024a667adec4cb10a58e5d20fe",
+    "entries": 427,
+    "tracked": 412,
+    "excluded": 15
   }
 }
