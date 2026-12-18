@@ -1,16 +1,52 @@
 """Rebuild and test the original 040 in a temporary directory; never modify tracked originals."""
 import argparse, hashlib, os, pathlib, shutil, subprocess, sys, tempfile, json
-root = pathlib.Path(__file__).resolve().parents[1]
-archive = root / 'original' / '040'
+DEFAULT_ROOT = pathlib.Path(__file__).resolve().parents[1]
 expected = 'f19e328b899d3c0d73e3ab81c6aff18ccc65a1c2256d01f7c1e0c5ba08927bda'
 acorn_sha = 'fdb08546776ec6228b03e8d02b40d4ab3255bae5f401adba7ff5dad927ac5c9c'
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def run_original_node_qa(runner, directory, env, qa_log=None):
+    """Preserve the full TAP log before TemporaryDirectory is removed."""
+    log = directory / 'reports' / 'NODE_TESTS_040.log'
+    if log.exists():
+        raise RuntimeError('Unexpected pre-existing Node QA log in isolated tree')
+    try:
+        subprocess.run([sys.executable, str(runner)], cwd=directory, check=True, env=env)
+    except subprocess.CalledProcessError:
+        if log.is_file():
+            raw = log.read_bytes()
+            print('=== FULL ORIGINAL NODE QA TAP (FAILURE) ===', flush=True)
+            sys.stdout.buffer.write(raw)
+            sys.stdout.buffer.flush()
+            print('\n=== END FULL ORIGINAL NODE QA TAP ===', flush=True)
+        else:
+            print('Original Node QA exited before generating a TAP log', file=sys.stderr)
+        raise
+    finally:
+        if qa_log is not None and log.is_file():
+            # Never overwrite an earlier user's evidence.
+            with qa_log.open('xb') as output:
+                output.write(log.read_bytes())
+            print('Complete original Node QA log saved: ' + str(qa_log), flush=True)
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--qa', action='store_true')
+    parser.add_argument('--project-root', type=pathlib.Path, default=DEFAULT_ROOT,
+                        help='Explicit project directory to read (default: script repository)')
+    parser.add_argument('--qa-log', type=pathlib.Path,
+                        help='New complete Node TAP log file outside project; saved even on failure')
     parser.add_argument('--legacy-acorn', type=pathlib.Path, help='Explicit archived Acorn file; verified SHA-256, temporary QA only')
     args = parser.parse_args()
     if args.legacy_acorn and not args.qa: parser.error('--legacy-acorn requires --qa')
+    if args.qa_log and not args.qa: parser.error('--qa-log requires --qa')
+    root = args.project_root.resolve()
+    archive = root / 'original' / '040'
+    qa_log = args.qa_log.resolve() if args.qa_log else None
+    if qa_log is not None:
+        if root == qa_log or root in qa_log.parents:
+            parser.error('--qa-log must be outside the project')
+        if not qa_log.parent.is_dir() or qa_log.exists():
+            parser.error('--qa-log requires a new file in an existing directory')
     subprocess.run(['node', str(root/'tools/verify-original-040.mjs')], cwd=root, check=True)
     with tempfile.TemporaryDirectory(prefix='moex-040-rebuild-') as directory:
         d = pathlib.Path(directory)
@@ -39,7 +75,7 @@ def main():
             if source.count(command) != 1:
                 raise RuntimeError('Unexpected original QA command')
             runner.write_bytes(source.replace(command, command + b"'--test-reporter=tap',", 1))
-            subprocess.run([sys.executable, str(runner)], cwd=d, check=True, env=env)
+            run_original_node_qa(runner, d, env, qa_log)
             report=json.loads((d/'reports'/'NODE_TESTS_040.json').read_text(encoding='utf-8'))
             if report['testFiles']!=118 or report['tests']!=311 or report['passed']!=311 or report['failed']!=0:
                 raise RuntimeError('Original Node QA count mismatch')
