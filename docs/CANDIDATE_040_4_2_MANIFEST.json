@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "release": false,
+  "status": "NON_RELEASE_PERFORMANCE_CANDIDATE",
+  "parent": {
+    "path": "dist/MOEX_StockForecast_040_4_1.html",
+    "bytes": 1915920,
+    "sha256": "0ce2046a616b659cbfb4cdfdd324023c853071ae11a1fb33aaadbb041e820487"
+  },
+  "candidate": {
+    "path": "dist/MOEX_StockForecast_040_4_2.html",
+    "bytes": 1916227,
+    "sha256": "055b621e718945e28decd4df9897c8c7640f10ad2696b5ef60f46ff6b0292908"
+  },
+  "scope": "Chronological incremental valuation; archived code and existing candidates unchanged."
+}
