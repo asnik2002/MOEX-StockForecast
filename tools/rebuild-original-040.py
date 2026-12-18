@@ -31,6 +31,8 @@ def run_original_node_qa(runner, directory, env, qa_log=None):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--qa', action='store_true')
+    parser.add_argument('--test-concurrency', type=int, choices=range(1,33),
+                        help='Node test file scheduling limit (1 for isolated timing; all assertions retained)')
     parser.add_argument('--project-root', type=pathlib.Path, default=DEFAULT_ROOT,
                         help='Explicit project directory to read (default: script repository)')
     parser.add_argument('--qa-log', type=pathlib.Path,
@@ -39,6 +41,7 @@ def main():
     args = parser.parse_args()
     if args.legacy_acorn and not args.qa: parser.error('--legacy-acorn requires --qa')
     if args.qa_log and not args.qa: parser.error('--qa-log requires --qa')
+    if args.test_concurrency and not args.qa: parser.error('--test-concurrency requires --qa')
     root = args.project_root.resolve()
     archive = root / 'original' / '040'
     qa_log = args.qa_log.resolve() if args.qa_log else None
@@ -74,7 +77,12 @@ def main():
             command = b"['node','--test',"
             if source.count(command) != 1:
                 raise RuntimeError('Unexpected original QA command')
-            runner.write_bytes(source.replace(command, command + b"'--test-reporter=tap',", 1))
+            reporter = b"'--test-reporter=tap',"
+            if args.test_concurrency is not None:
+                reporter += ("'--test-concurrency=%d'," % args.test_concurrency).encode('ascii')
+            print(json.dumps({'nodeTestFileScheduling':args.test_concurrency if args.test_concurrency is not None else 'node-default',
+                              'testFiles':len(tests),'timingAssertionsUnchanged':True}),flush=True)
+            runner.write_bytes(source.replace(command, command + reporter, 1))
             run_original_node_qa(runner, d, env, qa_log)
             report=json.loads((d/'reports'/'NODE_TESTS_040.json').read_text(encoding='utf-8'))
             if report['testFiles']!=118 or report['tests']!=311 or report['passed']!=311 or report['failed']!=0:
