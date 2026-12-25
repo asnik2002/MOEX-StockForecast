@@ -75,7 +75,7 @@ class AggregateCache:
                 (slot,cache_key,publication,body,checksum) VALUES (%s,%s,%s,%s,%s)
                 ON CONFLICT (slot) DO UPDATE SET cache_key=excluded.cache_key,
                 publication=excluded.publication,body=excluded.body,checksum=excluded.checksum
-                WHERE old.publication<=excluded.publication""",(slot,key,revision,raw,digest))
+                WHERE old.cache_key<>excluded.cache_key OR old.publication<=excluded.publication""",(slot,key,revision,raw,digest))
         return True
 
     def get_tiles(self,keys):
@@ -104,7 +104,7 @@ class AggregateCache:
             body=canonical(value)
             if len(body.encode())>MAX_BYTES:continue
             row=dict(slot=slot,cache_key=key,publication=rev,body=body,checksum=hashlib.sha256(body.encode()).hexdigest())
-            if slot not in by_slot or by_slot[slot]['publication']<=rev:by_slot[slot]=row
+            if slot not in by_slot or by_slot[slot]['cache_key']!=key or by_slot[slot]['publication']<=rev:by_slot[slot]=row
         if not by_slot:return False
         with self.repo.connect() as c:
             c.execute("SET LOCAL lock_timeout='300ms'")
@@ -115,5 +115,5 @@ class AggregateCache:
                 ORDER BY slot
                 ON CONFLICT(slot) DO UPDATE SET cache_key=excluded.cache_key,
                 publication=excluded.publication,body=excluded.body,checksum=excluded.checksum
-                WHERE old.publication<=excluded.publication""",(canonical(list(by_slot.values())),))
+                WHERE old.cache_key<>excluded.cache_key OR old.publication<=excluded.publication""",(canonical(list(by_slot.values())),))
         return True
