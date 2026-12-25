@@ -1,0 +1,256 @@
+{
+  "origin": {
+    "cutoff": "2026-12-19T03:06:17+00:00",
+    "publication": 3
+  },
+  "notices": [
+    {
+      "market": "shares",
+      "date": "2026-01-01",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-01-02",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-01-03",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-01-04",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-01-07",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-02-23",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-03-08",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-05-01",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-05-09",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-06-12",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-11-04",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-12-31",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 1,
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7"
+    },
+    {
+      "market": "shares",
+      "date": "2026-02-23",
+      "status": "supplementary",
+      "sourceUrl": "https://www.moex.com/n96571",
+      "publishedAt": "2025-12-30T10:34:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 2,
+      "evidenceId": "6c2b8525d4373b142a4f7566ab4308d2c345d29fd0e63f73f57d0aaf000e9ea9"
+    },
+    {
+      "market": "shares",
+      "date": "2026-05-01",
+      "status": "supplementary",
+      "sourceUrl": "https://www.moex.com/n96571",
+      "publishedAt": "2025-12-30T10:34:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 2,
+      "evidenceId": "6c2b8525d4373b142a4f7566ab4308d2c345d29fd0e63f73f57d0aaf000e9ea9"
+    },
+    {
+      "market": "shares",
+      "date": "2026-06-12",
+      "status": "supplementary",
+      "sourceUrl": "https://www.moex.com/n96571",
+      "publishedAt": "2025-12-30T10:34:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 2,
+      "evidenceId": "6c2b8525d4373b142a4f7566ab4308d2c345d29fd0e63f73f57d0aaf000e9ea9"
+    },
+    {
+      "market": "shares",
+      "date": "2026-11-04",
+      "status": "supplementary",
+      "sourceUrl": "https://www.moex.com/n96571",
+      "publishedAt": "2025-12-30T10:34:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 2,
+      "evidenceId": "6c2b8525d4373b142a4f7566ab4308d2c345d29fd0e63f73f57d0aaf000e9ea9"
+    },
+    {
+      "market": "shares",
+      "date": "2026-11-28",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n105719",
+      "publishedAt": "2026-11-03T17:56:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 3,
+      "evidenceId": "cecad5ed8b84629530ba0a4b57091dd90ad0bc2876033bedad7d1ba9b649e6ce"
+    },
+    {
+      "market": "shares",
+      "date": "2026-11-29",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n105719",
+      "publishedAt": "2026-11-03T17:56:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 3,
+      "evidenceId": "cecad5ed8b84629530ba0a4b57091dd90ad0bc2876033bedad7d1ba9b649e6ce"
+    },
+    {
+      "market": "shares",
+      "date": "2026-12-31",
+      "status": "closed",
+      "sourceUrl": "https://www.moex.com/n105719",
+      "publishedAt": "2026-11-03T17:56:00+03:00",
+      "knownAt": "2026-12-19T03:06:17+00:00",
+      "publication": 3,
+      "evidenceId": "cecad5ed8b84629530ba0a4b57091dd90ad0bc2876033bedad7d1ba9b649e6ce"
+    }
+  ],
+  "evidence": [
+    {
+      "evidenceId": "3225af70e4c836c3109c6200fd432de1bf36f4afd02b8d1b94dfe811fc7bb2f7",
+      "url": "https://www.moex.com/n94172",
+      "publishedAt": "2025-10-06T09:53:00+03:00",
+      "facts": {
+        "market": "shares",
+        "dates": [
+          "01-01",
+          "01-02",
+          "01-03",
+          "01-04",
+          "01-07",
+          "02-23",
+          "03-08",
+          "05-01",
+          "05-09",
+          "06-12",
+          "11-04",
+          "12-31"
+        ],
+        "status": "closed"
+      },
+      "captureKind": "manual normalized facts from official published notice; not original bytes"
+    },
+    {
+      "evidenceId": "6c2b8525d4373b142a4f7566ab4308d2c345d29fd0e63f73f57d0aaf000e9ea9",
+      "url": "https://www.moex.com/n96571",
+      "publishedAt": "2025-12-30T10:34:00+03:00",
+      "facts": {
+        "market": "shares",
+        "dates": [
+          "02-23",
+          "05-01",
+          "06-12",
+          "11-04"
+        ],
+        "status": "supplementary"
+      },
+      "captureKind": "manual normalized facts from official published notice; not original bytes"
+    },
+    {
+      "evidenceId": "cecad5ed8b84629530ba0a4b57091dd90ad0bc2876033bedad7d1ba9b649e6ce",
+      "url": "https://www.moex.com/n105719",
+      "publishedAt": "2026-11-03T17:56:00+03:00",
+      "facts": {
+        "market": "shares",
+        "dates": [
+          "11-28",
+          "11-29",
+          "12-31"
+        ],
+        "status": "closed"
+      },
+      "captureKind": "manual normalized facts from official published notice; not original bytes"
+    }
+  ],
+  "scope": "partial market-level documented exceptions; no board-specific hours/settlement; historical publishedAt not treated as captured knownAt"
+}

@@ -1,0 +1,1 @@
+Chromium worker fixture: BLOCKED; /usr/lib/chromium/chromium absent. PostgreSQL isolated fixture: BLOCKED; psycopg missing, no psql/initdb/postgres binary. Python runtime: Python 3.12.16

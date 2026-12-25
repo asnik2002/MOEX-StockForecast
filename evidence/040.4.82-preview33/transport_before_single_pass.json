@@ -1,0 +1,68 @@
+{
+  "scope": "synthetic CPU encode only; no browser, DB or transfer",
+  "samples": [
+    {
+      "rows": 1000,
+      "format": "json",
+      "bytes": 118366,
+      "encodeMedianMs": 1.847,
+      "encodeP95Ms": 2.666
+    },
+    {
+      "rows": 1000,
+      "format": "base64",
+      "bytes": 64083,
+      "encodeMedianMs": 2.037,
+      "encodeP95Ms": 3.721
+    },
+    {
+      "rows": 1000,
+      "format": "raw",
+      "bytes": 48043,
+      "encodeMedianMs": 1.78,
+      "encodeP95Ms": 2.385
+    },
+    {
+      "rows": 10000,
+      "format": "json",
+      "bytes": 1185001,
+      "encodeMedianMs": 19.02,
+      "encodeP95Ms": 23.464
+    },
+    {
+      "rows": 10000,
+      "format": "base64",
+      "bytes": 640084,
+      "encodeMedianMs": 19.362,
+      "encodeP95Ms": 23.428
+    },
+    {
+      "rows": 10000,
+      "format": "raw",
+      "bytes": 480044,
+      "encodeMedianMs": 17.73,
+      "encodeP95Ms": 21.33
+    },
+    {
+      "rows": 20000,
+      "format": "json",
+      "bytes": 2378340,
+      "encodeMedianMs": 35.574,
+      "encodeP95Ms": 38.488
+    },
+    {
+      "rows": 20000,
+      "format": "base64",
+      "bytes": 1280084,
+      "encodeMedianMs": 41.548,
+      "encodeP95Ms": 48.36
+    },
+    {
+      "rows": 20000,
+      "format": "raw",
+      "bytes": 960044,
+      "encodeMedianMs": 37.163,
+      "encodeP95Ms": 42.42
+    }
+  ]
+}

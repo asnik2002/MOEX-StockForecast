@@ -1,0 +1,5 @@
+{
+  "stooq": {"symbols":["aapl.us","msft.us","spy.us","eurusd","xauusd"],"from":"1990-01-01"},
+  "binancevision": {"symbols":["BTCUSDT","ETHUSDT"],"from":"2024-01-01"},
+  "sec": {"symbols":["0000320193","0000789019"],"contact":""}
+}

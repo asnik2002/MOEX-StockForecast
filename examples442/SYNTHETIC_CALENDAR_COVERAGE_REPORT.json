@@ -1,0 +1,361 @@
+{
+  "kind": "archiveCalendarComparison442",
+  "origin": {
+    "id": null,
+    "publication": 52,
+    "cutoff": "2025-02-01T18:00:00+00:00"
+  },
+  "series": {
+    "a": {
+      "provider": "moex",
+      "ticker": "QA441",
+      "group": "shares",
+      "board": "TQBR",
+      "variant": "4444444444444444444444444444444444444444444444444444444444444444",
+      "interval": "D1"
+    },
+    "b": {
+      "provider": "custom",
+      "ticker": "QA441",
+      "group": "shares",
+      "board": "TQBR",
+      "variant": "4444444444444444444444444444444444444444444444444444444444444444",
+      "interval": "D1"
+    }
+  },
+  "window": {
+    "from": "2025-01-06",
+    "to": "2025-01-12"
+  },
+  "tolerancePct": "0.5",
+  "counts": {
+    "equal": 1,
+    "different": 1,
+    "onlyA": 1,
+    "onlyB": 1,
+    "notComparable": 0
+  },
+  "datesWithUnavailableFields": 1,
+  "rows": [
+    {
+      "date": "2025-01-06",
+      "a": {
+        "date": "2025-01-06",
+        "open": 100.0,
+        "high": 110.0,
+        "low": 90.0,
+        "close": 100.0,
+        "volume": 10.0,
+        "value": 1000.0,
+        "trades": 5.0,
+        "currency": "RUB",
+        "board": "TQBR",
+        "unit": "per-share",
+        "venue": "MOEX",
+        "adjustment": "raw",
+        "retrievedAt": "2025-02-01T12:00:00.000Z"
+      },
+      "b": {
+        "date": "2025-01-06",
+        "open": 100.0,
+        "high": 110.0,
+        "low": 90.0,
+        "close": 102.0,
+        "volume": 10.0,
+        "value": 1000.0,
+        "trades": 5.0,
+        "currency": "RUB",
+        "board": "TQBR",
+        "unit": "per-share",
+        "venue": "MOEX",
+        "adjustment": "raw",
+        "retrievedAt": "2025-02-01T12:00:00.000Z"
+      },
+      "status": "different",
+      "reason": null,
+      "delta": "2.0",
+      "pct": "1.96078431",
+      "differences": [
+        "close"
+      ],
+      "fields": {
+        "open": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "high": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "low": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "close": {
+          "delta": "2.0",
+          "pct": "1.96078431",
+          "different": true
+        },
+        "volume": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "value": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "trades": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        }
+      },
+      "incompleteFields": [],
+      "dimensions": [],
+      "coverageStatus": "presentBoth",
+      "calendar": {
+        "status": "trading",
+        "id": "rev-0",
+        "publication": 20,
+        "knownAt": "2025-02-01T12:05:00Z",
+        "evidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "date": "2025-01-07",
+      "a": null,
+      "b": {
+        "date": "2025-01-07",
+        "open": 100.0,
+        "high": 110.0,
+        "low": 90.0,
+        "close": 100.0,
+        "volume": 10.0,
+        "value": 1000.0,
+        "trades": 5.0,
+        "currency": "RUB",
+        "board": "TQBR",
+        "unit": "per-share",
+        "venue": "MOEX",
+        "adjustment": "raw",
+        "retrievedAt": "2025-02-01T12:00:00.000Z"
+      },
+      "status": "onlyB",
+      "reason": null,
+      "delta": null,
+      "pct": null,
+      "differences": [],
+      "fields": {},
+      "incompleteFields": [],
+      "dimensions": [],
+      "coverageStatus": "potentialGapA",
+      "calendar": {
+        "status": "trading",
+        "id": "rev-1",
+        "publication": 21,
+        "knownAt": "2025-02-01T12:05:00Z",
+        "evidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "date": "2025-01-08",
+      "a": {
+        "date": "2025-01-08",
+        "open": 100.0,
+        "high": 110.0,
+        "low": 90.0,
+        "close": 100.0,
+        "volume": null,
+        "value": 1000.0,
+        "trades": 5.0,
+        "currency": "RUB",
+        "board": "TQBR",
+        "unit": "per-share",
+        "venue": "MOEX",
+        "adjustment": "raw",
+        "retrievedAt": "2025-02-01T12:00:00.000Z"
+      },
+      "b": {
+        "date": "2025-01-08",
+        "open": 100.0,
+        "high": 110.0,
+        "low": 90.0,
+        "close": 100.0,
+        "volume": 0.0,
+        "value": 1000.0,
+        "trades": 5.0,
+        "currency": "RUB",
+        "board": "TQBR",
+        "unit": "per-share",
+        "venue": "MOEX",
+        "adjustment": "raw",
+        "retrievedAt": "2025-02-01T12:00:00.000Z"
+      },
+      "status": "equal",
+      "reason": null,
+      "delta": "0.0",
+      "pct": "0.00000000",
+      "differences": [],
+      "fields": {
+        "open": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "high": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "low": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "close": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "value": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        },
+        "trades": {
+          "delta": "0.0",
+          "pct": "0.00000000",
+          "different": false
+        }
+      },
+      "incompleteFields": [
+        "volume"
+      ],
+      "dimensions": [],
+      "coverageStatus": "presentBoth",
+      "calendar": {
+        "status": "trading",
+        "id": "rev-2",
+        "publication": 22,
+        "knownAt": "2025-02-01T12:05:00Z",
+        "evidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "date": "2025-01-09",
+      "a": {
+        "date": "2025-01-09",
+        "open": 100.0,
+        "high": 110.0,
+        "low": 90.0,
+        "close": 100.0,
+        "volume": 10.0,
+        "value": 1000.0,
+        "trades": 5.0,
+        "currency": "RUB",
+        "board": "TQBR",
+        "unit": "per-share",
+        "venue": "MOEX",
+        "adjustment": "raw",
+        "retrievedAt": "2025-02-01T12:00:00.000Z"
+      },
+      "b": null,
+      "status": "onlyA",
+      "reason": null,
+      "delta": null,
+      "pct": null,
+      "differences": [],
+      "fields": {},
+      "incompleteFields": [],
+      "dimensions": [],
+      "coverageStatus": "dataOnNonTrading",
+      "calendar": {
+        "status": "halted",
+        "id": "rev-3",
+        "publication": 23,
+        "knownAt": "2025-02-01T12:05:00Z",
+        "evidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "date": "2025-01-10",
+      "a": null,
+      "b": null,
+      "status": "noCandles",
+      "reason": null,
+      "delta": null,
+      "pct": null,
+      "differences": [],
+      "fields": {},
+      "incompleteFields": [],
+      "dimensions": [],
+      "coverageStatus": "potentialGapBoth",
+      "calendar": {
+        "status": "trading",
+        "id": "rev-4",
+        "publication": 24,
+        "knownAt": "2025-02-01T12:05:00Z",
+        "evidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "date": "2025-01-11",
+      "a": null,
+      "b": null,
+      "status": "noCandles",
+      "reason": null,
+      "delta": null,
+      "pct": null,
+      "differences": [],
+      "fields": {},
+      "incompleteFields": [],
+      "dimensions": [],
+      "coverageStatus": "nonTrading",
+      "calendar": {
+        "status": "closed",
+        "id": "rev-5",
+        "publication": 25,
+        "knownAt": "2025-02-01T12:05:00Z",
+        "evidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+      }
+    },
+    {
+      "date": "2025-01-12",
+      "a": null,
+      "b": null,
+      "status": "noCandles",
+      "reason": null,
+      "delta": null,
+      "pct": null,
+      "differences": [],
+      "fields": {},
+      "incompleteFields": [],
+      "dimensions": [],
+      "coverageStatus": "calendarUnknown",
+      "calendar": null
+    }
+  ],
+  "scope": "Calendar diagnostic for every civil date; a completed board session does not prove this instrument traded. No automatic repair.",
+  "coverage": {
+    "zone": "Europe/Moscow",
+    "counts": {
+      "potentialGapBoth": 1,
+      "potentialGapA": 1,
+      "potentialGapB": 0,
+      "presentBoth": 2,
+      "nonTrading": 1,
+      "dataOnNonTrading": 1,
+      "calendarUnknown": 1,
+      "calendarConflict": 0,
+      "sessionUnclosed": 0,
+      "future": 0
+    },
+    "calendarMarket": "shares",
+    "calendarBoard": "TQBR"
+  }
+}

@@ -1,0 +1,2 @@
+seriesKey;board;currency;unit;adjustment;venue;date;open;high;low;close;volume;value;trades
+"series:{""provider"":""file"",""ticker"":""QA447B"",""group"":""shares"",""board"":""TQBR"",""variant"":""aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"",""interval"":""D1""}";TQBR;RUB;per-share;raw;MOEX;2025-01-07;100.0;102.0;98.0;101.0;;0.0;2

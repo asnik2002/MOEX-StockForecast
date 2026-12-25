@@ -1,0 +1,15 @@
+{
+  "scope":"One small historical sample each, provider API only, not user workstation or SQL acceptance",
+  "results":[
+    {"provider":"binance","sample":"BTCUSDT D1 2024-01-01","result":"PASS","rows":1},
+    {"provider":"bybit","sample":"BTCUSDT D1 2024-01-01","result":"BLOCKED","http":403},
+    {"provider":"okx","sample":"BTC-USDT D1 2024-01-01","result":"PASS","rows":1},
+    {"provider":"coinbase","sample":"BTC-USD D1 2024-01-01","result":"PASS","rows":1},
+    {"provider":"ecb","sample":"USD/EUR January 2024","result":"BLOCKED","error":"network/DNS/TLS/timeout"},
+    {"provider":"worldbank","sample":"USA GDP 2024","result":"BLOCKED","error":"network/DNS/TLS/timeout"},
+    {"provider":"cbr","sample":"R01235 Jan 2024","result":"PASS","rows":5},
+    {"provider":"dukascopy","sample":"EURUSD hourly ticks 2024-01-02","result":"BLOCKED","http":503},
+    {"provider":"binancevision","sample":"BTCUSDT trades 2017-08-17, ZIP and checksum","result":"PASS","rows":3427},
+    {"provider":"cftc","sample":"contract 067651 January 2024","result":"PASS","rows":5}
+  ]
+}

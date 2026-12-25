@@ -1,0 +1,2 @@
+PASS exact CSP: {'script-src': 54, 'style-src': 14}
+PASS JS syntax: 54 scripts

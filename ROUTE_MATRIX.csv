@@ -1,0 +1,103 @@
+﻿Route;Client recognized;Server path;Status
+/archive/v1/bonds/broker-batch-preview;True;True;static only
+/archive/v1/bonds/broker-draft-preview;True;True;static only
+/archive/v1/bonds/coupon-accrual-preview;True;True;static only
+/archive/v1/bonds/nominal-preview;True;True;static only
+/archive/v1/bonds/trade-preview;True;True;static only
+/archive/v1/bulk/commit;True;True;static only
+/archive/v1/bulk/get;True;True;static only
+/archive/v1/bulk/lookup;True;True;static only
+/archive/v1/bulk/pair;True;True;static only
+/archive/v1/bulk/read;True;True;static only
+/archive/v1/catalog;True;True;static only
+/archive/v1/event/get;True;True;static only
+/archive/v1/event/list;True;True;static only
+/archive/v1/event/put;True;True;static only
+/archive/v1/event/revisions;True;True;static only
+/archive/v1/event/snapshots;True;True;static only
+/archive/v1/execution/register;True;True;static only
+/archive/v1/execution/snapshots;True;True;static only
+/archive/v1/financial/action;True;True;static only
+/archive/v1/financial/coverage;True;True;static only
+/archive/v1/financial/evidence;True;True;static only
+/archive/v1/financial/evidence/get;True;True;static only
+/archive/v1/financial/observations;True;True;static only
+/archive/v1/financial/origin;True;True;static only
+/archive/v1/financial/origins;True;True;static only
+/archive/v1/financial/reconciliation;True;True;static only
+/archive/v1/financial/snapshots;True;True;static only
+/archive/v1/financial/variant;True;True;static only
+/archive/v1/financial/variant/get;True;True;static only
+/archive/v1/health;True;True;static only
+/archive/v1/history/calendar-compare;True;True;static only
+/archive/v1/history/csv-append;True;True;static only
+/archive/v1/history/csv-batch-append;False;True;legacy deliberately rejected
+/archive/v1/history/csv-batch-preview;False;True;static only
+/archive/v1/history/csv-preview;True;True;static only
+/archive/v1/history/csv-template;True;True;static only
+/archive/v1/history/daily-compare;True;True;static only
+/archive/v1/history/file-append;True;True;static only
+/archive/v1/history/file-preview;True;True;static only
+/archive/v1/history/file-template;True;True;static only
+/archive/v1/history/gap-append;True;True;static only
+/archive/v1/history/gap-preview;True;True;static only
+/archive/v1/history/import-batch-integrity;True;True;static only
+/archive/v1/history/import-commit;True;True;static only
+/archive/v1/history/import-coverage;True;True;static only
+/archive/v1/history/import-execution-reference;True;True;static only
+/archive/v1/history/import-export;True;True;static only
+/archive/v1/history/import-guarded-input;True;True;static only
+/archive/v1/history/import-history;True;True;static only
+/archive/v1/history/import-model-readiness;True;True;static only
+/archive/v1/history/import-model-run;True;True;static only
+/archive/v1/history/import-page;True;True;static only
+/archive/v1/history/import-pit-input;True;True;static only
+/archive/v1/history/import-policy-append;True;True;static only
+/archive/v1/history/import-policy-execution;True;True;static only
+/archive/v1/history/import-policy-history;True;True;static only
+/archive/v1/history/import-policy-pit;True;True;static only
+/archive/v1/history/import-prepare;True;True;static only
+/archive/v1/history/import-reconcile;True;True;static only
+/archive/v1/history/import-remediation;True;True;static only
+/archive/v1/history/import-remediation-delta;True;True;static only
+/archive/v1/history/import-status;True;True;static only
+/archive/v1/history/import-verify;True;True;static only
+/archive/v1/ingest;True;True;static only
+/archive/v1/instrument/register;True;True;static only
+/archive/v1/ledger/append;True;True;static only
+/archive/v1/ledger/compensate;False;True;static only
+/archive/v1/ledger/context;False;True;static only
+/archive/v1/ledger/context/revise;False;True;static only
+/archive/v1/ledger/preview;False;True;static only
+/archive/v1/ledger/snapshot;True;True;static only
+/archive/v1/marker;True;True;static only
+/archive/v1/migrate;True;True;static only
+/archive/v1/migrate-all;True;True;static only
+/archive/v1/notices/append;True;True;static only
+/archive/v1/notices/snapshot;True;True;static only
+/archive/v1/portfolio/marks;False;True;static only
+/archive/v1/portfolio/snapshot;True;True;static only
+/archive/v1/portfolio/tax;False;True;static only
+/archive/v1/read;True;True;static only
+/archive/v1/reference/list;False;True;static only
+/archive/v1/reference/register;False;True;static only
+/archive/v1/reference/revisions;False;True;static only
+/archive/v1/revisions;True;True;static only
+/archive/v1/source/head;False;True;static only
+/archive/v1/source/import;False;True;static only
+/archive/v1/source/parity;False;True;static only
+/archive/v1/source/snapshot;True;True;static only
+/archive/v1/source/sync;False;True;static only
+/archive/v1/source/verified-sync;True;True;static only
+/archive/v1/ticks/commit;True;True;static only
+/archive/v1/trades/read;True;True;static only
+/archive/v1/downloader/status;True;True;new contract static/mock only
+/archive/v1/downloader/start;True;True;new contract static/mock only
+/archive/v1/downloader/pause;True;True;new contract static/mock only
+/archive/v1/downloader/resume;True;True;new contract static/mock only
+/archive/v1/downloader/retry;True;True;new contract static/mock only
+/archive/v1/downloader/abandon;True;True;new contract static/mock only
+/archive/v1/downloader/coverage;True;True;new contract static/mock only
+/archive/v1/mt5/status;True;True;static/mock only
+/archive/v1/mt5/symbols;True;True;static/mock only
+/archive/v1/mt5/read;True;True;static/mock only

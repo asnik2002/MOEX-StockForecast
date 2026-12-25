@@ -1,0 +1,89 @@
+{
+  "account": "qa-430",
+  "expectedHead": null,
+  "events": [
+    {
+      "id": "deposit",
+      "type": "DEPOSIT",
+      "currency": "USD",
+      "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+      "sequence": 0,
+      "at": "2025-01-02T08:00:00Z",
+      "amount": "1000"
+    },
+    {
+      "id": "buy",
+      "type": "BUY",
+      "currency": "USD",
+      "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+      "sequence": 0,
+      "at": "2025-01-02T10:00:00Z",
+      "isin": "US0378331005",
+      "sessionDate": "2025-01-02",
+      "settlementDate": "2025-01-02",
+      "quantity": "5",
+      "price": "100",
+      "fee": "1"
+    },
+    {
+      "id": "settle",
+      "type": "SETTLE",
+      "currency": "USD",
+      "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+      "sequence": 0,
+      "at": "2025-01-02T18:00:00Z",
+      "tradeId": "buy",
+      "amount": "501"
+    },
+    {
+      "id": "entitlement",
+      "type": "COUPON_ENTITLEMENT",
+      "currency": "USD",
+      "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+      "sequence": 0,
+      "at": "2025-01-03T10:00:00Z",
+      "isin": "US0378331005",
+      "paymentDate": "2025-01-05",
+      "entitledQuantity": "5",
+      "perShare": "2"
+    },
+    {
+      "id": "redeem",
+      "type": "REDEMPTION",
+      "currency": "USD",
+      "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+      "sequence": 0,
+      "at": "2025-01-04T10:00:00Z",
+      "isin": "US0378331005",
+      "actionId": "bond-2025-01",
+      "quantity": "2",
+      "perShare": "110",
+      "tax": "1"
+    },
+    {
+      "id": "coupon",
+      "type": "COUPON_PAY",
+      "currency": "USD",
+      "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+      "sequence": 0,
+      "at": "2025-01-05T10:00:00Z",
+      "entitlementId": "entitlement",
+      "gross": "10",
+      "tax": "1"
+    },
+    {
+      "id": "amortize",
+      "type": "BOND_AMORTIZATION",
+      "isin": "US0378331005",
+      "currency": "USD",
+      "actionId": "bond-amortize-2025-01",
+      "entitledQuantity": "3",
+      "perShare": "10",
+      "tax": "1",
+      "basisFraction": "0.10",
+      "at": "2025-01-05T11:00:00Z",
+      "sequence": 0,
+      "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646"
+    }
+  ]
+}

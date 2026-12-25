@@ -1,0 +1,16 @@
+CREATE SCHEMA moex479;
+REVOKE ALL ON SCHEMA moex479 FROM PUBLIC;
+CREATE TABLE moex479.version(version integer PRIMARY KEY CHECK(version=1));
+INSERT INTO moex479.version VALUES(1);
+CREATE TABLE moex479.instrument(provider text NOT NULL CHECK(provider IN ('moex','tbank')),symbol text NOT NULL,name text NOT NULL,isin text,ref text NOT NULL,PRIMARY KEY(provider,symbol));
+CREATE TABLE moex479.event(id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,provider text NOT NULL,symbol text NOT NULL,event_key text NOT NULL,digest text NOT NULL,payload jsonb NOT NULL,received_at timestamptz NOT NULL DEFAULT now(), UNIQUE(provider,symbol,event_key,digest));
+CREATE INDEX dividend_latest ON moex479.event(provider,symbol,event_key,id DESC);
+CREATE TABLE moex479.job(provider text NOT NULL CHECK(provider IN ('moex','tbank')),symbol text NOT NULL,cursor integer NOT NULL DEFAULT 0,state text NOT NULL DEFAULT 'pending' CHECK(state IN ('pending','running','done','failed')),attempts int NOT NULL DEFAULT 0,page_digest text,available_at timestamptz NOT NULL DEFAULT now(),error text,requests bigint NOT NULL DEFAULT 0,rows bigint NOT NULL DEFAULT 0,updated_at timestamptz NOT NULL DEFAULT now(),PRIMARY KEY(provider,symbol));
+CREATE INDEX dividend_pending ON moex479.job(available_at,provider,symbol) WHERE state='pending';
+CREATE TABLE moex479.control(singleton boolean PRIMARY KEY CHECK(singleton),paused boolean NOT NULL);
+INSERT INTO moex479.control VALUES(true,true);
+GRANT USAGE ON SCHEMA moex479 TO moex416_runtime;
+GRANT SELECT ON moex479.version TO moex416_runtime;
+GRANT SELECT,INSERT,UPDATE ON moex479.instrument,moex479.job,moex479.control TO moex416_runtime;
+GRANT SELECT,INSERT ON moex479.event TO moex416_runtime;
+GRANT USAGE,SELECT ON ALL SEQUENCES IN SCHEMA moex479 TO moex416_runtime;

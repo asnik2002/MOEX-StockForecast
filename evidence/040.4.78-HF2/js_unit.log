@@ -1,0 +1,34 @@
+✔ production observer detects added and modified script/style, preserves read-only state (24.673415ms)
+✔ golden TWR and XIRR one ACT/365F year (21.397278ms)
+✔ golden TWR removes contribution (5.841181ms)
+✔ golden next-open execution avoids same-bar signal (0.652677ms)
+✔ forecast golden flat 100 and deterministic geometric trend (3.145232ms)
+✔ day strict ISO / leap / invalid rollover (1.865527ms)
+✔ blockRows structure, duplicate columns and limits (0.737935ms)
+✔ calendar nullable optional fields and ISO format (12.903437ms)
+✔ calendar invalid dates and duplicate rows fail closed (1.650175ms)
+✔ calendar snapshot time normalization does not produce false change (1.854551ms)
+✔ settlement optional fields and strict dates (1.750179ms)
+✔ settlement no securityType: unique row only, explicit mismatches refused (3.035207ms)
+✔ redact URL queries before truncation; bidi/zero-width stripped (0.700135ms)
+✔ dividend fixture and reject null/blank amount (1.12047ms)
+✔ calendar fetch exact one-day, leap days and cross-year segments (1.677159ms)
+✔ calendar incomplete and duplicate pagination reject (0.961638ms)
+✔ dayCount inclusive deterministic 1000 calendar ranges (6.451295ms)
+✔ strict calendar versions and initial snapshot null only at caller (0.287168ms)
+✔ explicit timezone preserved, no timezone invention, malformed offsets rejected (0.597738ms)
+✔ safeRequestPath authority, query, fragment, invalid endpoint (0.290972ms)
+✔ transport handles HTTP, cross-origin, invalid JSON, cancellation and real streaming Response (9.209063ms)
+✔ block validation additional failure and optional paths (0.336726ms)
+✔ calendar and dividend invalid options / pagination boundaries (3.076165ms)
+✔ settlement rejected options, missing rows, mixed dates and earlier date (0.567413ms)
+✔ ISS transport bounds and invalid response metadata (17.360622ms)
+✔ non-streaming text fallback caps before JSON parse (5.936082ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 337.827664

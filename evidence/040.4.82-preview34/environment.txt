@@ -1,0 +1,1 @@
+No live PostgreSQL 19 or Chromium executable, no verified live ISS data. Python unit/mock and Node tests only; Release Gate BLOCKED.

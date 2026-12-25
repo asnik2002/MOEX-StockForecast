@@ -1,0 +1,55 @@
+{
+  "version": "040.4.57 CANDIDATE",
+  "baseline": "040.4.56",
+  "status": "BLOCKED",
+  "productionReady": false,
+  "masterChanged": false,
+  "workingDatabaseChanged": false,
+  "budget": 0,
+  "baselineSha256": "926f60f65d439d402b075a57091044042ea8a5b77531fa513df67ff0a443a0cd",
+  "candidateSha256": "07dacc07bb4479e97b7c100d57e902c5dec6cc1d6cc6e1324a9184a83497a4b1",
+  "postgresqlSchema": 16,
+  "newDDL": false,
+  "baselineFiles": 3850,
+  "baselineMissing": 0,
+  "baselineModifiedInCandidate": [
+    "RUN_QA.py",
+    "regression/evidence/build.json"
+  ],
+  "previousDistHTML": 43,
+  "navigation": {
+    "visibleBefore": 30,
+    "visibleAfter": 14,
+    "legacyButtons": 30,
+    "uniqueRoutes": 32,
+    "canonicalPaths": 33,
+    "courseModules": 12,
+    "engineIndicatorDefinitions": 300
+  },
+  "qa": {
+    "passCommands": 96,
+    "skipCommands": 12,
+    "failCommands": 0,
+    "nodeTests": 349,
+    "skippedSQLTests": 64,
+    "newJsTests": 8,
+    "newPythonTests": 1,
+    "cspHashesVerified": 38,
+    "realBrowser": "SKIP_LAUNCH_FAILED",
+    "realPostgreSQL": "SKIP_NO_EXECUTABLES",
+    "isolatedOutcome": "INCOMPLETE",
+    "liveISS": "NOT_TESTED",
+    "provenance": {
+      "manifestSha256": "4cfd272ed20463dada1961e92d00b3eedc246abfb8f52ca8c194d8af2c031a5b",
+      "fileCount": 767,
+      "verified": true,
+      "signature": null
+    }
+  },
+  "requiredAcceptance": [
+    "Real browser on Windows (all legacy/new routes, mobile layout, PIT, voice, keyboard, progress, full help, workflows)",
+    "Real PostgreSQL schema 16, concurrency, permissions, backups and restoration, round-trip using server457",
+    "Verified official FX, lot/calendar evidence, tape/snapshot completeness, real multi-currency execution",
+    "Independent holdout and remaining end-to-end PIT verification"
+  ]
+}

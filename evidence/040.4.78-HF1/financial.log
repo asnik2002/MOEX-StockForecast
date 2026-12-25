@@ -1,0 +1,11 @@
+✔ golden TWR and XIRR one ACT/365F year (19.924346ms)
+✔ golden TWR removes contribution (11.896542ms)
+✔ golden next-open execution avoids same-bar signal (0.579111ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 359.045605

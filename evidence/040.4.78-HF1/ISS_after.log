@@ -1,0 +1,20 @@
+✔ day strict ISO / leap / invalid rollover (9.881672ms)
+✔ blockRows structure, duplicate columns and limits (12.844298ms)
+✔ calendar nullable optional fields and ISO format (12.91614ms)
+✔ calendar invalid dates and duplicate rows fail closed (0.382508ms)
+✔ calendar snapshot time normalization does not produce false change (0.885591ms)
+✔ settlement optional fields and strict dates (1.243028ms)
+✔ settlement no securityType: unique row only, explicit mismatches refused (0.697593ms)
+✔ redact URL queries before truncation; bidi/zero-width stripped (0.463277ms)
+✔ dividend fixture and reject null/blank amount (0.910468ms)
+✔ calendar fetch exact one-day, leap days and cross-year segments (6.65316ms)
+✔ calendar incomplete and duplicate pagination reject (2.495365ms)
+✔ dayCount inclusive deterministic 1000 calendar ranges (11.810047ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 359.398149

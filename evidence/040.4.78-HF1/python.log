@@ -1,0 +1,11 @@
+..........provider=moex state=reconnecting stage=claim class=LeaseLost SQLSTATE=None location=test_477hf1.py:73
+sanitized stack=['engine.py:352:worker', 'test_477hf1.py:73:claim']
+..provider=moex state=blocked stage=claim class=Fault SQLSTATE=42501 location=test_477hf1.py:66
+sanitized stack=['engine.py:352:worker', 'test_477hf1.py:66:claim']
+.......provider=moex state=waiting_db stage=request class=OperationalError SQLSTATE=None location=test_477hf1.py:57
+sanitized stack=['engine.py:356:worker', 'test_477hf1.py:57:step']
+..................................................
+----------------------------------------------------------------------
+Ran 69 tests in 0.785s
+
+OK

@@ -1,0 +1,112 @@
+tests/test_481.cjs
+PASS 9 cache/returns/anomaly assertions
+tests/test_482.cjs
+PASS 7 chart assertions
+tests/test_482_http.cjs
+PASS raw HTTP codec parity and malformed envelopes
+tests/test_482_layers.cjs
+PASS 100 layer lifecycle cycles, hover coalescing, no base/data redraw on hover, backing store release
+PASS static chart single-layer fallback, dynamic mode changes and DPR cap
+tests/test_482_preview10.cjs
+PASS warmup projection: 3500 comparisons
+tests/test_482_preview11.cjs
+PASS atomic archive commit: 8 assertions
+tests/test_482_preview13.cjs
+PASS 7 warmup/worker regression assertions
+tests/test_482_preview14.cjs
+PASS 11 aggregate/profile assertions
+tests/test_482_preview15.cjs
+PASS 10 auto profile / bucket quality assertions
+tests/test_482_preview16.cjs
+PASS 9 alignment / cancellation checks
+tests/test_482_preview18.cjs
+PASS 70000 streaming comparisons and 5 projection/validation checks
+tests/test_482_preview19.cjs
+PASS 12 forward scan checks
+tests/test_482_preview2.cjs
+PASS 7 L1 assertions
+tests/test_482_preview20.cjs
+PASS fenced scan and visible reconciliation
+tests/test_482_preview21.cjs
+PASS 8 typed view, bounds, gaps, legacy, storage and accessibility checks
+tests/test_482_preview22.cjs
+PASS column OHLC LOD/bounds parity, volume and buffer accounting
+tests/test_482_preview23.cjs
+PASS measured profile 5 assertions
+tests/test_482_preview24.cjs
+PASS binary envelope
+tests/test_482_preview25.cjs
+PASS worker_threads parity, cancellation, timeout, resource cleanup
+tests/test_482_preview28.cjs
+PASS Preview28 range, overflow, TTL checks
+tests/test_482_preview33.cjs
+PASS disjoint-sample hysteresis and typed worker input parity
+tests/test_482_preview4.cjs
+PASS 9 LOD/pan assertions
+tests/test_482_preview5.cjs
+PASS 8 viewport/telemetry assertions
+tests/test_482_preview6.cjs
+PASS incremental indicators: 1951 SMA comparisons, 16 regression assertions
+tests/test_482_preview7.cjs
+PASS 2014 EMA/MACD/column assertions
+tests/test_482_preview7_volume.cjs
+PASS 8 volume/baseline assertions
+tests/test_482_preview8.cjs
+PASS 6 viewport persistence and buffer checks
+tests/test_482_preview9.cjs
+PASS Preview9 RAM cache: hit/miss, TTL, LRU, entry/byte bounds, invalidation, clone isolation
+tests/test_csp_monitor_hf2.cjs
+✔ production observer detects added and modified script/style, preserves read-only state (21.861928ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 26.18405
+tests/test_dividend_auto.cjs
+PASS dividend discovery summary, future dates, cancellation, zero exclusion, embedded automatic mount
+tests/test_financial_hf1.cjs
+✔ golden TWR and XIRR one ACT/365F year (14.048809ms)
+✔ golden TWR removes contribution (4.143138ms)
+✔ golden next-open execution avoids same-bar signal (0.470245ms)
+✔ forecast golden flat 100 and deterministic geometric trend (5.37882ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 30.923612
+tests/test_iss_audit.cjs
+✔ day strict ISO / leap / invalid rollover (1.85461ms)
+✔ blockRows structure, duplicate columns and limits (0.888251ms)
+✔ calendar nullable optional fields and ISO format (8.044552ms)
+✔ calendar invalid dates and duplicate rows fail closed (0.424807ms)
+✔ calendar snapshot time normalization does not produce false change (1.074132ms)
+✔ settlement optional fields and strict dates (1.135918ms)
+✔ settlement no securityType: unique row only, explicit mismatches refused (0.508094ms)
+✔ redact URL queries before truncation; bidi/zero-width stripped (0.515553ms)
+✔ dividend fixture and reject null/blank amount (1.008438ms)
+✔ calendar fetch exact one-day, leap days and cross-year segments (1.599848ms)
+✔ calendar incomplete and duplicate pagination reject (0.791703ms)
+✔ dayCount inclusive deterministic 1000 calendar ranges (4.627518ms)
+✔ strict calendar versions and initial snapshot null only at caller (0.299318ms)
+✔ explicit timezone preserved, no timezone invention, malformed offsets rejected (0.295751ms)
+✔ safeRequestPath authority, query, fragment, invalid endpoint (0.32231ms)
+✔ transport handles HTTP, cross-origin, invalid JSON, cancellation and real streaming Response (6.79361ms)
+✔ block validation additional failure and optional paths (0.248673ms)
+✔ calendar and dividend invalid options / pagination boundaries (1.347247ms)
+✔ settlement rejected options, missing rows, mixed dates and earlier date (0.380318ms)
+✔ ISS transport bounds and invalid response metadata (12.870502ms)
+✔ non-streaming text fallback caps before JSON parse (5.272955ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 60.669181

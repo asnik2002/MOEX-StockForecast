@@ -1,0 +1,20 @@
+{
+  "model": "synthetic; not PostgreSQL or provider throughput",
+  "pages": 48,
+  "http_seconds": 0.08,
+  "sql_commit_seconds": 0.045,
+  "min_request_start_spacing": 0.025,
+  "classic": {
+    "workers": 1,
+    "seconds": 6.027,
+    "commits": 48,
+    "pages": 48
+  },
+  "parallel": {
+    "workers": 2,
+    "seconds": 2.035,
+    "commits": 24,
+    "pages": 48
+  },
+  "ratio": 2.96
+}

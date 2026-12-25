@@ -1,0 +1,1 @@
+PostgreSQL client/server and psycopg unavailable; Chromium wrapper exists but /usr/lib/chromium/chromium is absent. No live acceptance.

@@ -1,0 +1,14 @@
+{
+  "isin": "US0378331005",
+  "seriesKey": "REPLACE_WITH_D1_KEY",
+  "mode": "split",
+  "originIds": [
+    1,
+    2
+  ],
+  "cashFlow": false,
+  "options": {
+    "horizon": 2,
+    "advanced": true
+  }
+}

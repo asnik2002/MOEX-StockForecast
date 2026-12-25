@@ -1,0 +1,109 @@
+{
+  "kind": "archive-d1-review-plan",
+  "version": 1,
+  "mode": "manual-review",
+  "actionsExecuted": false,
+  "automaticDownload": false,
+  "safeToImportAsJob": false,
+  "origin": {
+    "id": null,
+    "cutoff": "2025-02-01T18:00:00+00:00",
+    "publication": 52
+  },
+  "window": {
+    "from": "2025-01-06",
+    "to": "2025-01-12"
+  },
+  "zone": "Europe/Moscow",
+  "sources": {
+    "A": {
+      "key": "series:{\"provider\":\"moex\",\"ticker\":\"QA441\",\"group\":\"shares\",\"board\":\"TQBR\",\"variant\":\"4444444444444444444444444444444444444444444444444444444444444444\",\"interval\":\"D1\"}",
+      "provider": "moex",
+      "ticker": "QA441",
+      "group": "shares",
+      "board": "TQBR",
+      "variant": "4444444444444444444444444444444444444444444444444444444444444444",
+      "interval": "D1",
+      "candidateDates": 2,
+      "windows": 2
+    },
+    "B": {
+      "key": "series:{\"provider\":\"custom\",\"ticker\":\"QA441\",\"group\":\"shares\",\"board\":\"TQBR\",\"variant\":\"4444444444444444444444444444444444444444444444444444444444444444\",\"interval\":\"D1\"}",
+      "provider": "custom",
+      "ticker": "QA441",
+      "group": "shares",
+      "board": "TQBR",
+      "variant": "4444444444444444444444444444444444444444444444444444444444444444",
+      "interval": "D1",
+      "candidateDates": 1,
+      "windows": 1
+    }
+  },
+  "windows": [
+    {
+      "side": "A",
+      "provider": "moex",
+      "basis": "peer-candle-present",
+      "checkMethod": "manual-provider-check",
+      "from": "2025-01-07",
+      "to": "2025-01-07",
+      "dates": [
+        {
+          "date": "2025-01-07",
+          "calendarRevision": "rev-1",
+          "calendarPublication": 21,
+          "calendarEvidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "peerCandlePublication": null
+        }
+      ]
+    },
+    {
+      "side": "A",
+      "provider": "moex",
+      "basis": "both-sides-empty",
+      "checkMethod": "manual-provider-check",
+      "from": "2025-01-10",
+      "to": "2025-01-10",
+      "dates": [
+        {
+          "date": "2025-01-10",
+          "calendarRevision": "rev-4",
+          "calendarPublication": 24,
+          "calendarEvidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "peerCandlePublication": null
+        }
+      ]
+    },
+    {
+      "side": "B",
+      "provider": "custom",
+      "basis": "both-sides-empty",
+      "checkMethod": "manual-provider-check",
+      "from": "2025-01-10",
+      "to": "2025-01-10",
+      "dates": [
+        {
+          "date": "2025-01-10",
+          "calendarRevision": "rev-4",
+          "calendarPublication": 24,
+          "calendarEvidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+          "peerCandlePublication": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "windows": 3,
+    "providerDates": 3,
+    "uniqueDates": 2,
+    "excludedCalendarDates": {
+      "calendarUnknown": 1,
+      "calendarConflict": 0,
+      "sessionUnclosed": 0,
+      "future": 0,
+      "nonTrading": 1,
+      "dataOnNonTrading": 1
+    }
+  },
+  "guidance": "Recheck current archive and instrument eligibility before manual loading. A completed board session does not prove that the selected instrument traded."
+}

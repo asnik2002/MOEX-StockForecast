@@ -1,0 +1,47 @@
+{
+  "baseCurrency": "RUB",
+  "start": {
+    "cutoff": "2025-01-30T16:00:00Z",
+    "publication": 1000
+  },
+  "end": {
+    "cutoff": "2025-01-31T16:00:00Z",
+    "publication": 1000
+  },
+  "positions": [
+    {
+      "isin": "US0378331005",
+      "currency": "USD",
+      "quantity": "10",
+      "unchangedQuantity": true,
+      "priceStart": {
+        "value": "10",
+        "at": "2025-01-30T15:00:00Z",
+        "knownAt": "2025-01-30T15:01:00Z",
+        "publication": 1,
+        "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      "priceEnd": {
+        "value": "12",
+        "at": "2025-01-31T15:00:00Z",
+        "knownAt": "2025-01-31T15:01:00Z",
+        "publication": 1,
+        "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      "fxStart": {
+        "value": "90",
+        "at": "2025-01-30T15:00:00Z",
+        "knownAt": "2025-01-30T15:01:00Z",
+        "publication": 1,
+        "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      },
+      "fxEnd": {
+        "value": "100",
+        "at": "2025-01-31T15:00:00Z",
+        "knownAt": "2025-01-31T15:01:00Z",
+        "publication": 1,
+        "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+      }
+    }
+  ]
+}

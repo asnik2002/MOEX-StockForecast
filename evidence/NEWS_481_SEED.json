@@ -1,0 +1,220 @@
+[
+  {
+    "date": "2024-06-21",
+    "tickers": [
+      "SBER",
+      "SBERP"
+    ],
+    "title": "Сбер: дивиденды за 2023 год",
+    "summary": "Утверждено 33,30 руб. на обыкновенную и привилегированную акцию.",
+    "url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=ed4dfd63-3664-4394-b2f2-a39c4b3dac7a&regionID=77&type=NEWS",
+    "source": "Сбер",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2024-06-28",
+    "tickers": [
+      "GAZP"
+    ],
+    "title": "Газпром оставил 2023 год без дивидендов",
+    "summary": "Годовое собрание одобрило отказ от выплаты за 2023 год.",
+    "url": "https://www.interfax.ru/business/968432",
+    "source": "Интерфакс",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-05-16",
+    "tickers": [
+      "LKOH"
+    ],
+    "title": "ЛУКОЙЛ: итоги годового собрания",
+    "summary": "Одобрена итоговая выплата 541 руб. за акцию по итогам 2024 года.",
+    "url": "https://lukoil.ru/PressCenter/Pressreleases/Pressrelease/godovoe-zasedanie-obshchego-sobraniia-aktsionerov-pao-",
+    "source": "ЛУКОЙЛ",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2026-06-19",
+    "tickers": [
+      "ROSN"
+    ],
+    "title": "Роснефть: решение по итогам 2025 года",
+    "summary": "На годовом собрании утверждена выплата 2,27 руб. за акцию; дата решения.",
+    "url": "https://www.rosneft.ru/Investors/shareholdersinfo/QandA/Pravo_na_poluchenie_dohoda_po_akcijam_Ob/",
+    "source": "Роснефть",
+    "category": "Дивиденды",
+    "dateKind": "event"
+  },
+  {
+    "date": "2024-04-04",
+    "tickers": [
+      "GMKN"
+    ],
+    "title": "Норникель: конвертация акций 1:100",
+    "summary": "Одна старая акция преобразована в 100 новых. Некорректированные цены до и после несопоставимы.",
+    "url": "https://nornickel.com/news-and-media/press-releases-and-news/nornickel-announces-stock-split/",
+    "source": "Норникель",
+    "category": "Дробление",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-04-21",
+    "tickers": [
+      "NVTK"
+    ],
+    "title": "НОВАТЭК: дивиденды за 2024 год",
+    "summary": "Общий размер годовых выплат 82,15 руб. за акцию, включая промежуточную выплату.",
+    "url": "https://www.novatek.ru/ru/investors/events/?id_4=7108",
+    "source": "НОВАТЭК",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2024-07-24",
+    "tickers": [
+      "YDEX"
+    ],
+    "title": "Начало торгов YDEX",
+    "summary": "МКПАО Яндекс приступило к торгам под собственным тикером. Не объединять с прежним YNDX.",
+    "url": "https://ir.yandex.ru/press-releases?id=01-24-07-2024&year=2024",
+    "source": "Яндекс",
+    "category": "Листинг",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2024-12-19",
+    "tickers": [
+      "T"
+    ],
+    "title": "Т-Технологии: запуск фьючерсов с кодом T",
+    "summary": "Биржа объявила запуск поставочных фьючерсов на акции компании с однобуквенным кодом. Дата начала торгов.",
+    "url": "https://www.moex.com/n75696?nt=106",
+    "source": "Московская биржа",
+    "category": "Листинг",
+    "dateKind": "event"
+  },
+  {
+    "date": "2025-07-01",
+    "tickers": [
+      "VTBR"
+    ],
+    "title": "ВТБ: утверждение дивидендов за 2024 год",
+    "summary": "Собрание утвердило 25,58 руб. на обыкновенную акцию.",
+    "url": "https://www.interfax.ru/business/1033969",
+    "source": "Интерфакс",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-06-26",
+    "tickers": [
+      "MOEX"
+    ],
+    "title": "Московская биржа: итоги собрания",
+    "summary": "Одобрено 26,11 руб. на акцию за 2024 год.",
+    "url": "https://www.moex.com/n91498?nt=106",
+    "source": "Московская биржа",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-02-03",
+    "tickers": [
+      "PLZL"
+    ],
+    "title": "Полюс: решение о дроблении 1:10",
+    "summary": "Собрание одобрило дробление с коэффициентом 10. Дата решения, а не исполнения.",
+    "url": "https://www.polyus.com/ru/media/press-releases/itogi-vneocherednogo-obshchego-sobraniya-aktsionerov-2025/",
+    "source": "Полюс",
+    "category": "Дробление",
+    "dateKind": "event"
+  },
+  {
+    "date": "2025-06-09",
+    "tickers": [
+      "CHMF"
+    ],
+    "title": "Северсталь: отказ от дивидендов за 2024 год",
+    "summary": "По опубликованным итогам собрания 6 июня прибыль не распределена.",
+    "url": "https://investreport.ru/event/10934",
+    "source": "Investreport",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2024-05-14",
+    "tickers": [
+      "NLMK"
+    ],
+    "title": "НЛМК: одобрена выплата за 2023 год",
+    "summary": "Собрание утвердило 25,43 руб. на акцию.",
+    "url": "https://www.interfax.ru/business/960425",
+    "source": "Интерфакс",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-06-27",
+    "tickers": [
+      "MGNT"
+    ],
+    "title": "Магнит: результаты собрания",
+    "summary": "В опубликованных итогах собрания 26 июня сообщено об отказе от дивидендов за 2024 год.",
+    "url": "https://www.magnit.com/upload/iblock/ee1/1jjraj40iuetvzmlvssomd1duilb94gz/Press-release-Magnit-AGM%20Results_27June2025_rus.pdf",
+    "source": "Магнит",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-06-24",
+    "tickers": [
+      "MTSS"
+    ],
+    "title": "МТС: решение о дивидендах",
+    "summary": "Одобрены 35 руб. на акцию по итогам 2024 года.",
+    "url": "https://www.interfax.ru/business/1032914",
+    "source": "Интерфакс",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-05-22",
+    "tickers": [
+      "TATN",
+      "TATNP"
+    ],
+    "title": "Татнефть: финальные дивиденды за 2024 год",
+    "summary": "Утверждены итоговые 43,11 руб. на акцию; совокупно 98,70 руб. с промежуточными.",
+    "url": "https://www.interfax.ru/business/1027115",
+    "source": "Интерфакс",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2024-12-12",
+    "tickers": [
+      "PHOR"
+    ],
+    "title": "ФосАгро: решение о промежуточных дивидендах",
+    "summary": "Опубликованы результаты собрания 11 декабря: 126 руб. на акцию.",
+    "url": "https://www.phosagro.ru/press/company/podvedeny-itogi-golosovaniya-na-vneocherednom-sobranii-aktsionerov-fosagro2024/",
+    "source": "ФосАгро",
+    "category": "Дивиденды",
+    "dateKind": "publication"
+  },
+  {
+    "date": "2025-05-20",
+    "tickers": [
+      "ALRS"
+    ],
+    "title": "АЛРОСА: решение по прибыли за 2024 год",
+    "summary": "Собрание поддержало отказ от годовой выплаты. Дата собрания.",
+    "url": "https://www.alrosa.ru/press-center/news/2025/sostoyalos-godovoe-obshchee-sobranie-aktsionerov-alrosa2025/",
+    "source": "АЛРОСА",
+    "category": "Дивиденды",
+    "dateKind": "event"
+  }
+]
