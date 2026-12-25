@@ -22,6 +22,11 @@ function equal(rows,marks,base='RUB'){
  assert.deepEqual(plain(b.value(rows,marks,base)),expected);
  assert.equal(JSON.stringify({rows,marks}),before);
  for(const mark of marks){const cutoff=rows.filter(r=>r.date<=mark.date);assert.deepEqual(plain(b.reconcile(rows,mark.date)),plain(b.reconcile(cutoff,mark.date)));}
+ for(let i=0;i<marks.length;i++){
+  const prefix=marks.slice(0,i+1),cutoff=rows.filter(r=>r.date<=marks[i].date);
+  const actual=plain(b.value(cutoff,prefix,base));
+  assert.deepEqual(actual.valuations,expected.valuations.slice(0,i+1));
+ }
  return expected;
 }
 function event(i,date,type,currency,rest){return {id:'E'+i,date:dateAt(date),type,currency,...rest}}
