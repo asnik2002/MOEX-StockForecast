@@ -22,4 +22,21 @@ def snapshot(repo,options):
                  last_autoanalyze=ana.isoformat() if ana else None,
                  modifications_since_analyze=modified)
             for name,live,dead,vac,ana,modified in health]
+        indexes=c.execute("""SELECT relname,indexrelname,idx_scan,
+            idx_tup_read,idx_tup_fetch,pg_relation_size(indexrelid)
+            FROM pg_stat_user_indexes WHERE schemaname='moex476'
+            ORDER BY relname,indexrelname""").fetchall()
+        result['queue_indexes']=[
+            dict(table=table,index=index,scans=scans,tuples_read=read,
+                 tuples_fetched=fetched,bytes=size)
+            for table,index,scans,read,fetched,size in indexes]
+        activity=c.execute("""SELECT count(*) FILTER (WHERE wait_event_type='Lock'),
+            count(*) FILTER (WHERE state='idle in transaction'),
+            count(*) FILTER (WHERE xact_start<now()-interval '60 seconds'),
+            coalesce(max(extract(epoch FROM now()-xact_start)),0)
+            FROM pg_stat_activity WHERE datname=current_database()
+            AND backend_type='client backend' AND pid<>pg_backend_pid()""").fetchone()
+        result['database_activity']=dict(lock_waiters=activity[0],
+            idle_in_transaction=activity[1],transactions_over_60s=activity[2],
+            oldest_transaction_seconds=round(float(activity[3]),2))
         return result
