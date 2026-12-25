@@ -1,0 +1,2 @@
+# Preserve exact package bytes for SHA256 verification on Windows and Linux.
+* -text
