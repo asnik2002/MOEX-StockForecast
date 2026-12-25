@@ -114,9 +114,13 @@ def commit_pages(repo,pages):
     Stamp check also resolves commit ambiguity after a dropped connection.
     """
     applied=0
+    seen=set()
     with repo.connect() as c:
         for page in pages:
             t=page.task
+            identity=(t['id'],t['stamp'])
+            if identity in seen:continue
+            seen.add(identity)
             row=c.execute("SELECT state,updated_at FROM moex476.task WHERE id=%s FOR UPDATE",(t['id'],)).fetchone()
             if row!=('running',t['stamp']):continue
             page.commit(c)
