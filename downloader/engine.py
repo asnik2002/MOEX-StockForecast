@@ -315,7 +315,7 @@ class Engine:
         self.disk=disk or DiskGuard();self.repo=repo;self.raw=Queue(repo);self.q=self.raw;self.adapters=adapters;self.provider_gates={p:threading.Lock() for p in adapters}
         self.stop=threading.Event();self.generation=threading.Event();self.threads=[];self.lease=None
         self.supervisor=None;self.log=logger();self.guard=threading.Lock();self.health={}
-        self.samples=Samples();self.cache=None;self.blocked=False;self.cache_at=0;self.status_lock=threading.Lock();self.watchdog_at=0;self.watchdog_restarts=0
+        self.samples=Samples();self.cache=None;self.blocked=False;self.cache_at=0;self.status_retry_at=0;self.status_lock=threading.Lock();self.watchdog_at=0;self.watchdog_restarts=0
     def mark(self,provider,state,stage=None,e=None):
         row={'state':state,'stage':stage,'at':int(time.time()),**(describe(e) if e else {})}
         with self.guard:self.health[provider]=row
@@ -433,13 +433,20 @@ class Engine:
         if self.lease:self.lease.close();self.lease=None
     def status(self):
         stale=False
-        try:
-            with self.status_lock:
-                if self.cache is not None and time.monotonic()-self.cache_at<10:r=self.cache
-                else:r=self.raw.status();self.cache=r;self.cache_at=time.monotonic()
-        except Exception as e:
-            if not transient(e):raise
-            stale=True;r=self.cache or {'state':'unknown','stats':[]}
+        with self.status_lock:
+            now=time.monotonic()
+            if now<self.status_retry_at:
+                stale=True;r=self.cache or {'state':'unknown','stats':[]}
+            elif self.cache is not None and now-self.cache_at<10:
+                r=self.cache
+            else:
+                try:
+                    r=self.raw.status()
+                    self.cache=r;self.cache_at=time.monotonic();self.status_retry_at=0
+                except Exception as e:
+                    if not transient(e):raise
+                    self.status_retry_at=time.monotonic()+5
+                    stale=True;r=self.cache or {'state':'unknown','stats':[]}
         with self.guard:health={k:dict(v) for k,v in self.health.items()}
         alive=not self.stop.is_set() and not self.blocked and any(t.is_alive() for t in self.threads)
         return {**r,'configured':list(self.adapters),'worker_alive':alive,'worker_health':health,
