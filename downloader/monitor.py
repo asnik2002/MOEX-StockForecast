@@ -9,4 +9,17 @@ def snapshot(repo,options):
         result={'database_bytes':size,'connections':connections,'max_connections':limit,'tables':[dict(schema=a,table=b,estimated_rows=n,bytes=z) for a,b,n,z in tables]}
         if options:
             result['exact']={name:c.execute(sql).fetchone()[0] for name,sql in [('bar_revisions',"SELECT count(*) FROM moex417.event WHERE namespace='bulk/bars'"),('mt5_bars','SELECT count(*) FROM moex477.bar'),('mt5_ticks','SELECT count(*) FROM moex477.tick'),('global_raw_revisions','SELECT count(*) FROM moex478.observation')]}
+        # Planner estimates and maintenance diagnostics are inexpensive compared
+        # with counting every historical revision or queue row.
+        health=c.execute("""SELECT relname,n_live_tup,n_dead_tup,
+            last_autovacuum,last_autoanalyze,n_mod_since_analyze
+            FROM pg_stat_user_tables WHERE schemaname='moex476'
+            AND relname IN ('task','run','coverage') ORDER BY relname""").fetchall()
+        result['queue_maintenance']=[
+            dict(table=name,estimated_live=live,estimated_dead=dead,
+                 dead_pct=round(100*dead/max(1,live+dead),2),
+                 last_autovacuum=vac.isoformat() if vac else None,
+                 last_autoanalyze=ana.isoformat() if ana else None,
+                 modifications_since_analyze=modified)
+            for name,live,dead,vac,ana,modified in health]
         return result
