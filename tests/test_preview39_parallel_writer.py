@@ -4,6 +4,7 @@ from types import SimpleNamespace
 from unittest.mock import MagicMock
 from downloader.parallel import commit_pages
 from downloader.engine import Queue
+from downloader.parallel import defer, Deferred
 
 class WriterTests(unittest.TestCase):
     def setUp(self):
@@ -65,5 +66,18 @@ class WriterTests(unittest.TestCase):
         self.conn.execute.return_value.fetchone.return_value=("running","new")
         q.step({"id":1,"stamp":"old"},None)
         commit.assert_not_called()
+
+    def test_failure_update_uses_claim_stamp(self):
+        q=Queue(self.repo)
+        q.fail_in(self.conn,{"id":1,"stamp":"old","attempts":0},TimeoutError(),2)
+        sql,params=self.conn.execute.call_args.args
+        self.assertIn("AND updated_at=%s",sql)
+        self.assertEqual(params[-2:],(1,"old"))
+
+    def test_deferred_update_uses_claim_stamp(self):
+        defer(Queue(self.repo),self.conn,{"id":2,"stamp":"old"},Deferred("cooldown",429,5),0)
+        sql,params=self.conn.execute.call_args.args
+        self.assertIn("AND updated_at=%s",sql)
+        self.assertEqual(params[-2:],(2,"old"))
 
 if __name__=="__main__":unittest.main()
