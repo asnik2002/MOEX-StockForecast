@@ -164,8 +164,8 @@ class Queue:
         delay=max(min(600,2**attempts*5),e.retry if isinstance(e,ProviderError) else 0)
         msg=str(e)[:180] if isinstance(e,ProviderError) else type(e).__name__
         # Only sanitized error text from our adapter; never raw response or credentials.
-        c.execute("""UPDATE moex476.task SET state=%s,attempts=%s,error=%s,requests=requests+%s,available_at=now()+(%s*interval '1 second'),updated_at=now() WHERE id=%s AND state='running'""",
-                      ('pending' if retryable and attempts<5 else 'failed',attempts,msg,requests,delay,t['id']))
+        c.execute("""UPDATE moex476.task SET state=%s,attempts=%s,error=%s,requests=requests+%s,available_at=now()+(%s*interval '1 second'),updated_at=now() WHERE id=%s AND state='running' AND updated_at=%s""",
+                      ('pending' if retryable and attempts<5 else 'failed',attempts,msg,requests,delay,t['id'],t['stamp']))
     def save(self,c,t,payload,requests=0,done=False,rows=0,inserted=0,windows=0,empty=0,error=None):
         c.execute("""UPDATE moex476.task SET payload=%s,state=%s,attempts=0,requests=requests+%s,rows=rows+%s,inserted=inserted+%s,windows=windows+%s,empty_windows=empty_windows+%s,error=%s,updated_at=now() WHERE id=%s AND state='running'""",
                   (jsonb(payload),'done' if done else 'pending',requests,rows,inserted,windows,empty,error,t['id']))
