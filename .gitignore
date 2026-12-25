@@ -1,0 +1,30 @@
+# Local secrets and data
+.env
+.env.*
+!.env.example
+*.pem
+*.pfx
+*.p12
+*.key
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.zip
+*.log
+local-data/
+# Generated caches and test output
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.playwright/
+playwright-report/
+test-results/
+coverage/
+.coverage
+# Preserve canonical dist HTML and tracked release evidence
+/original/040/MOEX_StockForecast.html
