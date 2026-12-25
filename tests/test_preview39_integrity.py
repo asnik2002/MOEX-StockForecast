@@ -49,6 +49,19 @@ class IntegrityTests(unittest.TestCase):
         self.manifest({"app.html": self.digest, "APP.HTML": self.digest})
         self.assertTrue(verify(self.root, True)[0])
 
+    def test_windows_reserved_names(self):
+        for name in ("CON", "aux.txt", "dir/NUL.json", "COM1.log", "LPT9", "COM¹.txt", "CONIN$", "a\u0001b"):
+            with self.subTest(name=name):
+                self.manifest({name: self.digest})
+                self.assertTrue(any("Invalid manifest entry" in e for e in verify(self.root, True)[0]))
+
+    def test_streamed_large_file(self):
+        path = self.root / "large.bin"
+        payload = b"0123456789abcdef" * 131072
+        path.write_bytes(payload)
+        self.manifest({"app.html": self.digest, "large.bin": hashlib.sha256(payload).hexdigest()})
+        self.assertEqual(verify(self.root, True), ([], 2))
+
     def test_bad_digest(self):
         self.manifest({"app.html": "bad"})
         self.assertTrue(verify(self.root, True)[0])
