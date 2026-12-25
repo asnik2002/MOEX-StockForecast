@@ -16,6 +16,16 @@ def unique_pairs(pairs):
         result[key] = value
     return result
 
+def file_digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+def reserved_component(part):
+    stem = part.split(".", 1)[0].rstrip(" ").upper()
+    return (stem in {"CON", "PRN", "AUX", "NUL", "CONIN$", "CONOUT$"}
+            or bool(re.fullmatch(r"(?:COM|LPT)[1-9¹²³]", stem))
+            or any(ord(c) < 32 for c in part))
+
 def verify(root, strict=False):
     root = root.resolve()
     manifest = root / MANIFEST
@@ -30,7 +40,7 @@ def verify(root, strict=False):
         parts = name.split("/")
         if (not name or any(p in ("", ".", "..") for p in parts)
                 or any(c in name for c in '\\:*?"<>|')
-                or any(p.endswith((" ", ".")) for p in parts)
+                or any(p.endswith((" ", ".")) or reserved_component(p) for p in parts)
                 or name.casefold() == MANIFEST.casefold()
                 or name.casefold() in seen
                 or not isinstance(digest, str)
@@ -47,7 +57,7 @@ def verify(root, strict=False):
         else:
             if not p.is_file() or not p.resolve().is_relative_to(root):
                 errors.append("Missing or unsafe: " + name)
-            elif hashlib.sha256(p.read_bytes()).hexdigest() != digest:
+            elif file_digest(p) != digest:
                 errors.append("Hash mismatch: " + name)
     if strict:
         for p in root.rglob("*"):
