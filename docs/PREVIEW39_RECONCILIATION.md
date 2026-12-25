@@ -21,14 +21,14 @@ Release Gate: BLOCKED. All new tests NOT_RUN.
 Historical documents and original test modules are retained under reference/legacy-040.
 The original tree remains in Git history. Presence of a function is not proof of behavioral equivalence.
 
-New suites: test_preview39_financial.cjs, test_preview39_math.cjs,
+New suites: test_preview39_parallel_writer.py, test_preview39_provider_tickets.cjs, test_preview39_financial.cjs, test_preview39_math.cjs,
 test_preview39_ledger.cjs, test_preview39_integrity.py,
 test_preview39_cache_collision.py, test_preview39_entity_revisions.cjs,
-test_preview39_backup.cjs. Total 51 authored scenarios, none executed.
+test_preview39_backup.cjs. Total 62 authored scenarios across nine new suites, none executed.
 Historical differential assertions are not fully replaced by analytical checks.
 Mock tests do not establish real database or browser behavior.
 
-Remaining: full source inventory, call-site audit, backup transaction tests,
+Remaining: full source inventory, call-site audit, backup transaction tests, parallel writer fencing tests,
 strict distribution manifest regeneration, version alignment, CI activation
 after approval, isolated PG19, Chromium, provider and soak acceptance.
 Do not merge main or modify MASTER or production database.
