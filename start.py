@@ -51,6 +51,7 @@ class IntegrationHandler(PITHandler):
         else:super().do_GET()
 
 def main():
+    version=json.loads((ROOT/'VERSION.json').read_text(encoding='utf-8'))
     p=argparse.ArgumentParser();p.add_argument('--check',action='store_true');p.add_argument('--chart-derived-cache',action='store_true')
     p.add_argument('--engine',choices=('parallel','classic'),default='parallel');p.add_argument('--workers-per-provider',type=int,choices=range(1,5),default=2);p.add_argument('--batch-pages',type=int,choices=range(1,9),default=4);p.add_argument('--pipeline-slots',type=int,choices=range(2,25),default=12)
     p.add_argument('--providers',default='moex,alor');p.add_argument('--alor-token',action='store_true');p.add_argument('--pg-data-dir',type=Path);p.add_argument('--min-free-gb',type=float,default=10);p.add_argument('--accept-global-terms',action='store_true');p.add_argument('--allow-browser-origin',action='append',default=[]);p.add_argument('--global-config',type=Path,default=ROOT/'global_sources.json');p.add_argument('--dividend-tbank',action='store_true');a=p.parse_args()
@@ -74,7 +75,7 @@ def main():
     repo.chart_admission=ChartAdmission()
     repo.chart_tile_cache=TileCache(repo,getattr(repo,'chart_aggregate_cache',None),recoverable_errors=(psycopg.Error,))
     if a.check:
-        print('PASS 040.4.81 dividend schema 1, archive schema 16, queue 1 MT5 schema 1 and global schema 1; Release Gate BLOCKED');return
+        print(f"PASS {version['version']}; dividend schema {version['dividendSchema']}, archive schema {version['databaseSchema']}, queue {version['queueSchema']}, MT5 schema {version['mt5Schema']}, global schema {version['globalSchema']}; Release Gate {version['releaseGate']}");return
     cfg=json.loads(a.global_config.read_text(encoding="utf-8")) if a.global_config.is_file() else {}
     need(isinstance(cfg,dict) and all(k in GLOBAL and isinstance(v,dict) and not set(v)-{"symbols","from","contact"} for k,v in cfg.items()),"Invalid global source config; no credentials allowed")
     need(a.accept_global_terms or not any(x in GLOBAL for x in selected),'Review provider terms and authorize local use with --accept-global-terms')
@@ -104,7 +105,7 @@ def main():
         s.custom_html=custom_html;s.repo=repo;s.token=secrets.token_urlsafe(32);s.audit_token=secrets.token_urlsafe(32)
         try:
             engine.start();dividends.start()
-            print('LOCAL QA CANDIDATE 040.4.81 Archive First & News Intelligence / Release Gate BLOCKED')
+            print(f"{version['status']} {version['version']} / Release Gate {version['releaseGate']}")
             print('Open '+ORIGIN+'/')
             print('Configured providers: '+', '.join(adapters))
             print('Engine: '+a.engine+'; MOEX/Alor workers: '+str(a.workers_per_provider if a.engine=='parallel' else 1))
