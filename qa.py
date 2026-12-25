@@ -29,7 +29,8 @@ def main():
                             seconds=round(time.monotonic()-start, 2)))
     run("manifest", [sys.executable, "verify.py"])
     run("Python unit/mock", [sys.executable, "-m", "pytest", "-p", "no:cacheprovider",
-                             "tests", "audit455/test_execution.py", "audit456/test_policy.py"])
+                             *map(str, sorted((ROOT/"tests").glob("test*.py"))),
+                             "audit455/test_execution.py", "audit456/test_policy.py"])
     run("Static contracts", [sys.executable, "tests/static_contract.py"])
     run("HTML CSP and syntax", [sys.executable, "tests/check_html.py"])
     node = shutil.which("node")
