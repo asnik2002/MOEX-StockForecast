@@ -39,4 +39,20 @@ def snapshot(repo,options):
         result['database_activity']=dict(lock_waiters=activity[0],
             idle_in_transaction=activity[1],transactions_over_60s=activity[2],
             oldest_transaction_seconds=round(float(activity[3]),2))
+        recommendations=[]
+        for row in result['queue_maintenance']:
+            if row['estimated_dead']>=10000 and row['dead_pct']>=20:
+                recommendations.append(dict(code='QUEUE_DEAD_TUPLES',table=row['table'],
+                    severity='warning',action='Review autovacuum settings and recent maintenance; do not run VACUUM FULL automatically.'))
+            if row['modifications_since_analyze']>=max(10000,row['estimated_live']*0.2):
+                recommendations.append(dict(code='QUEUE_ANALYZE',table=row['table'],
+                    severity='info',action='Review planner statistics and consider ANALYZE during maintenance.'))
+        if result['database_activity']['lock_waiters']:
+            recommendations.append(dict(code='DB_LOCK_WAIT',severity='warning',
+                action='Inspect blocking transactions before changing worker concurrency.'))
+        if result['database_activity']['idle_in_transaction']:
+            recommendations.append(dict(code='DB_IDLE_TRANSACTION',severity='warning',
+                action='Inspect idle transactions and connection lifecycle.'))
+        result['recommendations']=recommendations
+        result['diagnostics_note']='Estimated statistics and point-in-time activity; advisory only, no maintenance executed.'
         return result
