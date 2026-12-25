@@ -294,7 +294,10 @@ class Queue:
         return commit, len(rows)
     def step(self,t,a):
         commit,_=self.prepare(t,a)
-        with self.repo.connect() as c:commit(c)
+        with self.repo.connect() as c:
+            row=c.execute("SELECT state,updated_at FROM moex476.task WHERE id=%s FOR UPDATE",(t['id'],)).fetchone()
+            if row!=('running',t['stamp']):return
+            commit(c)
     def advance(self,c,t,a,p,start,end,rows,added,requests,record_coverage,cached):
         f=p['frame'];x=p['instrument'];s=series(meta(a.id,x,f));count=p.get('window_rows',0)+len(rows)
         earliest=min(([p['earliest']] if p['earliest'] is not None else [])+[r['t'] for r in rows],default=None)
