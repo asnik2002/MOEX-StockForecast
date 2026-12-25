@@ -133,7 +133,7 @@ def defer(q,c,t,e,requests):
     # durable cursor. Its actual HTTP calls are still counted.
     c.execute("""UPDATE moex476.task SET state='pending',requests=requests+%s,
       available_at=now()+(%s*interval '1 second'),updated_at=now()
-      WHERE id=%s AND state='running'""",(requests,max(1,e.retry),t['id']))
+      WHERE id=%s AND state='running' AND updated_at=%s""",(requests,max(1,e.retry),t['id'],t['stamp']))
 
 
 class ParallelEngine(Engine):
