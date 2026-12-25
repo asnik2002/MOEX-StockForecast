@@ -1,0 +1,49 @@
+{
+  "scope": "in-memory synthetic test double; not SQL/Chromium",
+  "results": [
+    {
+      "label": "cold W1",
+      "wallMs": 88.776,
+      "observations": 7800,
+      "kind": "trading-day",
+      "total": 20,
+      "ramHits": 0,
+      "sqlHits": 0,
+      "misses": 20,
+      "scannedMinutes": 7800
+    },
+    {
+      "label": "warm W1",
+      "wallMs": 43.59,
+      "observations": 7800,
+      "kind": "trading-day",
+      "total": 20,
+      "ramHits": 20,
+      "sqlHits": 0,
+      "misses": 0,
+      "scannedMinutes": 0
+    },
+    {
+      "label": "warm MN1",
+      "wallMs": 48.933,
+      "observations": 7800,
+      "kind": "trading-day",
+      "total": 20,
+      "ramHits": 20,
+      "sqlHits": 0,
+      "misses": 0,
+      "scannedMinutes": 0
+    },
+    {
+      "label": "one revised trading day",
+      "wallMs": 42.593,
+      "observations": 7800,
+      "kind": "trading-day",
+      "total": 20,
+      "ramHits": 19,
+      "sqlHits": 0,
+      "misses": 1,
+      "scannedMinutes": 390
+    }
+  ]
+}

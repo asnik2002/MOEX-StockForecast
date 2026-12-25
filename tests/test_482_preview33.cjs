@@ -1,0 +1,16 @@
+const fs=require('fs'),vm=require('vm'),assert=require('node:assert/strict');
+const s=fs.readFileSync('chartpro/ui.js','utf8'),c=vm.createContext({});
+vm.runInContext(s.slice(0,s.indexOf('function sf479ChartPanel')),c);
+const base={threshold:5000,cache:8*1024*1024},st={last:0,slow:0,fast:0,economy:false};
+const slow=Array(30).fill(30),fast=Array(30).fill(5);
+assert.equal(c.sf482AdaptProfile(base,st,slow,30).threshold,5000);
+for(let i=0;i<100;i++)assert.equal(c.sf482AdaptProfile(base,st,slow,30).threshold,5000);
+assert.equal(c.sf482AdaptProfile(base,st,slow,60).threshold,2000);
+assert.equal(c.sf482AdaptProfile(base,st,fast,90).threshold,2000);
+assert.equal(c.sf482AdaptProfile(base,st,fast,120).threshold,2000);
+assert.equal(c.sf482AdaptProfile(base,st,fast,150).threshold,5000);
+const rows=Array.from({length:10000},(_,i)=>({c:100+Math.sin(i/7)}));
+const a=c.sf486Indicators(null,rows);
+const b=vm.runInContext('sf486Indicators(null,Float64Array.from({length:10000},(_,i)=>100+Math.sin(i/7)))',c);
+for(const k of Object.keys(a))if(k!=='recomputed')assert(a[k].every((v,i)=>Object.is(v,b[k][i])),k);
+console.log('PASS disjoint-sample hysteresis and typed worker input parity');

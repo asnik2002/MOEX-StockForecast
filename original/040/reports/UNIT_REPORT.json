@@ -1,7 +1,0 @@
-{
-  "indicators": 300,
-  "passed": 2412,
-  "failed": 0,
-  "failures": [],
-  "scope": "Synthetic fixture, causality, invalid parameters, missing input, independent hand-calculated reference for selected indicators. No third-party mathematical certification."
-}

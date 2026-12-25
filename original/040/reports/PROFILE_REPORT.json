@@ -1,6 +1,0 @@
-{
-  "passed": 9,
-  "failed": 0,
-  "failures": [],
-  "scope": "VM isolated profile normalization and persistence adapter; not browser DOM test"
-}

@@ -1,9 +1,0 @@
-{
-  "passed": 717,
-  "failed": 0,
-  "failures": [],
-  "candles": 61,
-  "figures": 30,
-  "positiveCandleFixtures": 61,
-  "scope": "Synthetic fixtures, prefix invariance, formula safety, selected manual references, profile validation, next-bar simulator; not external TA-Lib certification or browser acceptance."
-}

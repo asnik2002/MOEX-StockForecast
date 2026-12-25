@@ -1,6 +1,0 @@
-{
-  "passed": 25,
-  "failed": 0,
-  "failures": [],
-  "scope": "Local formula scan, new-bar deduplication, cutoff, invalid input, profile VM validation. No real-time provider or browser acceptance."
-}

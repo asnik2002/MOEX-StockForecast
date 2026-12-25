@@ -1,5 +1,0 @@
-const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
-const s=fs.readFileSync(process.env.MOEX_HTML||path.join(__dirname,'../../MOEX_StockForecast.html'),'utf8');
-const c=vm.createContext({});vm.runInContext(s.slice(s.indexOf('function marketPageSlice('),s.indexOf('async function marketPage(')),c);
-test('market pagination bounds and full coverage of 10001 rows',()=>{const rows=Array.from({length:10001},(_,i)=>i);const all=[];for(let i=0;i<101;i++)all.push(...c.marketPageSlice(rows,i).items);assert.deepEqual(all,rows);assert.equal(c.marketPageSlice(rows,999).start,10001);assert.equal(c.marketPageSlice([],9).start,0);assert.equal(c.marketPageSlice(rows,-1).index,0)});
-test('market pagination renders bounded rows and navigation',()=>{const prev={},next={},host={querySelector:k=>k.includes('prev')?prev:next};let count=0,target;c.marketTableFrom=rows=>{count=rows.length;return ''};c.bindTickers=()=>{};assert.equal(c.renderPagedMarket(host,Array(301).fill(0),1,i=>target=i),1);assert.equal(count,100);next.onclick();assert.equal(target,2);prev.onclick();assert.equal(target,0)});

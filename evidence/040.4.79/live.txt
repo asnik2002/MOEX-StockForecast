@@ -1,0 +1,4 @@
+MOEX ISS SBER dividend endpoint: external web open returned inaccessible; no actual JSON payload verified.
+T-Invest REST contract verified against official docs, no credential or live call.
+PostgreSQL 19/psycopg not installed in build environment, Windows/Chrome actual local bridge test not run.
+No claim of live or release acceptance.

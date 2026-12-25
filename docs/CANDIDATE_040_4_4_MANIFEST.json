@@ -1,7 +1,0 @@
-{
- "status":"NON_RELEASE_FINANCIAL_STRESS_CANDIDATE",
- "release":false,
- "parent":{"name":"MOEX_StockForecast_040_4_3.html","sha256":"0fc69dde1a93e80d221910ab14164c29fa98c2fe7a9ff3be752667c7e6f93dbf"},
- "candidate":{"name":"MOEX_StockForecast_040_4_4.html","sha256":"5ba03f03c7bf15d98e98d2397e0a3b28d2ddae24d36d459722bae88c8290c9f9"},
- "scope":"stressPortfolio base currency FX shock fixed at zero; unchanged financial and evidence engines, ledger, risk and non-base shocks."
-}

@@ -1,0 +1,3 @@
+Cloud browser: 127.0.0.1:8792 connection refused; file:// blocked by browser policy.
+Local Chromium launcher: executable /usr/lib/chromium/chromium not present.
+Browser E2E and profile NOT RUN.

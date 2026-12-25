@@ -1,6 +1,0 @@
-{
-  "passed": 11,
-  "failed": 0,
-  "failures": [],
-  "scope": "Ledger-to-performance hand-calculated fixtures, exact marks and external flow dates; end-of-day timing assumption."
-}

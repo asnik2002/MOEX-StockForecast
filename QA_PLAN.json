@@ -1,7 +1,0 @@
-{
-  "candidate":"040.4.4",
-  "stages":[
-    {"id":"financial audit","program":"node","args":["--test","--test-concurrency=1","--test-reporter=tap","tests/financial-audit-040-4-4.test.mjs"],"expected_tests":12,"timeout_seconds":180},
-    {"id":"original source with two candidate modules","program":"python","args":["tools/MOEX_040_4_4_FullRegression.py","--project-root","PROJECT","--qa-kit","KIT"],"expected_tests":311,"timeout_seconds":1200}
-  ]
-}

@@ -1,0 +1,12 @@
+{
+  "version": "040.4.82 High Performance Chart Engine Professional — Preview 38 Calendar Incremental Cache",
+  "base": "040.4.81 Archive First & News Intelligence",
+  "date": "2026-12-25",
+  "status": "LOCAL QA CANDIDATE",
+  "releaseGate": "BLOCKED",
+  "databaseSchema": 16,
+  "queueSchema": 1,
+  "mt5Schema": 1,
+  "globalSchema": 1,
+  "dividendSchema": 1
+}

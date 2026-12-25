@@ -1,0 +1,3 @@
+﻿seriesKey;board;currency;unit;adjustment;venue;date;open;high;low;close;volume;value;trades
+"series:{""provider"":""file"",""ticker"":""QA445"",""group"":""shares"",""board"":""TQBR"",""variant"":""aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"",""interval"":""D1""}";TQBR;RUB;per-share;raw;MOEX;2025-01-07;;;;;;;
+"series:{""provider"":""file"",""ticker"":""QA445"",""group"":""shares"",""board"":""TQBR"",""variant"":""aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"",""interval"":""D1""}";TQBR;RUB;per-share;raw;MOEX;2025-01-08;;;;;;;

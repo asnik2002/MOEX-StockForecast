@@ -1,0 +1,51 @@
+✔ day strict ISO / leap / invalid rollover (2.387026ms)
+✔ blockRows structure, duplicate columns and limits (1.260639ms)
+✔ calendar nullable optional fields and ISO format (7.438077ms)
+✔ calendar invalid dates and duplicate rows fail closed (0.314451ms)
+✔ calendar snapshot time normalization does not produce false change (0.999808ms)
+✔ settlement optional fields and strict dates (1.707703ms)
+✔ settlement no securityType: unique row only, explicit mismatches refused (0.512911ms)
+✔ redact URL queries before truncation; bidi/zero-width stripped (0.924863ms)
+✔ dividend fixture and reject null/blank amount (0.705062ms)
+✔ calendar fetch exact one-day, leap days and cross-year segments (1.643388ms)
+✔ calendar incomplete and duplicate pagination reject (2.247607ms)
+✔ dayCount inclusive deterministic 1000 calendar ranges (3.50502ms)
+✔ strict calendar versions and initial snapshot null only at caller (0.353133ms)
+✔ explicit timezone preserved, no timezone invention, malformed offsets rejected (0.445852ms)
+✔ safeRequestPath authority, query, fragment, invalid endpoint (0.266912ms)
+✔ transport handles HTTP, cross-origin, invalid JSON, cancellation and real streaming Response (8.298741ms)
+✔ block validation additional failure and optional paths (0.288852ms)
+✔ calendar and dividend invalid options / pagination boundaries (1.384446ms)
+✔ settlement rejected options, missing rows, mixed dates and earlier date (0.897775ms)
+✔ ISS transport bounds and invalid response metadata (13.886084ms)
+✔ non-streaming text fallback caps before JSON parse (6.870288ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 217.908891
+┌─────────┬───────────────────────────────┬─────────┬───────┬───────────────┬───────────────────┬───────────┐
+│ (index) │ function                      │ covered │ total │ sourcePercent │ executedSubranges │ subranges │
+├─────────┼───────────────────────────────┼─────────┼───────┼───────────────┼───────────────────┼───────────┤
+│ 0       │ 'day'                         │ 139     │ 139   │ 100           │ 3                 │ 3         │
+│ 1       │ 'dayCount'                    │ 113     │ 113   │ 100           │ 0                 │ 0         │
+│ 2       │ 'blockRows'                   │ 1587    │ 1640  │ 96.77         │ 22                │ 24        │
+│ 3       │ 'parseMoexDividendHistory'    │ 1505    │ 1720  │ 87.5          │ 2                 │ 5         │
+│ 4       │ 'parseMoexStockCalendar'      │ 1261    │ 1376  │ 91.64         │ 3                 │ 3         │
+│ 5       │ 'resolveInstrumentSettlement' │ 2250    │ 2826  │ 79.62         │ 13                │ 16        │
+│ 6       │ 'safeRequestPath'             │ 431     │ 493   │ 87.42         │ 6                 │ 9         │
+│ 7       │ 'clean'                       │ 171     │ 175   │ 97.71         │ 0                 │ 1         │
+│ 8       │ 'normalizeISSUpdated'         │ 621     │ 661   │ 93.95         │ 20                │ 21        │
+│ 9       │ 'requireCalendarVersion'      │ 158     │ 158   │ 100           │ 3                 │ 3         │
+│ 10      │ 'fetchMoexSettlementCodes'    │ 2030    │ 2114  │ 96.03         │ 9                 │ 11        │
+│ 11      │ 'fetchMoexStockCalendar'      │ 3194    │ 3355  │ 95.2          │ 33                │ 35        │
+│ 12      │ 'fetchMoexDividendHistory'    │ 2024    │ 2028  │ 99.8          │ 25                │ 26        │
+│ 13      │ 'validateEnvelope'            │ 421     │ 421   │ 100           │ 8                 │ 8         │
+│ 14      │ 'readOfficialISS'             │ 1432    │ 1504  │ 95.21         │ 24                │ 27        │
+│ 15      │ 'officialJson'                │ 1341    │ 1467  │ 91.41         │ 26                │ 31        │
+└─────────┴───────────────────────────────┴─────────┴───────┴───────────────┴───────────────────┴───────────┘
+Selected 16 functions: non-whitespace original source character coverage 92.51%; V8 subrange coverage 88.34%
+Not whole-module or line/branch coverage; excluded unrelated ISS APIs.

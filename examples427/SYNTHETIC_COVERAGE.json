@@ -1,0 +1,3381 @@
+{
+  "origin": {
+    "cutoff": "2025-01-10T16:00:00Z",
+    "publication": 1000
+  },
+  "market": [
+    {
+      "from": "2025-01-01",
+      "to": "2025-01-10",
+      "isin": "US0378331005",
+      "market": "shares",
+      "board": "TQBR",
+      "zone": "Europe/Moscow",
+      "currency": "USD",
+      "calendar": [
+        {
+          "date": "2025-01-01",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-01T07:00:00Z",
+              "close": "2025-01-01T10:00:00Z"
+            },
+            {
+              "open": "2025-01-01T11:00:00Z",
+              "close": "2025-01-01T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-01",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-02",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-02T07:00:00Z",
+              "close": "2025-01-02T10:00:00Z"
+            },
+            {
+              "open": "2025-01-02T11:00:00Z",
+              "close": "2025-01-02T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-02",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-03",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-03T07:00:00Z",
+              "close": "2025-01-03T10:00:00Z"
+            },
+            {
+              "open": "2025-01-03T11:00:00Z",
+              "close": "2025-01-03T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-03",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-04",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-05",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-06",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-06T07:00:00Z",
+              "close": "2025-01-06T10:00:00Z"
+            },
+            {
+              "open": "2025-01-06T11:00:00Z",
+              "close": "2025-01-06T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-06",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-07",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-07T07:00:00Z",
+              "close": "2025-01-07T10:00:00Z"
+            },
+            {
+              "open": "2025-01-07T11:00:00Z",
+              "close": "2025-01-07T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-07",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-08",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-08T07:00:00Z",
+              "close": "2025-01-08T10:00:00Z"
+            },
+            {
+              "open": "2025-01-08T11:00:00Z",
+              "close": "2025-01-08T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-08",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-09",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-09T07:00:00Z",
+              "close": "2025-01-09T10:00:00Z"
+            },
+            {
+              "open": "2025-01-09T11:00:00Z",
+              "close": "2025-01-09T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-09",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-10",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-10T07:00:00Z",
+              "close": "2025-01-10T10:00:00Z"
+            },
+            {
+              "open": "2025-01-10T11:00:00Z",
+              "close": "2025-01-10T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-10",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-11",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-12",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-13",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-13T07:00:00Z",
+              "close": "2025-01-13T10:00:00Z"
+            },
+            {
+              "open": "2025-01-13T11:00:00Z",
+              "close": "2025-01-13T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-13",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-14",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-14T07:00:00Z",
+              "close": "2025-01-14T10:00:00Z"
+            },
+            {
+              "open": "2025-01-14T11:00:00Z",
+              "close": "2025-01-14T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-14",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-15",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-15T07:00:00Z",
+              "close": "2025-01-15T10:00:00Z"
+            },
+            {
+              "open": "2025-01-15T11:00:00Z",
+              "close": "2025-01-15T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-15",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-16",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-16T07:00:00Z",
+              "close": "2025-01-16T10:00:00Z"
+            },
+            {
+              "open": "2025-01-16T11:00:00Z",
+              "close": "2025-01-16T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-16",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-17",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-17T07:00:00Z",
+              "close": "2025-01-17T10:00:00Z"
+            },
+            {
+              "open": "2025-01-17T11:00:00Z",
+              "close": "2025-01-17T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-17",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-18",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-19",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-20",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-20T07:00:00Z",
+              "close": "2025-01-20T10:00:00Z"
+            },
+            {
+              "open": "2025-01-20T11:00:00Z",
+              "close": "2025-01-20T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-20",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-21",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "halted",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-22",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-22T07:00:00Z",
+              "close": "2025-01-22T10:00:00Z"
+            },
+            {
+              "open": "2025-01-22T11:00:00Z",
+              "close": "2025-01-22T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-22",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-23",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-23T07:00:00Z",
+              "close": "2025-01-23T10:00:00Z"
+            },
+            {
+              "open": "2025-01-23T11:00:00Z",
+              "close": "2025-01-23T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-23",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-24",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-24T07:00:00Z",
+              "close": "2025-01-24T10:00:00Z"
+            },
+            {
+              "open": "2025-01-24T11:00:00Z",
+              "close": "2025-01-24T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-24",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-25",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-26",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-27",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-27T07:00:00Z",
+              "close": "2025-01-27T10:00:00Z"
+            },
+            {
+              "open": "2025-01-27T11:00:00Z",
+              "close": "2025-01-27T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-27",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-28",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-28T07:00:00Z",
+              "close": "2025-01-28T10:00:00Z"
+            },
+            {
+              "open": "2025-01-28T11:00:00Z",
+              "close": "2025-01-28T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-28",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-29",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-29T07:00:00Z",
+              "close": "2025-01-29T10:00:00Z"
+            },
+            {
+              "open": "2025-01-29T11:00:00Z",
+              "close": "2025-01-29T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-29",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-30",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-30T07:00:00Z",
+              "close": "2025-01-30T10:00:00Z"
+            },
+            {
+              "open": "2025-01-30T11:00:00Z",
+              "close": "2025-01-30T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-30",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-01-31",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-01-31T07:00:00Z",
+              "close": "2025-01-31T10:00:00Z"
+            },
+            {
+              "open": "2025-01-31T11:00:00Z",
+              "close": "2025-01-31T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-01-31",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-01",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-02",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-03",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-03T07:00:00Z",
+              "close": "2025-02-03T10:00:00Z"
+            },
+            {
+              "open": "2025-02-03T11:00:00Z",
+              "close": "2025-02-03T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-03",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-04",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-04T07:00:00Z",
+              "close": "2025-02-04T10:00:00Z"
+            },
+            {
+              "open": "2025-02-04T11:00:00Z",
+              "close": "2025-02-04T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-04",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-05",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-05T07:00:00Z",
+              "close": "2025-02-05T10:00:00Z"
+            },
+            {
+              "open": "2025-02-05T11:00:00Z",
+              "close": "2025-02-05T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-05",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-06",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-06T07:00:00Z",
+              "close": "2025-02-06T10:00:00Z"
+            },
+            {
+              "open": "2025-02-06T11:00:00Z",
+              "close": "2025-02-06T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-06",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-07",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-07T07:00:00Z",
+              "close": "2025-02-07T10:00:00Z"
+            },
+            {
+              "open": "2025-02-07T11:00:00Z",
+              "close": "2025-02-07T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-07",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-08",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-09",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-10",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-10T07:00:00Z",
+              "close": "2025-02-10T10:00:00Z"
+            },
+            {
+              "open": "2025-02-10T11:00:00Z",
+              "close": "2025-02-10T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-10",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-11",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-11T07:00:00Z",
+              "close": "2025-02-11T10:00:00Z"
+            },
+            {
+              "open": "2025-02-11T11:00:00Z",
+              "close": "2025-02-11T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-11",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-12",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-12T07:00:00Z",
+              "close": "2025-02-12T10:00:00Z"
+            },
+            {
+              "open": "2025-02-12T11:00:00Z",
+              "close": "2025-02-12T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-12",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-13",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-13T07:00:00Z",
+              "close": "2025-02-13T10:00:00Z"
+            },
+            {
+              "open": "2025-02-13T11:00:00Z",
+              "close": "2025-02-13T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-13",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-14",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-14T07:00:00Z",
+              "close": "2025-02-14T10:00:00Z"
+            },
+            {
+              "open": "2025-02-14T11:00:00Z",
+              "close": "2025-02-14T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-14",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-15",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-16",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-17",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-17T07:00:00Z",
+              "close": "2025-02-17T10:00:00Z"
+            },
+            {
+              "open": "2025-02-17T11:00:00Z",
+              "close": "2025-02-17T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-17",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-18",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-18T07:00:00Z",
+              "close": "2025-02-18T10:00:00Z"
+            },
+            {
+              "open": "2025-02-18T11:00:00Z",
+              "close": "2025-02-18T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-18",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-19",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-19T07:00:00Z",
+              "close": "2025-02-19T10:00:00Z"
+            },
+            {
+              "open": "2025-02-19T11:00:00Z",
+              "close": "2025-02-19T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-19",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-20",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-20T07:00:00Z",
+              "close": "2025-02-20T10:00:00Z"
+            },
+            {
+              "open": "2025-02-20T11:00:00Z",
+              "close": "2025-02-20T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-20",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-21",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-21T07:00:00Z",
+              "close": "2025-02-21T10:00:00Z"
+            },
+            {
+              "open": "2025-02-21T11:00:00Z",
+              "close": "2025-02-21T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-21",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-22",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-23",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-24",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-24T07:00:00Z",
+              "close": "2025-02-24T10:00:00Z"
+            },
+            {
+              "open": "2025-02-24T11:00:00Z",
+              "close": "2025-02-24T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-24",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-25",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-25T07:00:00Z",
+              "close": "2025-02-25T10:00:00Z"
+            },
+            {
+              "open": "2025-02-25T11:00:00Z",
+              "close": "2025-02-25T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-25",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-26",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-26T07:00:00Z",
+              "close": "2025-02-26T10:00:00Z"
+            },
+            {
+              "open": "2025-02-26T11:00:00Z",
+              "close": "2025-02-26T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-26",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-27",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-27T07:00:00Z",
+              "close": "2025-02-27T10:00:00Z"
+            },
+            {
+              "open": "2025-02-27T11:00:00Z",
+              "close": "2025-02-27T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-27",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-02-28",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-02-28T07:00:00Z",
+              "close": "2025-02-28T10:00:00Z"
+            },
+            {
+              "open": "2025-02-28T11:00:00Z",
+              "close": "2025-02-28T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-02-28",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-01",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-02",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-03",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-03T07:00:00Z",
+              "close": "2025-03-03T10:00:00Z"
+            },
+            {
+              "open": "2025-03-03T11:00:00Z",
+              "close": "2025-03-03T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-03",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-04",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-04T07:00:00Z",
+              "close": "2025-03-04T10:00:00Z"
+            },
+            {
+              "open": "2025-03-04T11:00:00Z",
+              "close": "2025-03-04T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-04",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-05",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-05T07:00:00Z",
+              "close": "2025-03-05T10:00:00Z"
+            },
+            {
+              "open": "2025-03-05T11:00:00Z",
+              "close": "2025-03-05T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-05",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-06",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-06T07:00:00Z",
+              "close": "2025-03-06T10:00:00Z"
+            },
+            {
+              "open": "2025-03-06T11:00:00Z",
+              "close": "2025-03-06T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-06",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-07",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-07T07:00:00Z",
+              "close": "2025-03-07T10:00:00Z"
+            },
+            {
+              "open": "2025-03-07T11:00:00Z",
+              "close": "2025-03-07T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-07",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-08",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-09",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-10",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-10T07:00:00Z",
+              "close": "2025-03-10T10:00:00Z"
+            },
+            {
+              "open": "2025-03-10T11:00:00Z",
+              "close": "2025-03-10T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-10",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-11",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-11T07:00:00Z",
+              "close": "2025-03-11T10:00:00Z"
+            },
+            {
+              "open": "2025-03-11T11:00:00Z",
+              "close": "2025-03-11T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-11",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-12",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-12T07:00:00Z",
+              "close": "2025-03-12T10:00:00Z"
+            },
+            {
+              "open": "2025-03-12T11:00:00Z",
+              "close": "2025-03-12T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-12",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-13",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-13T07:00:00Z",
+              "close": "2025-03-13T10:00:00Z"
+            },
+            {
+              "open": "2025-03-13T11:00:00Z",
+              "close": "2025-03-13T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-13",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-14",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-14T07:00:00Z",
+              "close": "2025-03-14T10:00:00Z"
+            },
+            {
+              "open": "2025-03-14T11:00:00Z",
+              "close": "2025-03-14T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-14",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-15",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-16",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-17",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-17T07:00:00Z",
+              "close": "2025-03-17T10:00:00Z"
+            },
+            {
+              "open": "2025-03-17T11:00:00Z",
+              "close": "2025-03-17T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-17",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-18",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-18T07:00:00Z",
+              "close": "2025-03-18T10:00:00Z"
+            },
+            {
+              "open": "2025-03-18T11:00:00Z",
+              "close": "2025-03-18T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-18",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-19",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-19T07:00:00Z",
+              "close": "2025-03-19T10:00:00Z"
+            },
+            {
+              "open": "2025-03-19T11:00:00Z",
+              "close": "2025-03-19T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-19",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-20",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-20T07:00:00Z",
+              "close": "2025-03-20T10:00:00Z"
+            },
+            {
+              "open": "2025-03-20T11:00:00Z",
+              "close": "2025-03-20T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-20",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-21",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-21T07:00:00Z",
+              "close": "2025-03-21T10:00:00Z"
+            },
+            {
+              "open": "2025-03-21T11:00:00Z",
+              "close": "2025-03-21T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-21",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-22",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-23",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-24",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-24T07:00:00Z",
+              "close": "2025-03-24T10:00:00Z"
+            },
+            {
+              "open": "2025-03-24T11:00:00Z",
+              "close": "2025-03-24T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-24",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-25",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-25T07:00:00Z",
+              "close": "2025-03-25T10:00:00Z"
+            },
+            {
+              "open": "2025-03-25T11:00:00Z",
+              "close": "2025-03-25T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-25",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-26",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-26T07:00:00Z",
+              "close": "2025-03-26T10:00:00Z"
+            },
+            {
+              "open": "2025-03-26T11:00:00Z",
+              "close": "2025-03-26T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-26",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-27",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-27T07:00:00Z",
+              "close": "2025-03-27T10:00:00Z"
+            },
+            {
+              "open": "2025-03-27T11:00:00Z",
+              "close": "2025-03-27T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-27",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-28",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-28T07:00:00Z",
+              "close": "2025-03-28T10:00:00Z"
+            },
+            {
+              "open": "2025-03-28T11:00:00Z",
+              "close": "2025-03-28T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-28",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-29",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-30",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-03-31",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-03-31T07:00:00Z",
+              "close": "2025-03-31T10:00:00Z"
+            },
+            {
+              "open": "2025-03-31T11:00:00Z",
+              "close": "2025-03-31T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-03-31",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-01",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-01T07:00:00Z",
+              "close": "2025-04-01T10:00:00Z"
+            },
+            {
+              "open": "2025-04-01T11:00:00Z",
+              "close": "2025-04-01T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-01",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-02",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-02T07:00:00Z",
+              "close": "2025-04-02T10:00:00Z"
+            },
+            {
+              "open": "2025-04-02T11:00:00Z",
+              "close": "2025-04-02T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-02",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-03",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-03T07:00:00Z",
+              "close": "2025-04-03T10:00:00Z"
+            },
+            {
+              "open": "2025-04-03T11:00:00Z",
+              "close": "2025-04-03T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-03",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-04",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-04T07:00:00Z",
+              "close": "2025-04-04T10:00:00Z"
+            },
+            {
+              "open": "2025-04-04T11:00:00Z",
+              "close": "2025-04-04T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-04",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-05",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-06",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "closed",
+          "intervals": [],
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-07",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-07T07:00:00Z",
+              "close": "2025-04-07T10:00:00Z"
+            },
+            {
+              "open": "2025-04-07T11:00:00Z",
+              "close": "2025-04-07T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-07",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-08",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-08T07:00:00Z",
+              "close": "2025-04-08T10:00:00Z"
+            },
+            {
+              "open": "2025-04-08T11:00:00Z",
+              "close": "2025-04-08T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-08",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-09",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-09T07:00:00Z",
+              "close": "2025-04-09T10:00:00Z"
+            },
+            {
+              "open": "2025-04-09T11:00:00Z",
+              "close": "2025-04-09T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-09",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        },
+        {
+          "date": "2025-04-10",
+          "market": "shares",
+          "board": "TQBR",
+          "zone": "Europe/Moscow",
+          "status": "trading",
+          "intervals": [
+            {
+              "open": "2025-04-10T07:00:00Z",
+              "close": "2025-04-10T10:00:00Z"
+            },
+            {
+              "open": "2025-04-10T11:00:00Z",
+              "close": "2025-04-10T15:00:00Z"
+            }
+          ],
+          "settlementDate": "2025-04-10",
+          "source": "synthetic",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "knownAt": "2024-12-31T16:00:00Z",
+          "publication": 1
+        }
+      ],
+      "rows": [
+        {
+          "date": "2025-01-01",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "100.00000000",
+          "high": "101.00000000",
+          "low": "99.00000000",
+          "close": "100.00000000",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-01T15:01:00Z",
+          "publication": 2,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-02",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "101.84147098",
+          "high": "102.84147098",
+          "low": "100.84147098",
+          "close": "101.84147098",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-02T15:01:00Z",
+          "publication": 3,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-03",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "102.90929743",
+          "high": "103.90929743",
+          "low": "101.90929743",
+          "close": "102.90929743",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-03T15:01:00Z",
+          "publication": 4,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-06",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "103.14112001",
+          "high": "104.14112001",
+          "low": "102.14112001",
+          "close": "103.14112001",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-06T15:01:00Z",
+          "publication": 5,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-07",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "103.24319750",
+          "high": "104.24319750",
+          "low": "102.24319750",
+          "close": "103.24319750",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-07T15:01:00Z",
+          "publication": 6,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-08",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "104.04107573",
+          "high": "105.04107573",
+          "low": "103.04107573",
+          "close": "104.04107573",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-08T15:01:00Z",
+          "publication": 7,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-09",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "105.72058450",
+          "high": "106.72058450",
+          "low": "104.72058450",
+          "close": "105.72058450",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-09T15:01:00Z",
+          "publication": 8,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-10",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "107.65698660",
+          "high": "108.65698660",
+          "low": "106.65698660",
+          "close": "107.65698660",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-10T15:01:00Z",
+          "publication": 9,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-13",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "108.98935825",
+          "high": "109.98935825",
+          "low": "107.98935825",
+          "close": "108.98935825",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-13T15:01:00Z",
+          "publication": 10,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-14",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "109.41211849",
+          "high": "110.41211849",
+          "low": "108.41211849",
+          "close": "109.41211849",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-14T15:01:00Z",
+          "publication": 11,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-15",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "109.45597889",
+          "high": "110.45597889",
+          "low": "108.45597889",
+          "close": "109.45597889",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-15T15:01:00Z",
+          "publication": 12,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-16",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "110.00000979",
+          "high": "111.00000979",
+          "low": "109.00000979",
+          "close": "110.00000979",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-16T15:01:00Z",
+          "publication": 13,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-17",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "111.46342708",
+          "high": "112.46342708",
+          "low": "110.46342708",
+          "close": "111.46342708",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-17T15:01:00Z",
+          "publication": 14,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-20",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "113.42016704",
+          "high": "114.42016704",
+          "low": "112.42016704",
+          "close": "113.42016704",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-20T15:01:00Z",
+          "publication": 15,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-22",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "114.99060736",
+          "high": "115.99060736",
+          "low": "113.99060736",
+          "close": "114.99060736",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-22T15:01:00Z",
+          "publication": 16,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-23",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "115.65028784",
+          "high": "116.65028784",
+          "low": "114.65028784",
+          "close": "115.65028784",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-23T15:01:00Z",
+          "publication": 17,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-24",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "115.71209668",
+          "high": "116.71209668",
+          "low": "114.71209668",
+          "close": "115.71209668",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-24T15:01:00Z",
+          "publication": 18,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-27",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "116.03860251",
+          "high": "117.03860251",
+          "low": "115.03860251",
+          "close": "116.03860251",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-27T15:01:00Z",
+          "publication": 19,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-28",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "117.24901275",
+          "high": "118.24901275",
+          "low": "116.24901275",
+          "close": "117.24901275",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-28T15:01:00Z",
+          "publication": 20,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-29",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "119.14987721",
+          "high": "120.14987721",
+          "low": "118.14987721",
+          "close": "119.14987721",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-29T15:01:00Z",
+          "publication": 21,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-30",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "120.91294525",
+          "high": "121.91294525",
+          "low": "119.91294525",
+          "close": "120.91294525",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-30T15:01:00Z",
+          "publication": 22,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-01-31",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "121.83665564",
+          "high": "122.83665564",
+          "low": "120.83665564",
+          "close": "121.83665564",
+          "volume": "1000.00000000",
+          "knownAt": "2025-01-31T15:01:00Z",
+          "publication": 23,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-03",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "121.99114869",
+          "high": "122.99114869",
+          "low": "120.99114869",
+          "close": "121.99114869",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-03T15:01:00Z",
+          "publication": 24,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-04",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "122.15377960",
+          "high": "123.15377960",
+          "low": "121.15377960",
+          "close": "122.15377960",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-04T15:01:00Z",
+          "publication": 25,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-05",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "123.09442164",
+          "high": "124.09442164",
+          "low": "122.09442164",
+          "close": "123.09442164",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-05T15:01:00Z",
+          "publication": 26,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-06",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "124.86764825",
+          "high": "125.86764825",
+          "low": "123.86764825",
+          "close": "124.86764825",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-06T15:01:00Z",
+          "publication": 27,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-07",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "126.76255845",
+          "high": "127.76255845",
+          "low": "125.76255845",
+          "close": "126.76255845",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-07T15:01:00Z",
+          "publication": 28,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-10",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "127.95637593",
+          "high": "128.95637593",
+          "low": "126.95637593",
+          "close": "127.95637593",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-10T15:01:00Z",
+          "publication": 29,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-11",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "128.27090579",
+          "high": "129.27090579",
+          "low": "127.27090579",
+          "close": "128.27090579",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-11T15:01:00Z",
+          "publication": 30,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-12",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "128.33636612",
+          "high": "129.33636612",
+          "low": "127.33636612",
+          "close": "128.33636612",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-12T15:01:00Z",
+          "publication": 31,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-13",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "129.01196838",
+          "high": "130.01196838",
+          "low": "128.01196838",
+          "close": "129.01196838",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-13T15:01:00Z",
+          "publication": 32,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-14",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "130.59596235",
+          "high": "131.59596235",
+          "low": "129.59596235",
+          "close": "130.59596235",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-14T15:01:00Z",
+          "publication": 33,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-17",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "132.55142668",
+          "high": "133.55142668",
+          "low": "131.55142668",
+          "close": "132.55142668",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-17T15:01:00Z",
+          "publication": 34,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-18",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "133.99991186",
+          "high": "134.99991186",
+          "low": "132.99991186",
+          "close": "133.99991186",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-18T15:01:00Z",
+          "publication": 35,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-19",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "134.52908269",
+          "high": "135.52908269",
+          "low": "133.52908269",
+          "close": "134.52908269",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-19T15:01:00Z",
+          "publication": 36,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-20",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "134.57181733",
+          "high": "135.57181733",
+          "low": "133.57181733",
+          "close": "134.57181733",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-20T15:01:00Z",
+          "publication": 37,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-21",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "135.00822115",
+          "high": "136.00822115",
+          "low": "134.00822115",
+          "close": "135.00822115",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-21T15:01:00Z",
+          "publication": 38,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-24",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "136.35646187",
+          "high": "137.35646187",
+          "low": "135.35646187",
+          "close": "136.35646187",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-24T15:01:00Z",
+          "publication": 39,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-25",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "138.29636858",
+          "high": "139.29636858",
+          "low": "137.29636858",
+          "close": "138.29636858",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-25T15:01:00Z",
+          "publication": 40,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-26",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "139.96379539",
+          "high": "140.96379539",
+          "low": "138.96379539",
+          "close": "139.96379539",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-26T15:01:00Z",
+          "publication": 41,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-27",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "140.74511316",
+          "high": "141.74511316",
+          "low": "139.74511316",
+          "close": "140.74511316",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-27T15:01:00Z",
+          "publication": 42,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-02-28",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "140.84137733",
+          "high": "141.84137733",
+          "low": "139.84137733",
+          "close": "140.84137733",
+          "volume": "1000.00000000",
+          "knownAt": "2025-02-28T15:01:00Z",
+          "publication": 43,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-03",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "141.08347845",
+          "high": "142.08347845",
+          "low": "140.08347845",
+          "close": "141.08347845",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-03T15:01:00Z",
+          "publication": 44,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-04",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "142.16822526",
+          "high": "143.16822526",
+          "low": "141.16822526",
+          "close": "142.16822526",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-04T15:01:00Z",
+          "publication": 45,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-05",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "144.01770193",
+          "high": "145.01770193",
+          "low": "143.01770193",
+          "close": "144.01770193",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-05T15:01:00Z",
+          "publication": 46,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-06",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "145.85090352",
+          "high": "146.85090352",
+          "low": "144.85090352",
+          "close": "145.85090352",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-06T15:01:00Z",
+          "publication": 47,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-07",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "146.90178835",
+          "high": "147.90178835",
+          "low": "145.90178835",
+          "close": "146.90178835",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-07T15:01:00Z",
+          "publication": 48,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-10",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "147.12357312",
+          "high": "148.12357312",
+          "low": "146.12357312",
+          "close": "147.12357312",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-10T15:01:00Z",
+          "publication": 49,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-11",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "147.23174534",
+          "high": "148.23174534",
+          "low": "146.23174534",
+          "close": "147.23174534",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-11T15:01:00Z",
+          "publication": 50,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-12",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "148.04624735",
+          "high": "149.04624735",
+          "low": "147.04624735",
+          "close": "148.04624735",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-12T15:01:00Z",
+          "publication": 51,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-13",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "149.73762515",
+          "high": "150.73762515",
+          "low": "148.73762515",
+          "close": "149.73762515",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-13T15:01:00Z",
+          "publication": 52,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-14",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "151.67022918",
+          "high": "152.67022918",
+          "low": "150.67022918",
+          "close": "151.67022918",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-14T15:01:00Z",
+          "publication": 53,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-17",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "152.98662759",
+          "high": "153.98662759",
+          "low": "151.98662759",
+          "close": "152.98662759",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-17T15:01:00Z",
+          "publication": 54,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-18",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "153.39592515",
+          "high": "154.39592515",
+          "low": "152.39592515",
+          "close": "153.39592515",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-18T15:01:00Z",
+          "publication": 55,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-19",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "153.44121095",
+          "high": "154.44121095",
+          "low": "152.44121095",
+          "close": "153.44121095",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-19T15:01:00Z",
+          "publication": 56,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-20",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "154.00024483",
+          "high": "155.00024483",
+          "low": "153.00024483",
+          "close": "154.00024483",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-20T15:01:00Z",
+          "publication": 57,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-21",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "155.47844900",
+          "high": "156.47844900",
+          "low": "154.47844900",
+          "close": "155.47844900",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-21T15:01:00Z",
+          "publication": 58,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-24",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "157.43616476",
+          "high": "158.43616476",
+          "low": "156.43616476",
+          "close": "157.43616476",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-24T15:01:00Z",
+          "publication": 59,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-25",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "158.99287265",
+          "high": "159.99287265",
+          "low": "157.99287265",
+          "close": "158.99287265",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-25T15:01:00Z",
+          "publication": 60,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-26",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "159.63673801",
+          "high": "160.63673801",
+          "low": "158.63673801",
+          "close": "159.63673801",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-26T15:01:00Z",
+          "publication": 61,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-27",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "159.69518938",
+          "high": "160.69518938",
+          "low": "158.69518938",
+          "close": "159.69518938",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-27T15:01:00Z",
+          "publication": 62,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-28",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "160.03388223",
+          "high": "161.03388223",
+          "low": "159.03388223",
+          "close": "160.03388223",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-28T15:01:00Z",
+          "publication": 63,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-03-31",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "161.26081930",
+          "high": "162.26081930",
+          "low": "160.26081930",
+          "close": "161.26081930",
+          "volume": "1000.00000000",
+          "knownAt": "2025-03-31T15:01:00Z",
+          "publication": 64,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-01",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "163.16735570",
+          "high": "164.16735570",
+          "low": "162.16735570",
+          "close": "163.16735570",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-01T15:01:00Z",
+          "publication": 65,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-02",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "164.92002604",
+          "high": "165.92002604",
+          "low": "163.92002604",
+          "close": "164.92002604",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-02T15:01:00Z",
+          "publication": 66,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-03",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "165.82682868",
+          "high": "166.82682868",
+          "low": "164.82682868",
+          "close": "165.82682868",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-03T15:01:00Z",
+          "publication": 67,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-04",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "165.97344885",
+          "high": "166.97344885",
+          "low": "164.97344885",
+          "close": "165.97344885",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-04T15:01:00Z",
+          "publication": 68,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-07",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "166.14448002",
+          "high": "167.14448002",
+          "low": "165.14448002",
+          "close": "166.14448002",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-07T15:01:00Z",
+          "publication": 69,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-08",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "167.10207232",
+          "high": "168.10207232",
+          "low": "166.10207232",
+          "close": "167.10207232",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-08T15:01:00Z",
+          "publication": 70,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-09",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "168.88521519",
+          "high": "169.88521519",
+          "low": "167.88521519",
+          "close": "168.88521519",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-09T15:01:00Z",
+          "publication": 71,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        },
+        {
+          "date": "2025-04-10",
+          "isin": "US0378331005",
+          "seriesKey": "QA",
+          "currency": "USD",
+          "unit": "price",
+          "adjustment": "raw",
+          "final": true,
+          "open": "170.77389068",
+          "high": "171.77389068",
+          "low": "169.77389068",
+          "close": "170.77389068",
+          "volume": "1000.00000000",
+          "knownAt": "2025-04-10T15:01:00Z",
+          "publication": 72,
+          "market": "shares",
+          "board": "TQBR",
+          "source": "MOEX",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "sources": [
+        "MOEX"
+      ],
+      "origin": {
+        "cutoff": "2025-01-10T16:00:00Z",
+        "publication": 1000
+      }
+    }
+  ],
+  "fxExpected": [
+    {
+      "date": "2025-01-01",
+      "currency": "USD",
+      "base": "RUB",
+      "knownAt": "2025-01-01T16:00:00Z",
+      "publication": 1,
+      "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ],
+  "fxRows": [
+    {
+      "currency": "USD",
+      "base": "RUB",
+      "rate": "90",
+      "at": "2025-01-01T05:00:00Z",
+      "knownAt": "2025-01-01T05:01:00Z",
+      "publication": 1,
+      "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "source": "synthetic",
+      "date": "2025-01-01"
+    }
+  ]
+}

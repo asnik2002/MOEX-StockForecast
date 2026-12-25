@@ -1,7 +1,0 @@
-{
- "status": "NON_RELEASE_NUMERICAL_METRICS_CANDIDATE",
- "release": false,
- "parent": {"name":"MOEX_StockForecast_040_4_2.html","sha256":"055b621e718945e28decd4df9897c8c7640f10ad2696b5ef60f46ff6b0292908"},
- "candidate": {"name":"MOEX_StockForecast_040_4_3.html","sha256":"0fc69dde1a93e80d221910ab14164c29fa98c2fe7a9ff3be752667c7e6f93dbf"},
- "scope": "Numeric direction accuracy only in Evidence benchmark, holdout, ensemble. Relative tolerance 1e-12; unmodified price predictions, errors, weights and ledger."
-}

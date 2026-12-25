@@ -1,6 +1,0 @@
-{
-  "passed": 69,
-  "failed": 0,
-  "failures": [],
-  "scope": "Hand calculated selected series, metrics, CSV parser negative cases, new model references and chronological holdout invariance; synthetic data only."
-}

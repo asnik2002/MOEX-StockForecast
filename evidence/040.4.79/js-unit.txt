@@ -1,0 +1,50 @@
+✔ day strict ISO / leap / invalid rollover (3.385266ms)
+✔ blockRows structure, duplicate columns and limits (1.334737ms)
+✔ calendar nullable optional fields and ISO format (10.18972ms)
+✔ calendar invalid dates and duplicate rows fail closed (0.309624ms)
+✔ calendar snapshot time normalization does not produce false change (1.203945ms)
+✔ settlement optional fields and strict dates (1.360086ms)
+✔ settlement no securityType: unique row only, explicit mismatches refused (0.543236ms)
+✔ redact URL queries before truncation; bidi/zero-width stripped (0.53934ms)
+✔ dividend fixture and reject null/blank amount (0.70965ms)
+✔ calendar fetch exact one-day, leap days and cross-year segments (1.50498ms)
+✔ calendar incomplete and duplicate pagination reject (0.742147ms)
+✔ dayCount inclusive deterministic 1000 calendar ranges (5.523831ms)
+✔ strict calendar versions and initial snapshot null only at caller (0.237857ms)
+✔ explicit timezone preserved, no timezone invention, malformed offsets rejected (0.30037ms)
+✔ safeRequestPath authority, query, fragment, invalid endpoint (0.266275ms)
+✔ transport handles HTTP, cross-origin, invalid JSON, cancellation and real streaming Response (5.989998ms)
+✔ block validation additional failure and optional paths (0.257322ms)
+✔ calendar and dividend invalid options / pagination boundaries (4.484126ms)
+✔ settlement rejected options, missing rows, mixed dates and earlier date (0.367756ms)
+✔ ISS transport bounds and invalid response metadata (25.654282ms)
+✔ non-streaming text fallback caps before JSON parse (5.519476ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 77.41178
+✔ golden TWR and XIRR one ACT/365F year (14.536698ms)
+✔ golden TWR removes contribution (8.189983ms)
+✔ golden next-open execution avoids same-bar signal (0.85607ms)
+✔ forecast golden flat 100 and deterministic geometric trend (4.666895ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 36.388517
+✔ production observer detects added and modified script/style, preserves read-only state (19.019966ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 23.282502

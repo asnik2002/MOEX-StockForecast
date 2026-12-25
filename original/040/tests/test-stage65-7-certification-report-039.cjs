@@ -1,4 +1,0 @@
-const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');
-const p=JSON.parse(fs.readFileSync(path.join(__dirname,'../reports/STAGE65_7_MATH_CERTIFICATION_039.json'),'utf8'));
-const f=JSON.parse(fs.readFileSync(path.join(__dirname,'reference-stage65-4-039.json'),'utf8'));
-test('STAGE65.7 039 expands independent NumPy/SciPy references to 120 indicators',()=>{assert.equal(p.stage,'STAGE65.7');assert.equal(p.version,'039');assert.equal(p.status,'PASS_SYNTHETIC_REFERENCE_ONLY');assert.equal(p.datasets,3);assert.equal(p.indicatorIds,120);assert.equal(p.catalogIndicatorCount,300);assert.equal(p.seriesCases,360);assert.equal(p.cellsCompared,65280);assert.equal(p.passed,360);assert.equal(p.failed,0);assert.equal(new Set(f.fixtures[0].cases.map(x=>x.id)).size,120);assert.ok(p.coverage.includes('120 of 300'));assert.equal(p.newIndicatorIds.length,18);assert.equal(p.limitations.length,4)});

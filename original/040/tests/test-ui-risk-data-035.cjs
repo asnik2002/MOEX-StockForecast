@@ -1,5 +1,0 @@
-const test=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const path=require('node:path');
-const multi=fs.readFileSync(path.join(__dirname,'../src/multicurrency-ui.js'),'utf8'),div=fs.readFileSync(path.join(__dirname,'../src/dividend-engine.js'),'utf8'),iss=fs.readFileSync(path.join(__dirname,'../src/iss-provider.js'),'utf8');
-test('DIV-05.11/05.12 UI accepts point-in-time FX history and saved Backtesting equity',()=>{assert.match(multi,/fxHistory/);assert.match(multi,/buildHistoricalFxMarks/);assert.match(multi,/backtestRisk/);assert.match(multi,/riskFromBacktest/);assert.match(multi,/historicalFxAudit/)});
-test('DATA-08.3/08.4 exposes timeline, temporal eligibility and versioned action snapshots',()=>{assert.match(div,/normalizeCorporateActionTimeline/);assert.match(div,/eligibleCorporateActions/);assert.match(div,/diffIssuerActionSnapshots/);assert.match(div,/firstObservedAt is observation time/)});
-test('DATA-10.3 exposes exact instrument settlement resolver without T+N fallback',()=>{assert.match(iss,/resolveInstrumentSettlement/);assert.match(iss,/refusing to infer T\+N/)});

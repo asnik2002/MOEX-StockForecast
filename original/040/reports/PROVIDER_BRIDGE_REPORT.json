@@ -1,6 +1,0 @@
-{
-  "passed": 3,
-  "failed": 0,
-  "failures": [],
-  "scope": "VM runs actual built getHistory implementation with mocked cache/adapters; source metadata on cache and fallback, cancellation. No external calls."
-}

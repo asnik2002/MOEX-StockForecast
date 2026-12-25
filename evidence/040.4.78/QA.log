@@ -1,0 +1,22 @@
+..........provider=moex state=reconnecting stage=claim class=LeaseLost SQLSTATE=None location=test_477hf1.py:73
+sanitized stack=['engine.py:352:worker', 'test_477hf1.py:73:claim']
+..provider=moex state=blocked stage=claim class=Fault SQLSTATE=42501 location=test_477hf1.py:66
+sanitized stack=['engine.py:352:worker', 'test_477hf1.py:66:claim']
+.......provider=moex state=waiting_db stage=request class=OperationalError SQLSTATE=None location=test_477hf1.py:57
+sanitized stack=['engine.py:356:worker', 'test_477hf1.py:57:step']
+..............................................
+----------------------------------------------------------------------
+Ran 65 tests in 0.090s
+
+OK
+test_health_flags_and_migrations (__main__.Contract.test_health_flags_and_migrations) ... ok
+test_reject (__main__.Contract.test_reject) ... ok
+test_route_coverage (__main__.Contract.test_route_coverage) ... ok
+test_syntax (__main__.Contract.test_syntax) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.548s
+
+OK
+Static archive route count: 92 recognized client routes: 77
+PASS JS syntax and CSP: 50 scripts

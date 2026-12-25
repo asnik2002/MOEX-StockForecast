@@ -1,0 +1,49 @@
+{
+  "baseCurrency": "USD",
+  "points": [
+    {
+      "origin": {
+        "cutoff": "2025-01-01T00:00:00Z",
+        "publication": 1
+      },
+      "beforeNav": "0",
+      "afterNav": "1000",
+      "flows": [
+        {
+          "id": "init",
+          "at": "2025-01-01T00:00:00Z",
+          "amountBase": "1000",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "origin": {
+        "cutoff": "2025-07-02T00:00:00Z",
+        "publication": 2
+      },
+      "beforeNav": "1100",
+      "afterNav": "1300",
+      "flows": [
+        {
+          "id": "add",
+          "at": "2025-07-02T00:00:00Z",
+          "amountBase": "200",
+          "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+        }
+      ],
+      "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    },
+    {
+      "origin": {
+        "cutoff": "2026-01-01T00:00:00Z",
+        "publication": 3
+      },
+      "beforeNav": "1430",
+      "afterNav": "1430",
+      "flows": [],
+      "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+    }
+  ]
+}

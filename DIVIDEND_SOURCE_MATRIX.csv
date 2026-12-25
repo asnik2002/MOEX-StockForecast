@@ -1,0 +1,4 @@
+provider,scope,catalog,history,payment_date,record_date,status,authentication,live_validation,limitations
+MOEX ISS,MOEX shares,real HTTP listed catalogue,real HTTP /securities/SECID/dividends.json,not supplied,source field,observed,none,blocked in test environment,no confirmed complete/delisted history
+T-Invest,available shares,real HTTP Shares,real HTTP GetDividends yearly,source field,source field,cancelled or observed,optional read-only token,not executed without credentials,free account/API terms and quota may restrict
+Foreign providers,global,not implemented for corporate actions,not implemented,unknown,unknown,not implemented,not applicable,not tested,existing quotes adapters preserved

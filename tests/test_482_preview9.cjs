@@ -1,0 +1,15 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const s=fs.readFileSync('chartpro/ui.js','utf8'),c={};vm.createContext(c);vm.runInContext(s.slice(0,s.indexOf('function sf479ChartPanel')),c);
+const cache=new Map(),rows=Array.from({length:500},(_,i)=>({t:i,o:i,h:i+2,l:i-1,c:i+1,v:i*10}));
+assert(c.sf489CacheSet(cache,'a',{rows,hasOlder:true,readMs:4},1000));
+let hit=c.sf489CacheGet(cache,'a',2000,30000);assert.equal(hit.rows.length,500);assert.equal(hit.ageMs,1000);assert.equal(hit.hasOlder,true);
+hit.rows[0].c=-100;assert.equal(c.sf489CacheGet(cache,'a',2001).rows[0].c,1,'cache result must be isolated from caller mutation');
+assert.equal(c.sf489CacheGet(cache,'a',40000),null,'expired entries must be removed');
+for(let i=0;i<20;i++)c.sf489CacheSet(cache,'k'+i,{rows:rows.slice(0,100)},50000,8*1024*1024,4);
+assert.equal(cache.size,4,'entry count must be bounded');assert(!cache.has('k0'),'least recently used entry must be evicted');
+assert.equal(c.sf489CacheInvalidate(cache,k=>k.startsWith('k')),4);
+assert.equal(c.sf489CacheStats(cache).entries,0);
+assert.equal(c.sf489CacheSet(cache,'oversize',{rows:rows.slice(0,200)},0,100,16),false);
+assert.equal(c.sf489CacheBytes(rows),28000);
+console.log('PASS Preview9 RAM cache: hit/miss, TTL, LRU, entry/byte bounds, invalidation, clone isolation');
+const counts=c.sf489CacheStats(cache);assert.equal(counts.hits,2);assert.equal(counts.misses,1);assert.equal(counts.expired,1);assert.equal(counts.evicted,16);

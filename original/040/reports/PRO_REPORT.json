@@ -1,6 +1,0 @@
-{
-  "passed": 37,
-  "failed": 0,
-  "failures": [],
-  "scope": "Synthetic causal/alignment/holdout and reference consistency tests. Not live API or scientific performance certification."
-}

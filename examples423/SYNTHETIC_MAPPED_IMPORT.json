@@ -1,0 +1,52 @@
+{
+  "csv": "C0;C1;C2;C3;C4;C5;C6;C7;C8;C9;C10;C11\ndeposit;DEPOSIT;2025-01-01T06:00:00Z;USD;;;;;1000,0;;;\nbuy;BUY;2025-01-01T07:30:00Z;USD;US0378331005;5;100;1;;;2025-01-01;2025-01-01\nsb;SETTLE;2025-01-01T15:30:00Z;USD;;;;;501,0;buy;;\nsell;SELL;2025-01-06T07:30:00Z;USD;US0378331005;2;110;1;;;2025-01-06;2025-01-06\nss;SETTLE;2025-01-06T15:30:00Z;USD;;;;;219,0;sell;;",
+  "mapping": {
+    "delimiter": ";",
+    "decimalSeparator": ",",
+    "columns": {
+      "id": "C0",
+      "type": "C1",
+      "at": "C2",
+      "currency": "C3",
+      "isin": "C4",
+      "quantity": "C5",
+      "price": "C6",
+      "fee": "C7",
+      "amount": "C8",
+      "tradeId": "C9",
+      "sessionDate": "C10",
+      "settlementDate": "C11"
+    },
+    "types": {
+      "DEPOSIT": "DEPOSIT",
+      "BUY": "BUY",
+      "SELL": "SELL",
+      "SETTLE": "SETTLE"
+    }
+  },
+  "account": "A",
+  "expectedHead": null,
+  "evidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+  "order": [
+    {
+      "id": "deposit",
+      "sequence": 1
+    },
+    {
+      "id": "buy",
+      "sequence": 1
+    },
+    {
+      "id": "sb",
+      "sequence": 1
+    },
+    {
+      "id": "sell",
+      "sequence": 1
+    },
+    {
+      "id": "ss",
+      "sequence": 1
+    }
+  ]
+}

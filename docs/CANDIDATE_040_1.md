@@ -1,7 +1,0 @@
-# 040.1 storage candidate — NON-RELEASE
-
-Original app/MOEX_StockForecast_040.html remains byte-identical. Build with node tools/build-040-1.mjs; output dist/MOEX_StockForecast_040_1.html is a single offline HTML, generated, not a duplicate tracked source. The builder pins parent SHA-256, checks exact anchors, updates only changed script CSP hash and candidate title, and prints output SHA-256. No promotion.
-
-Changes: flush is a durable-state read/barrier, never a stale overwrite; initialization and restore share native writer lock; pending recovery precedence; separate metadata per prepared backup; language/theme mutations use locked fresh state in standalone mode. Restore is explicit full replacement (last serialized restore wins), not a merge. Scope is candidate-only. The remaining direct writeStoreSnapshot callers and uncoordinated history-cache/aux writers require further review; Web Locks unavailable means tab-local fallback only. Closing an active, uncompleted write is not a guaranteed commit. A pagehide regression dispatches the lifecycle event, drains the queue and closes the tab, not a power-loss guarantee. Native IDB abort injection is test-only.
-
-New finance/indicator checks are synthetic independent fixtures, not original QA or current tax-law/broker certification. Existing archive and manifest are unavailable; 040 remains reference. All release blockers remain; do not use this as MASTER.

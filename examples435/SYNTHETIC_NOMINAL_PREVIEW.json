@@ -1,0 +1,55 @@
+{
+  "instrument": {
+    "isin": "US0378331005",
+    "currency": "RUB"
+  },
+  "tradeDate": "2025-02-14",
+  "zone": "Europe/Moscow",
+  "side": "BUY",
+  "quotePercent": "96.75",
+  "quantity": "3",
+  "accruedInterest": "12",
+  "fee": "1",
+  "origin": {
+    "cutoff": "2025-02-15T12:00:00Z",
+    "publication": 5
+  },
+  "terms": [
+    {
+      "isin": "US0378331005",
+      "currency": "RUB",
+      "effectiveDate": "2025-01-01",
+      "nominal": "1000",
+      "publication": 1,
+      "knownAt": "2025-01-01T09:00:00Z",
+      "evidenceId": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "isin": "US0378331005",
+      "currency": "RUB",
+      "effectiveDate": "2025-02-03",
+      "nominal": "800",
+      "publication": 3,
+      "knownAt": "2025-02-01T12:00:00Z",
+      "evidenceId": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "isin": "US0378331005",
+      "currency": "RUB",
+      "effectiveDate": "2025-03-01",
+      "nominal": "600",
+      "publication": 4,
+      "knownAt": "2025-02-08T09:00:00Z",
+      "evidenceId": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "isin": "US0378331005",
+      "currency": "RUB",
+      "effectiveDate": "2025-02-03",
+      "nominal": "750",
+      "publication": 6,
+      "knownAt": "2025-02-13T08:00:00Z",
+      "evidenceId": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+test_health_flags_and_migrations (__main__.Contract.test_health_flags_and_migrations) ... ok
+test_reject (__main__.Contract.test_reject) ... ok
+test_route_coverage (__main__.Contract.test_route_coverage) ... ok
+test_syntax (__main__.Contract.test_syntax) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.783s
+
+OK
+Static archive route count: 92 recognized client routes: 77

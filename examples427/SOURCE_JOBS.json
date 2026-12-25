@@ -1,0 +1,7 @@
+[
+ {"provider":"cbr-range","start":"2026-12-17","end":"2026-12-18","cycle":"demo-01"},
+ {"provider":"moex-history","ticker":"SBER","board":"TQBR","start":"2026-12-15","end":"2026-12-18","cycle":"demo-01"},
+ {"provider":"moex-securities","query":"SBER","maxPages":3,"cycle":"demo-01"},
+ {"provider":"moex-dividends","ticker":"SBER","cycle":"demo-01"},
+ {"provider":"openfigi-v3","isin":"RU0009029540","cycle":"demo-01"}
+]

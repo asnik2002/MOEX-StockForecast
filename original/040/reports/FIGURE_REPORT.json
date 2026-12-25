@@ -1,7 +1,0 @@
-{
-  "passed": 90,
-  "failed": 0,
-  "failures": [],
-  "fixtures": 30,
-  "scope": "Positive trigger fixtures discovered using seeded random walk and frozen, prefix and flat negative checks; not independent canonical pattern geometry validation."
-}

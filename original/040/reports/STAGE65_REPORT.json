@@ -1,6 +1,0 @@
-{
-  "passed": 72,
-  "failed": 0,
-  "failures": [],
-  "scope": "Hand-calculated long/short, limit/stop touches/gaps, FX, fees, split, distributions, margin warnings, cutoff, frozen funding, embedded source and profile VM; no real orders or intrabar liquidity evidence."
-}

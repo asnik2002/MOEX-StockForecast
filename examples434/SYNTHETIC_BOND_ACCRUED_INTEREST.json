@@ -1,0 +1,137 @@
+{
+  "origin": {
+    "publication": 3,
+    "cutoff": "2025-01-07T00:00:00Z"
+  },
+  "accounts": [
+    {
+      "id": "qa-430",
+      "ledger": {
+        "market": "shares",
+        "board": "QA430",
+        "zone": "UTC",
+        "instruments": [
+          {
+            "isin": "US0378331005",
+            "currency": "USD",
+            "lotSize": "1",
+            "market": "shares",
+            "board": "QA430"
+          }
+        ],
+        "calendar": [
+          {
+            "market": "shares",
+            "board": "QA430",
+            "zone": "UTC",
+            "date": "2025-01-02",
+            "status": "trading",
+            "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+            "source": "synthetic",
+            "settlementDate": "2025-01-02",
+            "intervals": [
+              {
+                "open": "2025-01-02T09:00:00Z",
+                "close": "2025-01-02T17:00:00Z"
+              }
+            ],
+            "knownAt": "2025-01-06T00:00:00Z",
+            "publication": 1
+          },
+          {
+            "market": "shares",
+            "board": "QA430",
+            "zone": "UTC",
+            "date": "2025-01-03",
+            "status": "trading",
+            "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+            "source": "synthetic",
+            "settlementDate": "2025-01-03",
+            "intervals": [
+              {
+                "open": "2025-01-03T09:00:00Z",
+                "close": "2025-01-03T17:00:00Z"
+              }
+            ],
+            "knownAt": "2025-01-06T00:00:00Z",
+            "publication": 1
+          }
+        ],
+        "events": [
+          {
+            "id": "deposit",
+            "type": "DEPOSIT",
+            "currency": "USD",
+            "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+            "sequence": 0,
+            "at": "2025-01-02T08:00:00Z",
+            "amount": "1000",
+            "knownAt": "2025-01-06T00:00:00Z",
+            "publication": 2
+          },
+          {
+            "id": "buy",
+            "type": "BOND_BUY",
+            "currency": "USD",
+            "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+            "sequence": 0,
+            "at": "2025-01-02T10:00:00Z",
+            "isin": "US0378331005",
+            "sessionDate": "2025-01-02",
+            "settlementDate": "2025-01-02",
+            "quantity": "5",
+            "price": "100",
+            "fee": "1",
+            "accruedInterest": "12",
+            "knownAt": "2025-01-06T00:00:00Z",
+            "publication": 2
+          },
+          {
+            "id": "settle",
+            "type": "SETTLE",
+            "currency": "USD",
+            "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+            "sequence": 0,
+            "at": "2025-01-02T18:00:00Z",
+            "tradeId": "buy",
+            "amount": "513",
+            "knownAt": "2025-01-06T00:00:00Z",
+            "publication": 2
+          },
+          {
+            "id": "sell",
+            "type": "BOND_SELL",
+            "currency": "USD",
+            "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+            "sequence": 0,
+            "at": "2025-01-03T10:00:00Z",
+            "isin": "US0378331005",
+            "sessionDate": "2025-01-03",
+            "settlementDate": "2025-01-03",
+            "quantity": "2",
+            "price": "110",
+            "fee": "1",
+            "accruedInterest": "3",
+            "knownAt": "2025-01-06T00:00:00Z",
+            "publication": 2
+          },
+          {
+            "id": "settle-sell",
+            "type": "SETTLE",
+            "currency": "USD",
+            "evidenceId": "8ac72005860596ab6c6197e3a9236578d839db92d440e5d0fdb8ef946d4c5646",
+            "sequence": 0,
+            "at": "2025-01-03T18:00:00Z",
+            "tradeId": "sell",
+            "amount": "222",
+            "knownAt": "2025-01-06T00:00:00Z",
+            "publication": 2
+          }
+        ]
+      }
+    }
+  ],
+  "baseCurrency": "USD",
+  "marks": [],
+  "fx": []
+}

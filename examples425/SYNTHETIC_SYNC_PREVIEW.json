@@ -1,0 +1,26 @@
+{
+  "request": {
+    "provider": "reviewed-csv",
+    "sourceId": "synthetic-feed",
+    "context": {
+      "market": "shares",
+      "board": "TQBR",
+      "ticker": "QA",
+      "isin": "US0378331005",
+      "currency": "RUB"
+    },
+    "zone": "Europe/Moscow",
+    "from": "2025-01-02",
+    "to": "2025-01-03",
+    "pages": [
+      {
+        "offset": 0,
+        "base64": "ZGF0ZSxvcGVuLGhpZ2gsbG93LGNsb3NlLHZvbHVtZQoyMDI1LTAxLTAyLDEwLDEyLDksMTEsMTAwCjIwMjUtMDEtMDMsMTEsMTMsMTAsMTIsMjAwCg=="
+      }
+    ],
+    "reviewEvidenceId": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "expectedPrevious": null
+  },
+  "preview": true,
+  "expectedApproval": null
+}

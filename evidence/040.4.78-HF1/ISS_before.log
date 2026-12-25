@@ -1,0 +1,127 @@
+✔ day strict ISO / leap / invalid rollover (3.997909ms)
+✔ blockRows structure, duplicate columns and limits (1.119874ms)
+✖ calendar nullable optional fields and ISO format (0.74459ms)
+✖ calendar invalid dates and duplicate rows fail closed (1.158703ms)
+✖ calendar snapshot time normalization does not produce false change (1.339561ms)
+✖ settlement optional fields and strict dates (1.737165ms)
+✖ settlement no securityType: unique row only, explicit mismatches refused (0.820868ms)
+✖ redact URL queries before truncation; bidi/zero-width stripped (6.176619ms)
+✖ dividend fixture and reject null/blank amount (1.132469ms)
+✔ calendar fetch exact one-day, leap days and cross-year segments (21.753681ms)
+✔ calendar incomplete and duplicate pagination reject (1.169855ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 4
+ℹ fail 7
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 238.266504
+
+✖ failing tests:
+
+test at tests/test_iss_audit.cjs:13:1
+✖ calendar nullable optional fields and ISO format (0.74459ms)
+  Error: Invalid MOEX stock calendar row 1
+      at evalmachine.<anonymous>:132:255
+      at Array.map (<anonymous>)
+      at Object.parseMoexStockCalendar (evalmachine.<anonymous>:127:14)
+      at TestContext.<anonymous> (/workspace/scratch/2882b9a8a3dd/hf78hf1/tests/test_iss_audit.cjs:13:72)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at tests/test_iss_audit.cjs:14:1
+✖ calendar invalid dates and duplicate rows fail closed (1.158703ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (/workspace/scratch/2882b9a8a3dd/hf78hf1/tests/test_iss_audit.cjs:14:74)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }
+
+test at tests/test_iss_audit.cjs:15:1
+✖ calendar snapshot time normalization does not produce false change (1.339561ms)
+  Error: Invalid, unsorted or duplicate official calendar day
+      at toMap (evalmachine.<anonymous>:167:407)
+      at Object.diffOfficialCalendarSnapshots (evalmachine.<anonymous>:167:536)
+      at TestContext.<anonymous> (/workspace/scratch/2882b9a8a3dd/hf78hf1/tests/test_iss_audit.cjs:15:346)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at tests/test_iss_audit.cjs:16:1
+✖ settlement optional fields and strict dates (1.737165ms)
+  Error: Invalid MOEX settlement-code row 1
+      at evalmachine.<anonymous>:150:1025
+      at Array.map (<anonymous>)
+      at Object.fetchMoexSettlementCodes (evalmachine.<anonymous>:150:627)
+      at async TestContext.<anonymous> (/workspace/scratch/2882b9a8a3dd/hf78hf1/tests/test_iss_audit.cjs:16:70)
+      at async Test.run (node:internal/test_runner/test:1439:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at tests/test_iss_audit.cjs:17:1
+✖ settlement no securityType: unique row only, explicit mismatches refused (0.820868ms)
+  Error: No exact instrument settlement row; refusing to infer T+N
+      at Object.resolveInstrumentSettlement (evalmachine.<anonymous>:158:24)
+      at TestContext.<anonymous> (/workspace/scratch/2882b9a8a3dd/hf78hf1/tests/test_iss_audit.cjs:17:400)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7)
+
+test at tests/test_iss_audit.cjs:18:1
+✖ redact URL queries before truncation; bidi/zero-width stripped (6.176619ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  
+    assert.ok(!safe.includes('secret123')&&!safe.includes('secret456'))
+  
+      at TestContext.<anonymous> (/workspace/scratch/2882b9a8a3dd/hf78hf1/tests/test_iss_audit.cjs:18:191)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tests/test_iss_audit.cjs:19:1
+✖ dividend fixture and reject null/blank amount (1.132469ms)
+  AssertionError [ERR_ASSERTION]: Missing expected exception.
+      at TestContext.<anonymous> (/workspace/scratch/2882b9a8a3dd/hf78hf1/tests/test_iss_audit.cjs:19:253)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:1004:18)
+      at Test.postRun (node:internal/test_runner/test:1572:19)
+      at Test.run (node:internal/test_runner/test:1497:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:1004:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: undefined,
+    operator: 'throws',
+    diff: 'simple'
+  }

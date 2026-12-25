@@ -1,0 +1,45 @@
+{
+  "scope": "synthetic in-memory fixture; no PostgreSQL/network/browser measurement",
+  "results": [
+    {
+      "case": "cold",
+      "pythonWallMs": 74.469,
+      "sourceCount": 12960,
+      "total": 9,
+      "ramHits": 0,
+      "sqlHits": 0,
+      "misses": 9,
+      "scannedMinutes": 12960
+    },
+    {
+      "case": "warm",
+      "pythonWallMs": 10.831,
+      "sourceCount": 12960,
+      "total": 9,
+      "ramHits": 9,
+      "sqlHits": 0,
+      "misses": 0,
+      "scannedMinutes": 0
+    },
+    {
+      "case": "one-day revision",
+      "pythonWallMs": 16.636,
+      "sourceCount": 12960,
+      "total": 9,
+      "ramHits": 8,
+      "sqlHits": 0,
+      "misses": 1,
+      "scannedMinutes": 1440
+    },
+    {
+      "case": "extend by one day",
+      "pythonWallMs": 25.57,
+      "sourceCount": 14400,
+      "total": 10,
+      "ramHits": 9,
+      "sqlHits": 0,
+      "misses": 1,
+      "scannedMinutes": 1440
+    }
+  ]
+}
