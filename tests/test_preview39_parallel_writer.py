@@ -3,6 +3,7 @@ from contextlib import contextmanager
 from types import SimpleNamespace
 from unittest.mock import MagicMock
 from downloader.parallel import commit_pages
+from downloader.engine import Queue
 
 class WriterTests(unittest.TestCase):
     def setUp(self):
@@ -47,5 +48,22 @@ class WriterTests(unittest.TestCase):
         self.assertEqual(commit_pages(self.repo,pages),2)
         self.assertEqual(applied,[1,2])
         self.assertEqual(self.conn.execute.call_count,2)
+
+    def test_sequential_current_claim_commits(self):
+        q=Queue(self.repo)
+        stamp=object()
+        commit=MagicMock()
+        q.prepare=MagicMock(return_value=(commit,1))
+        self.conn.execute.return_value.fetchone.return_value=("running",stamp)
+        q.step({"id":1,"stamp":stamp},None)
+        commit.assert_called_once_with(self.conn)
+
+    def test_sequential_stale_claim_skips_commit(self):
+        q=Queue(self.repo)
+        commit=MagicMock()
+        q.prepare=MagicMock(return_value=(commit,1))
+        self.conn.execute.return_value.fetchone.return_value=("running","new")
+        q.step({"id":1,"stamp":"old"},None)
+        commit.assert_not_called()
 
 if __name__=="__main__":unittest.main()
