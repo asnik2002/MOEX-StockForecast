@@ -28,3 +28,20 @@ coverage/
 .coverage
 # Preserve canonical dist HTML and tracked release evidence
 /original/040/MOEX_StockForecast.html
+
+# Storage hygiene: local working data only; preserve tracked sources and release evidence.
+/local-archives/
+/local-backups/
+/local-data/
+/local-exports/
+/local-builds/
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.backup
+venv/
+*.dmp
+*.parquet
+/market-data-cache/
+/postgres-backups/

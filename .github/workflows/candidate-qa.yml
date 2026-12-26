@@ -27,5 +27,6 @@ jobs:
         if: always()
         with:
           name: qa-${{ matrix.os }}
+          retention-days: 14
           path: qa-report.json
           if-no-files-found: warn
